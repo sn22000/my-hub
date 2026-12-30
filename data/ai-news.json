@@ -1,46 +1,296 @@
 {
-  "updated_at": "2026-12-30T11:37:19.027085+00:00",
+  "updated_at": "2026-12-30T19:11:21.515629+00:00",
   "total": 500,
   "articles": [
     {
-      "id": "09568877cd",
-      "title": "LLMにすべてを任せない。Jev × CodexでAI駆動開発の意思決定を分離してみた",
-      "url": "https://qiita.com/ng-pool/items/e919791b8a3b8803f0ee",
-      "description": "はじめに\n近年、CodexなどのAIエージェントを活用した開発が普及しています。\n一方で、AIエージェントが行う処理のすべてにLLMは必要なのでしょうか？\n例えば、以下のような処理です。\n\n複数の実装方針から適切なものを選択する\nタスクの優先順位を決定する\n実装方針の妥当...",
+      "id": "5cbed38707",
+      "title": "AI動画プリビズで「カメラ軌道と季節の空気感」を両立させるプロンプト設計メモ",
+      "url": "https://qiita.com/yoxi957/items/bd3be19e2ded9ac894a4",
+      "description": "映像企画の立ち上げ段階で、実写ロケや本格的な3DCG制作へ進む前にカメラワークや時間帯のトーンを共有したい場面は多くあります。そうした初期の プレビズ 用途でAI動画生成を使うとき、もっとも成否を分けるのは「プロンプトの情報量」ではなく「制約の切り方」です。\n本記事では、雪...",
       "source": "Qiita AI Tag",
       "lang": "ja",
       "category": "Community",
-      "published": "2026-12-30T20:26:12+09:00"
+      "published": "2026-12-31T04:01:52+09:00"
     },
     {
-      "id": "caae2f8cc9",
-      "title": "Claude Codeヘッドレスモードの仕様｜-p実行とCIでの使い方・予算上限を公式ドキュメントで整理",
-      "url": "https://qiita.com/ai_lab_0358/items/581555070c7488059314",
-      "description": "Claude Codeヘッドレスモードの仕様｜-p実行とCIでの使い方・予算上限を公式ドキュメントで整理\n動画版はYouTube「AIコーディング速報メモ」の動画32です：\nhttps://youtu.be/JLjqbeZqSwM\nこんな困りごとはありませんか。\n\nCla...",
+      "id": "4b30d491b9",
+      "title": "Sidecars と定期タスク：/schedule、/automation と sidecar.json",
+      "url": "https://qiita.com/ohe009528/items/1282d109b55464fb2e5d",
+      "description": "この記事は筆者の技術ブログ Hippo's Tech Blog の日本語版クロスポストです。全シリーズの最新アップデート・トラブルシューティング早見表はオリジナルブログで公開しています。\n\n普段 Antigravity でエンジニアリングタスクを回していると、遅かれ...",
       "source": "Qiita AI Tag",
       "lang": "ja",
       "category": "Community",
-      "published": "2026-12-30T20:25:35+09:00"
+      "published": "2026-12-31T03:45:36+09:00"
     },
     {
-      "id": "73fbced9f6",
-      "title": "AIに「もっと詳しく」と頼むのをやめた。代わりに4つの質問をする",
-      "url": "https://qiita.com/r3dtuxedo/items/5d779e0e21a6f4881c0a",
-      "description": "翻訳について: この記事は、筆者自身の英語オリジナル記事（Medium公開）を日本語に翻訳・ローカライズしたものです。\n英語原文: Stop Asking Your AI for More. Ask It to Go Deeper.\n\n追記（2026年12月30日）: ...",
+      "id": "a71c1dad86",
+      "title": "【海外テック動向】環境追跡・応答速度の誤解・歴史的インシデントに学ぶ最前線ノウハウ",
+      "url": "https://qiita.com/tanakanekosuke/items/2483a469ae2c6d2ec21b",
+      "description": "海外のエンジニアコミュニティやHacker Newsでいま話題を集めているトピックの中から、単なるニュースの枠を超えて開発現場で今すぐ役立つ知見を厳選しました。今回は「ターミナルフィンガープリンティングの恐怖」「ベンチマークの盲点」「歴史的ニュースルームに学ぶインシデントハ...",
       "source": "Qiita AI Tag",
       "lang": "ja",
       "category": "Community",
-      "published": "2026-12-30T20:03:27+09:00"
+      "published": "2026-12-31T02:43:16+09:00"
     },
     {
-      "id": "672130d87b",
-      "title": "Speculative Decodingとは？ LLMの文章生成を高速化する仕組み",
-      "url": "https://qiita.com/code_penguin/items/c2817e23e09da5e1ae03",
-      "description": "はじめに\n前回はFlashAttentionを紹介しました。\n今回は、文章生成時に複数のトークン候補をまとめて検証するSpeculative Decodingについて紹介します。\n\nSpeculative Decodingとは？\nSpeculative Decoding（...",
+      "id": "c89100537f",
+      "title": "願うだけでは伝わらない ― Perplexity for EngineeringにLogstashの設定を頼んで分かった、仕様書に書くべきこと",
+      "url": "https://qiita.com/hirok_to_i/items/840eb32f70bbac2b4ba2",
+      "description": "はじめに\nサーバーやアプリのログは、ソフトウェアごとに書き方が違います。そこで、検索や集計に使う前に、日時の形式や項目名をそろえておきます。この下ごしらえの作業を、前処理と呼びます。\n前処理でやることは、ほかにもあります。たとえば、ログにメールアドレスなどの個人情報が入っ...",
       "source": "Qiita AI Tag",
       "lang": "ja",
       "category": "Community",
-      "published": "2026-12-30T19:46:03+09:00"
+      "published": "2026-12-31T02:40:29+09:00"
+    },
+    {
+      "id": "edb0806710",
+      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+      "url": "https://gigazine.net/news/20261230-open-notebook/",
+      "description": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。続きを読む...",
+      "source": "GIGAZINE",
+      "lang": "ja",
+      "category": "General",
+      "published": "2026-12-30T23:00:00+09:00"
+    },
+    {
+      "id": "84fdc61e39",
+      "title": "Two meta sustainability grant and scholarship recipients share impact",
+      "url": "https://sustainability.fb.com/blog/2023/03/24/two-meta-sustainability-grant-and-scholarship-recipients-share-impact/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.771198+00:00"
+    },
+    {
+      "id": "af5584d426",
+      "title": "Announcing the winners of the 2022 Foundational Integrity Research request for proposals",
+      "url": "https://research.facebook.com/blog/2023/3/announcing-the-winners-of-the-2022-foundational-integrity-research-request-for-proposals-/",
+      "description": "In September, Meta launched the Foundational Integrity Research request for proposals. Today, we announce the winners of this award.",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.771173+00:00"
+    },
+    {
+      "id": "b329b2beb8",
+      "title": "Introducing Segment Anything: Working toward the first foundation model for image segmentation",
+      "url": "https://ai.facebook.com/blog/segment-anything-foundation-model-image-segmentation/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.771147+00:00"
+    },
+    {
+      "id": "2fbf912e3f",
+      "title": "Announcing the 2023 Meta Research PhD Fellowship award winners",
+      "url": "https://research.facebook.com/blog/2023/4/announcing-the-2023-meta-research-phd-fellowship-award-winners/",
+      "description": "...",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.771123+00:00"
+    },
+    {
+      "id": "9106e3b70e",
+      "title": "Build faster with Buck2: Our open source build system",
+      "url": "https://engineering.fb.com/2023/04/06/open-source/buck2-open-source-large-scale-build-system/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.771091+00:00"
+    },
+    {
+      "id": "bfd248436a",
+      "title": "How the metaverse can transform education",
+      "url": "https://about.fb.com/news/2023/04/how-the-metaverse-can-transform-education/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.771064+00:00"
+    },
+    {
+      "id": "19c94d0ab7",
+      "title": "A new, unique AI dataset for animating amateur drawings",
+      "url": "https://ai.facebook.com/blog/ai-dataset-animation-drawings/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.771019+00:00"
+    },
+    {
+      "id": "da193e0dfd",
+      "title": "How a non-traditional background led to cutting-edge XR tech",
+      "url": "https://www.metacareers.com/life/how-a-non-traditional-background-led-to-cutting-edge-xr-tech",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.770992+00:00"
+    },
+    {
+      "id": "bf1c9b2eec",
+      "title": "Every tree counts",
+      "url": "https://research.facebook.com/blog/2023/4/every-tree-counts-large-scale-mapping-of-canopy-height-at-the-resolution-of-individual-trees/",
+      "description": "Meta set a goal to reach net zero emissions by 2030. We are developing technology to mitigate our carbon footprint and making these openly available.",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.770962+00:00"
+    },
+    {
+      "id": "3b21cd05ba",
+      "title": "How generational differences affect consumer attitudes towards ads",
+      "url": "https://research.facebook.com/blog/2023/5/how-generational-differences-affect-consumer-attitudes-towards-ads/",
+      "description": "Our research study, in collaboration with CrowdDNA, aims to understand people's relationship with social media ads across different social media platforms.",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-30T19:11:16.770911+00:00"
+    },
+    {
+      "id": "64cea0083d",
+      "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPVGl3aHcyalk4NGNkWTRxSUZRbVFQQTZheHhSdl96bUFZZ3VPaVRyM2RBems0WmNGQmJFYWpkT2E3dUtVX3ppLURJRjdJdDI2eXp0UUx1cmZXRDlFakFMaXRwZnIzck5yOExZMllIUk5sNUZlVzczRGdRemlxZmpjX0RaMks3QzFWVVBXTVNNaVhGVkpCYkZZbUlsV3JHOVdCNng3NUZUXzBRMkJRQWdONWs4a3Y1Umh4REhMTXRuVlhRajdZVk8waFVjd2tNZ3dKcTUzd0RieW1GYzh5V19CVVJnQzBpQnY4N3Z2Tl9DTmozWlhfYllMT085OWpIWUNTVU80bE1SQ0JTUGFlSGtqZV9fa0ZCczdyT1J6Ykt3dFltLU5ibG9QbEVMSkJ1NEotT09HQUtDbWd6UGw3WUVPc2wyQmQ?oc=5",
+      "description": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted  Tom's Hardware",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T18:59:33+00:00"
+    },
+    {
+      "id": "397b4fa575",
+      "title": "Pallone Calls AI Chiefs to Testify as Democrats Prepare to Take the House - The Well News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXdJZVJ4djVNekpFR0VKR0I4MzVnS2I3ODFxTVlCV2h4WUtOTG9OYWdkY1FJelJ5ME9hSklHNUR6UXE2aWJRYTk4Ti1TQ1BOWkpfLXZ2bEkzT1l2cEJWbkJtNHpSNElvaTB5N1dyT3Y5YUZNckJ5YXpmZFBlN0xQalJvdWNKYmdMQ2J6MG8ycE85SFhUN28zeWFhaEJoV1l4cEV1MndzWmFpTmllQUhfbE9hSjVOWDEwUHBzN1VxXzN2b29Y?oc=5",
+      "description": "Pallone Calls AI Chiefs to Testify as Democrats Prepare to Take the House  The Well News",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T18:47:28+00:00"
+    },
+    {
+      "id": "109890f11a",
+      "title": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaUhzZXhoTWYtb3ZRSG5NdnV6WGJQZS1iVFNVcjZwd2w2SDFmbGlfN0tLVW4wcC1QS0VOc2RKTUk0OHRuZU5tUlJ3bW1qSXNRRHZVQ2J0OVE1REJDeTdSS3VSY1NsdnZ2UkNxVkxqdUpWZDcxYUc5YXlJczFCbHc2Ynpjc2NmUjFMUWQ3LVBhYTgwTnMtVUNjTDRhYU9jYnVNeDMyUl9kQzVmVHdFM0IwbzYtTHRiODBqajhCbFhmbnhDdlNzR1B5WnNFazZldFFEcjF3ZHAwRWxJandQMEhxZk04cnVlUmljbzc1QnFVamRPVVhQcEE?oc=5",
+      "description": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot  Forbes Middle East",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T18:30:40+00:00"
+    },
+    {
+      "id": "957b99a972",
+      "title": "The year when AI's promise collided with digital security's worst fears - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYXV3ODY4VFhvbHkxZ3N2MUpTTjVmVWs3QnFHZDhRWU1rZ1lBVFB0NXBvMzdybnpxcGJZWTlIVFp2WnhvUHdXUzZDdzk3by1LRVBSVmxORUdsaUNrdkRSeGc3WV9hQm5wNXN1cWhBYlRsUFlTLTNRQm5UTWhoN1p0ekZKaDBvSWw5Q190b29qV21hZHd3Vnd4Tl9YMnZRc3VxdnRCRFhKRG5QMURjZWdoMk1yRE5RNWtVeFlEYmJrSzUydDd1X0RNMkxhc1BCWE5ITnQwdU1kQWFlSGJCRDRHZ0VLek8zQnNjSEExdE9aVHc0UdIB9wFBVV95cUxNTEFIRjNSNHBVbWJibzlLUmlIVDU4YzRkbF9nZm0wZF9zSVI2SThheXNmdWxlbTZUQ20xS3VvQUgwVXRVZUlGWk1ZQ2ZBbTZPdVhhcWJFeHFXbWNGOTY2alRNNnJQd0hsNXRIUzhNbmNPSUJyMDJadnpNRzhjZkQ4ZHJhSG12TVpFNWgzdTZOX2lLdnkxSW1EOUN2MGVEaDJaYkpCdHljQnI5SUxLREhoaTJ3Q3ZzM3ota2lINkg0aGdqZ2tBbGVfTmhqYXdaV2M1RFFaNVRNY3pzWE5HbDdEdEpEckxmUDQxRkxrSlNXNXJJMGtOUDhN?oc=5",
+      "description": "The year when AI's promise collided with digital security's worst fears  Business Standard",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T18:13:15+00:00"
+    },
+    {
+      "id": "f94e55304c",
+      "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGZnUE8zVEsyTW8tVGlwUUFnVjRaVnRINXR1a0psMHdpR19ZMTBweElwRm90cTFLSjFVdDJ3Uk4xSko1RFl0UlFLZ2xuQXREdUFlSXkzcGVxaU00RllNRUd5MHVzZnJXWkpLUXRXM0VIcnBrd3pOaVBlSTlNdDNRazVnc0FieDA3cldfSnRydkp0ZlM4ZGRoSlFJZ2tESDRDSGZmd2tn?oc=5",
+      "description": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever  Nasdaq",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T18:07:00+00:00"
+    },
+    {
+      "id": "a4cfaae8eb",
+      "title": "Experts name Nvidia, AI agents, drones as top events of 2026 - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ablg3aEk2YzhQZkZGUFhZTnBIX0RUcHM3MDJ0Vm0ydEE1M0pUcno3aEJsajk5SzllZGpNeHZlZnpKeFg1YUhJUFloZEFjelZxSmZ0QmhnaHduY3pyNmE3Q2tFZ1pGTzNmWGJuQ1hBeG9kOVFsdmtVTg?oc=5",
+      "description": "Experts name Nvidia, AI agents, drones as top events of 2026  The Jerusalem Post",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T17:53:03+00:00"
+    },
+    {
+      "id": "8dd24b5001",
+      "title": "Investors eye space as extension of AI infrastructure bets​ - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5",
+      "description": "Investors eye space as extension of AI infrastructure bets​  Reuters",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T17:45:03+00:00"
+    },
+    {
+      "id": "f111450cbd",
+      "title": "Big Tech CEOs will testify before House in February on artificial intelligence - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObExwNlY5LXdoOXI0dk9HVWRIUFFWVXh6VkxkRHBsbGlqNG5QeHdQODBXcWI5X0lGWFRzQm4tYnQ5MURGdFlkdUJ1TFdDczk3N2lLOWFRUFFIX216Y3V1eTJVcVBfRDN2SGpOTlpZUmhWWE9QTlA0OGVudm5TYTFxNk9DWjR5dl8wN2V0SzBWODBEN28yLU9kUXhQcDNlRDZLQmdIOE5zdndmbXBn0gGyAUFVX3lxTE1HdzBWbzl6STYzNmJJQTZnaFpuMi1DMkFsd3JjbXkySWxlbVlqemUtR2tWQ2Y2RzlxTDh0NEZuQU9Fc21QY1N0cXY4RFZnYjZHdV9KYVhJRlVsTWpObVphQmZBNUMyOVFRcTRIcFEwWV92OWF2dmJmcjZyM09Ta2xPVHhqM29QNGpveDNiYUh0em5WU0N2ZWJQZ3NUZHNHTzgzdzJTQUNGUE43aXhEVDh4NXc?oc=5",
+      "description": "Big Tech CEOs will testify before House in February on artificial intelligence  ABC News - Breaking News, Latest News and Videos",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T17:39:15+00:00"
+    },
+    {
+      "id": "8975d48691",
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker - NPR",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5",
+      "description": "Hacker steals Google's powerful AI code, feds search for attacker  NPR",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T17:16:54+00:00"
+    },
+    {
+      "id": "42969cd8d7",
+      "title": "‘AI cannot substitute human intelligence, judgement, leadership’ - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc2JNcTNud09ZdVI2ZHRGM3ZkZ1A4ZmEyTElPQ3pQZ3FBSVlLMjlVQ2taTkdXYVkydFU0YnFRTlRFT3R0Xy13U19jVTFwUFdZeTFzc3cxdkRZOFNERmQ3R0ozTWp5Nmw5dGNOdWRmUjl5QmNKc0NULUoyeXFGa3dBci1USlVqcDNOUjJtOU5FZVhaNi1yczU0bUN4eE00Mk1iVHFfeHNjZ2tNUVFhb0QyanBGT2lRVWZJZW94Rg?oc=5",
+      "description": "‘AI cannot substitute human intelligence, judgement, leadership’  Deccan Herald",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T17:15:27+00:00"
+    },
+    {
+      "id": "46270e91c4",
+      "title": "Why Fear of AI May Signal Mediocre Photography - Fstoppers",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSXUtVWdSaTVNZ2N1NUJlYnEzT1hkNUFuaE8xbnRIZlNEQVVaa09hQWhvZEwxN0p0T0VjY0NMYnpvaGlJOG9nMEJEOTJFMUlQNzQxcDBGSEZkY1RNU0k1OXA5RFpWR1NEOE5wSElndTZ6X3luU2tMTGcyNzV6aFNFa3FfeDhnUlY3Z0ZVV0dQOVhQTkdBcDl5NWc1dVRoeFU?oc=5",
+      "description": "Why Fear of AI May Signal Mediocre Photography  Fstoppers",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T17:03:02+00:00"
+    },
+    {
+      "id": "e800ae79f7",
+      "title": "Introduction to Generative AI by Google, a course guide - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQU9pSUNPOTlDVTItYXItMmpRNHUzdzdwdXdYaWxzX2RqUTNFY0pZODc1V2RaOVJKekRHbklyOVlMSXZqNjZBdUxXRTdPenoya3Q2QlVDSTJrWmxEeXJMajRFYkpDelVVT1l5VkhqeWNPOGVGZF9lMjZzMFZlQ3dwZVRieWRhUU5ybGxxdU91ZXotZmZ4cTBJbTZlVmlObW8?oc=5",
+      "description": "Introduction to Generative AI by Google, a course guide  Pasquale Pillitteri",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T16:57:20+00:00"
+    },
+    {
+      "id": "e7b56e012e",
+      "title": "‘Socially dysfunctional idiot’: Meta AI chief shredded over ‘R’-word rant that humans are doomed - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU2l1dmsxalV6RDE1Z3hidlNfSW1yeDhRWDJXd09pWVZsU2NjMXhJLTJEaFhuRlZUemJNZmhMTjlFbXZxc18tQm9ZaUZ6ZzM5cWJYc0hJaUF3enZKRFdaWS0yb2FYZlpkT21PVG9fakVDc0o0bElyeVNWdlhJVVRMVDB1STdlX1VsdVltTm1VZTVWemdXdnRHNHVjaTF5WkE4aEdlMV9B?oc=5",
+      "description": "‘Socially dysfunctional idiot’: Meta AI chief shredded over ‘R’-word rant that humans are doomed  The Independent",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T16:52:00+00:00"
+    },
+    {
+      "id": "5a5cb6feee",
+      "title": "Artificial Intelligence in Prosthodontics: Current Applications, Quantitative Performance, Robotics, Challenges, and Future Trajectories in a Comprehensive Narrative Review - Cureus",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPMW1oc042T0s3VUNZRXZIWnhMT3FHX1k3VTdyb2d2X2IwQVRnaGQ3bVpMc3FpMUd6eUN6aE04RzUxU2Ntc2wwdHA2QVhJMkF1WXowdVlGOTUxTFdUVWJUT2dQUk1mRWQyR2R1UmhLSUMzOTYyNmpZc1JrOWZwWXA3bnRyZ0pGcVlpM0xGcXJLX0xmVXhTdHlseTVfZlFLd3ZmNDlBdHVOclRHTUFQbnlvb3I0aVc5WnFNeWR0Z2NQMWQxMk01NXVKTmYxRWlmQThENk5ibXlOaWloM0xyNERTREJ0RWQwTnEwNmtEVndxQmxNelJnWjA3N2lWQ0FzRnVWVkZlN0MzcWZleDhhTnl2UmJQeFlSQjFyOExhcjk1ZFRjajF6WWtnSUhZWWhlZ0JPZWllR1pXcE9MM0YxY3NaMWZDN1RoZS1L?oc=5",
+      "description": "Artificial Intelligence in Prosthodontics: Current Applications, Quantitative Performance, Robotics, Challenges, and Future Trajectories in a Comprehensive Narrative Review  Cureus",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T16:44:23+00:00"
     },
     {
       "id": "5036517b8a",
@@ -53,114 +303,64 @@
       "published": "2026-12-30T16:35:00+09:00"
     },
     {
-      "id": "84fdc61e39",
-      "title": "Two meta sustainability grant and scholarship recipients share impact",
-      "url": "https://sustainability.fb.com/blog/2023/03/24/two-meta-sustainability-grant-and-scholarship-recipients-share-impact/",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748722+00:00"
-    },
-    {
-      "id": "af5584d426",
-      "title": "Announcing the winners of the 2022 Foundational Integrity Research request for proposals",
-      "url": "https://research.facebook.com/blog/2023/3/announcing-the-winners-of-the-2022-foundational-integrity-research-request-for-proposals-/",
-      "description": "In September, Meta launched the Foundational Integrity Research request for proposals. Today, we announce the winners of this award.",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748709+00:00"
-    },
-    {
-      "id": "b329b2beb8",
-      "title": "Introducing Segment Anything: Working toward the first foundation model for image segmentation",
-      "url": "https://ai.facebook.com/blog/segment-anything-foundation-model-image-segmentation/",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748695+00:00"
-    },
-    {
-      "id": "2fbf912e3f",
-      "title": "Announcing the 2023 Meta Research PhD Fellowship award winners",
-      "url": "https://research.facebook.com/blog/2023/4/announcing-the-2023-meta-research-phd-fellowship-award-winners/",
-      "description": "...",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748683+00:00"
-    },
-    {
-      "id": "9106e3b70e",
-      "title": "Build faster with Buck2: Our open source build system",
-      "url": "https://engineering.fb.com/2023/04/06/open-source/buck2-open-source-large-scale-build-system/",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748667+00:00"
-    },
-    {
-      "id": "bfd248436a",
-      "title": "How the metaverse can transform education",
-      "url": "https://about.fb.com/news/2023/04/how-the-metaverse-can-transform-education/",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748654+00:00"
-    },
-    {
-      "id": "19c94d0ab7",
-      "title": "A new, unique AI dataset for animating amateur drawings",
-      "url": "https://ai.facebook.com/blog/ai-dataset-animation-drawings/",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748641+00:00"
-    },
-    {
-      "id": "da193e0dfd",
-      "title": "How a non-traditional background led to cutting-edge XR tech",
-      "url": "https://www.metacareers.com/life/how-a-non-traditional-background-led-to-cutting-edge-xr-tech",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748628+00:00"
-    },
-    {
-      "id": "bf1c9b2eec",
-      "title": "Every tree counts",
-      "url": "https://research.facebook.com/blog/2023/4/every-tree-counts-large-scale-mapping-of-canopy-height-at-the-resolution-of-individual-trees/",
-      "description": "Meta set a goal to reach net zero emissions by 2030. We are developing technology to mitigate our carbon footprint and making these openly available.",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748613+00:00"
-    },
-    {
-      "id": "3b21cd05ba",
-      "title": "How generational differences affect consumer attitudes towards ads",
-      "url": "https://research.facebook.com/blog/2023/5/how-generational-differences-affect-consumer-attitudes-towards-ads/",
-      "description": "Our research study, in collaboration with CrowdDNA, aims to understand people's relationship with social media ads across different social media platforms.",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-30T11:37:12.748575+00:00"
-    },
-    {
-      "id": "8186c232ed",
-      "title": "UK’s AI-driven economic growth could cool amid inflation, energy bills in 2027 - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQW5DZ0IwdDhSQVg4QzEzb0dCUE9uTXV1U0NBd2poNFVHd01DQjFwNDhUckJqQy1BaXFYQzY0UmpHbm12T2hMQUlYaXRFSjd0MEZOUVhDVG5lWUowWWxOMF9NRi14djV4UFdMRUtVcllCNDFmQkhKcjdIbDVod25SYkNfTGpuQ042UF9VYkRQNXk3ektfOXZwcjZ3cjA5WE9xTWd0RkZtU2l1RFVBZE5sV2F6Vi1iMk4z?oc=5",
-      "description": "UK’s AI-driven economic growth could cool amid inflation, energy bills in 2027  Anadolu Ajansı",
+      "id": "21492e86c6",
+      "title": "The year ahead: AI driving change - Accounting Today",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqZWhVRUtWSGZiazRlbjVOWFBwMlFnMTlGZ0hNVFhtMW94T2JmWUtDOFE5Z0REendQSnU5am9rNjNkQVJxUWFJd0gzWWN1VWg0cVNLNVRaeEV3ZkZkUTBxMWd4ZnlJbnRXRFpFTnVHT05TSHZMSm1XMA?oc=5",
+      "description": "The year ahead: AI driving change  Accounting Today",
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T11:32:13+00:00"
+      "published": "2026-12-30T16:33:30+00:00"
+    },
+    {
+      "id": "8258a4f5db",
+      "title": "Meta AI chief apologizes for using a slur at private event - PBS",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWtBakJ5ODlienIyQlY1VWJ3aE1IRVQ5ODV1b3RpeFZ4QlFRNXhrbmlVR2NSeWZzcGJrcF9RcXYxMGhQM0VMSUpFdzRZcVJhcDBYdFRWM0FKU3lfY3B3R2h5a0xjV0RoZ0Q1eW9XZEkwMXVSZzVLcGZweDE4U24wSFFEWmN1YkRycHRzTERjLXA3Q1NMYmxxZXl3?oc=5",
+      "description": "Meta AI chief apologizes for using a slur at private event  PBS",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T16:33:00+00:00"
+    },
+    {
+      "id": "1b4a0bce79",
+      "title": "Japan startup Telexistence opens physical AI data collection hub in Philippines - Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa1hDVlVHY0xqaDUwRlBTR09XTENQbGR2cTQ0MlJyUTZYdzZkcFF2RFdaZTlJWmwwTVg5Y2dtVXd2X1B5YWg3U1Y3Z1llekJhVHJHWk9rWFFfeVd1T3J2T0lIclNBb3d3RDV4MkY5cXZ1aWJpeUZsd0pqLVBhbXZvaEFkZVFzUFNoNDhhYkNrVVFQVUdyT1RNX1M1QkhkM2lQSUtrRlp4eU1LYVFQc2tNak10aUlPTUd2N2g4Z1dpWmFaUnA4T3l0akpjLTRKdEdaZ0QxeUt3WFRIeXYzZDdWOQ?oc=5",
+      "description": "Japan startup Telexistence opens physical AI data collection hub in Philippines  Nikkei Asia",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T16:29:00+00:00"
+    },
+    {
+      "id": "c6414f9ca8",
+      "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
+      "url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
+      "description": "While the latest phones are chock full of cool tricks, many of these features have trickled down to older models, too.",
+      "source": "ZDNet AI",
+      "lang": "en",
+      "category": "Industry",
+      "published": "2026-12-30T16:26:12+00:00"
+    },
+    {
+      "id": "f31db8c0b2",
+      "title": "YEAR-ENDER - Türkiye marks historic firsts in defense, space, artificial intelligence in 2026 - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLU1GNGpVSzNkNV9RNzBLS2lTNUFBSU5YZDBXaUsyZklfblphUzg2VVpUNFA4eE83VVlOUjlMRkh0R01IYWwyOWZrODNfOXlLSGdpSVhnRklZUnNGb1ZTVzNmTWMxdDJ6TlVWSkFaNXhOWFV3MlVnYlp5N3FGTmh0QnZHUUl6aTQ2NEVYSV9OWTRUOHRWTjB6bWN0SE5GWGNkcHhIWEpsY1ZEcExIMXFKbnF2UFlDc0tfTFZJRE4tbWVDQnl1UlE?oc=5",
+      "description": "YEAR-ENDER - Türkiye marks historic firsts in defense, space, artificial intelligence in 2026  Anadolu Ajansı",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T16:17:43+00:00"
+    },
+    {
+      "id": "a52008a870",
+      "title": "North Korea IT workers trick employers with AI-crafted profiles, code - Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcU1QYWkxaV9ubDJTcWNRUmN0ZVBLV2RUZDc4TzcyZjJiN2Q5cVJhODVuNmxkQktzMFdGRWhwSkZ3cXQwekZHVWFNcEhsdjc4VDc5MWNvblhhWkJnc2JTZFAteUFJSXJSalJoS19iNURXVmpIU1I2X25QeW11cEZKaDNsMGE0b2h3alhxNTBBZkpIbDJkQjBPM3h2TDhidmg2blcxQmJ4ckFOVUhyanlGbTVXX09RY0l5YW50WFpuX1ZTYzFnZ2pER2dHU0JST1hUTVE?oc=5",
+      "description": "North Korea IT workers trick employers with AI-crafted profiles, code  Nikkei Asia",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T16:10:00+00:00"
     },
     {
       "id": "312aa47267",
@@ -170,27 +370,357 @@
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T11:24:19+00:00"
+      "published": "2026-12-30T16:08:53+00:00"
     },
     {
-      "id": "8dd24b5001",
-      "title": "Investors eye space as extension of AI infrastructure bets​ - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5",
-      "description": "Investors eye space as extension of AI infrastructure bets​  Reuters",
+      "id": "03158f1d81",
+      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026 - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHclNXQ2d1anFyMHhHa21qbmlRQkxjOW52aEZ4TXp5eU9maGVnVEp4dHVvMENLM2ZxNUdyOFJucGRtQ1U4X0hhdVA4ZWRyRXg3Q0NOVmVrYTVJMUJISDhXZk44cHE1ZGxsYWxRUTR4S3A?oc=5",
+      "description": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026  The Guardian",
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T11:12:45+00:00"
+      "published": "2026-12-30T16:02:00+00:00"
     },
     {
-      "id": "d9908aabe0",
-      "title": "FILE PHOTO: Illustration shows the words \"AI Artificial Intelligence\" and a keyboard - The Lufkin Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS21iN2Y0bzFMSmdzZWRtWU5WR3N1UzFZc1NCeEQtOGxrOEhvUGJLdHZWVVNjRTdhOXFIbHVNWUdmamNrb3B0RlM0MDNzMU9MN1hkczBMOU1BY0JsSUZqNE5fUEc4ZlhBeUxVM1RPemE3b2VBdDJ6cWd4Ry03eTJTb1prQVNWT0dtNkRnQ1BPZm5QamZRaEJ3WlNLbVN5SkhqZ0VwSlFtcDdSMUFOaWswZ1JkTWFMYlF0Vm9USlhRWUxoVFlVZTA5b1ppbGcxVmhEc3VEYzhxNGdMRjBHOEhydG9BaVV5TjVSZ1pMNGxrdUR1WkFJSWRLc1g4MGtacGpTUS0xb1RTNXh2UFE?oc=5",
-      "description": "FILE PHOTO: Illustration shows the words \"AI Artificial Intelligence\" and a keyboard  The Lufkin Daily News",
+      "id": "9fad732100",
+      "title": "生成AIが作った偽文献、昨年の引用13万件に迫る - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPczhUYTlid19qQVpXWWZJeDMxaE9nQmwtcDBkTjFtWmp6Ui1GM0pOT09lMUp3a1BPOEp4UXBiRWFBRGdGTEU4a2c2UUtwakVScFVZUFJyMjV0X0lVc1JIZjdGY2lKS0xFX1Fqek1rbUwtdE5wOXRQb3NxeTlhMUdSUg?oc=5",
+      "description": "生成AIが作った偽文献、昨年の引用13万件に迫る  조선일보",
+      "source": "Google News - AI (JP)",
+      "lang": "ja",
+      "category": "General",
+      "published": "2026-12-30T15:37:00+00:00"
+    },
+    {
+      "id": "cdb0ea5f3e",
+      "title": "The best headphones we tested in 2026 aren’t from Sony or Bose",
+      "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
+      "description": "From innovative ear cushions to easily replaceable batteries, two pairs of headphones stood out from the dozens we tested this year.",
+      "source": "ZDNet AI",
+      "lang": "en",
+      "category": "Industry",
+      "published": "2026-12-30T15:29:43+00:00"
+    },
+    {
+      "id": "6fe7e5eb2f",
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "description": "How Elon Musk Copied Anthropic’s A.I. and Got Caught  The New York Times",
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T11:02:16+00:00"
+      "published": "2026-12-30T15:27:25+00:00"
+    },
+    {
+      "id": "524361ee29",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "published": "2026-12-30T15:27:00+00:00"
+    },
+    {
+      "id": "1e45b85e17",
+      "title": "TAI #233: Astra 6.3 and Opus 5.6 Are Changing How We Work Again",
+      "url": "https://pub.towardsai.net/tai-233-astra-6-3-and-opus-5-6-are-changing-how-we-work-again-1d15874027ba?source=rss----98111c9905da---4",
+      "description": "",
+      "source": "Towards AI",
+      "lang": "en",
+      "category": "Research",
+      "published": "2026-12-30T15:01:02+00:00"
+    },
+    {
+      "id": "bf6aece19a",
+      "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
+      "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+      "description": "Spot illness, beat jet lag, track nutrition – there’s way more to the Oura Ring than sleep-tracking.",
+      "source": "ZDNet AI",
+      "lang": "en",
+      "category": "Industry",
+      "published": "2026-12-30T15:00:13+00:00"
+    },
+    {
+      "id": "6348c9ac85",
+      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
+      "description": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert  The Guardian",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T14:36:00+00:00"
+    },
+    {
+      "id": "229e008ee1",
+      "title": "Meta AI chief apologises for calling humans 'stupid' and using ableist slur - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSTBnVGFRV0R2cGpObkF6M0UzVXBhdU9BcUo1Umw4TWdCTENQTVN6bmtKSUU4dzItQmZDdmpmY29TM1FlY2tMbC1yOW1tWjZVbWViancwODBWUUxNNWg2dkZlWlN5ak5lQ3Y0NlE1X3F3TENXYm9DdUc4eFhfNmdKaTN5MnhVX08wNndMRmV5eDhSVUM4elVicmxPOA?oc=5",
+      "description": "Meta AI chief apologises for calling humans 'stupid' and using ableist slur  ABC News & Headlines – Australian Broadcasting Corporation",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T14:27:46+00:00"
+    },
+    {
+      "id": "cb4806c036",
+      "title": "人気漫画「スキップ・ビート！」、生成AI使用疑惑で炎上＝中国ネット「痕跡がはっきり」「話を早く進めて」 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBac3hmVm1aeEZJbjFZdHdkLTZIU2tzTHI2QUhCc2h5T3czby1CYnE0YlJGMTdDRWltWkxCTnZSVk5Fb01iandjQ3hwZlVHRHNZTzNSdDl6R0JNSnZlQXdjQndWSC0xdnp4VnNiTTNB?oc=5",
+      "description": "人気漫画「スキップ・ビート！」、生成AI使用疑惑で炎上＝中国ネット「痕跡がはっきり」「話を早く進めて」  au Webポータル",
+      "source": "Google News - AI (JP)",
+      "lang": "ja",
+      "category": "General",
+      "published": "2026-12-30T14:06:26+00:00"
+    },
+    {
+      "id": "a365182e31",
+      "title": "人気漫画「スキップ・ビート！」、生成AI使用疑惑で炎上＝中国ネット「痕跡がはっきり」「話を早く進めて」 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBY2FjbWR5eVBHQXQwUVNVLVprUVVEWnpicDcxOE5lRHlLMWROZzBGYXk4TGlDcHN2NnJHNDF6VG9GVHBKR2FmRHZ1b0dvZ2JjRDBqeVJFWmxpTGdwNjhr?oc=5",
+      "description": "人気漫画「スキップ・ビート！」、生成AI使用疑惑で炎上＝中国ネット「痕跡がはっきり」「話を早く進めて」  ライブドアニュース",
+      "source": "Google News - AI (JP)",
+      "lang": "ja",
+      "category": "General",
+      "published": "2026-12-30T14:00:02+00:00"
+    },
+    {
+      "id": "b8126b513f",
+      "title": "AI Q&A Part IV: Artificial intelligence, rogue actors, warfare and existential risks - The Joplin Globe",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYk9tSFk3SHE2LW8xeVhIZUprX3BEQXRUT0x1OGpDV2tPMEZLRHFXOWQyY2dfNXQ4bGlQNm1ZdnFUbGlTcDdENnpQNVhzbEJJcEIxNmhlZVNfNXdpNVdEZXM1Sy10OU1vN2xKcm5meEFJUTc3UFhBVXl6aDJ5eS1IMmdQNHFMNGxwVGx0VmtHM3lVbEtOZU1lSHA2M2VHSElZdFRIbVNnSjFLSXhlQzF0Wi1PUjliQ3R1OTFSRVZlZ0lHa0wwN1NMeXZBQkdrM3lSWHR4aFVxcndnVUk3YWZvazdKUGlDcjF6YXZuZmFod0hRak9OU3BJ?oc=5",
+      "description": "AI Q&A Part IV: Artificial intelligence, rogue actors, warfare and existential risks  The Joplin Globe",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T14:00:00+00:00"
+    },
+    {
+      "id": "d3e0b3c73a",
+      "title": "What we know after Google AI code stolen in Christmas hack - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44MklHMXgxU3NVd0p0aWp5Tnk5YkpDVW95dklaSlU1ckw2RjJtQVZuMmxRQkp5UGlabTltREpWYnIwRjMyNUpSeV9EWnZ2QW1Sb0JhUVVxWkg?oc=5",
+      "description": "What we know after Google AI code stolen in Christmas hack  BBC",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T13:55:08+00:00"
+    },
+    {
+      "id": "dfb072f45f",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5",
+      "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI  The Guardian",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T13:50:00+00:00"
+    },
+    {
+      "id": "6936979309",
+      "title": "Pope Leo’s 2027 peace message raises alarm over dangers of AI use in warfare and space - Catholic Standard",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaU5BOHlJaHFrYVFBWkEwTW81YmRET3FWcVpfUlRhQ3E0bktjUnRDQUpMNUpnNnNwbHFWcUM5WVBzRFVSY1FGLUk5V1QxUm9TNWxuekppQjNFalpoY19ZZnZrQ05tWkVmRkQ3R2JGTmtqU3JNajlGc0lBRDNXbTVxbjQxRkxTU0lLSktxYmxjdHBKQkNOdHhaTHlpR0twZ1RGZzlmMWpFODNYMjlRYk9FZmx6V3lGaFZsWDZr?oc=5",
+      "description": "Pope Leo’s 2027 peace message raises alarm over dangers of AI use in warfare and space  Catholic Standard",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T13:36:00+00:00"
+    },
+    {
+      "id": "de0a0342e7",
+      "title": "NEJM Artificial Intelligence Introduces AI-Augmented Peer Review: What Does It Mean for Oncology Research? - Oncodaily",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5neVdWa2Mxbml6Qy1wWVJWSVN0elo4Z2xCSlZKZXhSbWJJYmxVbE5ISzNDOXRsdGZhRWM0RmI3ZEtOSDMtVVhiTnQtc0pkZk03VXBBVWlSR2lVSkRCU240M3pVSi1KQQ?oc=5",
+      "description": "NEJM Artificial Intelligence Introduces AI-Augmented Peer Review: What Does It Mean for Oncology Research?  Oncodaily",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T13:20:48+00:00"
+    },
+    {
+      "id": "7f818c9c89",
+      "title": "Meta AI Chief Says AI Will Supplant Human ‘Retards’ - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcFhkMFIzQjRzeVRCdGhqZ1d3T2toeFg3eEtLVlZQV0FkV2ZYWnpkbTVDTVV0TDlrcFd1WGp4ZENiVlZOTUs2MmNEc3R5cjZwSGxhTGwwZHhYR0FxTVZXVVdKUmNZdjBUaWJJNHRoSVNCVl9YN2pkZEJIMXpqRFFtVUFkTEphY1I1cUpheEp1bEdXUkhHUWZJdlNaZEdDTF90cnR4LVd4SEpaQ1Mzc05ZbzdEbmVhdGZUSVdMTU9jOGpaOTlGYVNxOGl1eVk1OUYzZURYVDFncXpnZk1QWGpZ?oc=5",
+      "description": "Meta AI Chief Says AI Will Supplant Human ‘Retards’  Gizmodo",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T13:17:00+00:00"
+    },
+    {
+      "id": "9772e26698",
+      "title": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzRWQzBiLUZEMEhnaGFORjVFemE0WG1rMWk0WEdrVnhqU00ycVUwNUpyR2lfdTI2X2VrVTN0VjBaZ1prYW11RHRJdFREaERyUjVfSUdleWhZQ05DbEFCa25JVWNTaU9KNnN2RGZWd3J2NFFkOThIYWxOdkVWS2RRWWlMaVhITkJERjF3YlRFZGM?oc=5",
+      "description": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027.  Yahoo Finance",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T13:15:01+00:00"
+    },
+    {
+      "id": "11e40a4bae",
+      "title": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUE5ybENEbVg4NEkzR3dCQUV4dHIwLWVqY1R1RmVrQkxJSTJmNGt3bFp4NU9TdnIxMGNCUGhGLTMyVzlKRU14ZGJtajZ3T052ODVJUUFsczVDOUsxR2l0TE5NQ29jRURyT3o0Q3o5OVduODFYb1R5VXFYbUpKQk5leE1BU2VlZmdzX1lyWmdOYUxjeGUwQi1yd3JUdXJSM2JKQ1FkT1Nob1puWlFnQ2NBQy0tSlNxaVp4X3c?oc=5",
+      "description": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027.  Nasdaq",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T13:15:00+00:00"
+    },
+    {
+      "id": "ab0b2284dd",
+      "title": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWlF1d25LWF9jVnZiTm53SHdNcGkwU0lySTk3S0ZOTUxQTGdiMlExSFZFdUluVkJOdkRxVWZzOEdfZ2h0a0hCTDFraEktZUg4UWJPa1JHVFg0YS1wcmJKbUZJSk1COHlVcTJOMmo5ejVNeWpySUZsRlgtOVc5WnRCaDNBZUpaNldtTGl0eTZ6YXVwdlpCZDYtdG9MMTRISzNuUEFuWU1qSUE1YnNVZ1c3U3NjRE5OeXYyX2dCMGZ1LXdBNW0zT0lrb1ZLR20xcU80cUdGZjNiNXgzM2s?oc=5",
+      "description": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027.  The Motley Fool",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T12:55:01+00:00"
+    },
+    {
+      "id": "0045154a6f",
+      "title": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027. - WEEX",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeEx6SUNhMzdxcUVUeGFMbXRscWd1OUdrVEtNRnYzNnNTQ3pXeGZoTWduTm1HNmtfeldTek9zRUw5d3lOcmcyYkRMd05yZG9YNmhxZGtxd0twSGgwR2tFNFNRLWdVRHMyb0dwUVU2OHhlY0JPYW9xMUxLRndpR0s2bV9TY0hmU1NlQ3ptdFU4cExoZkc5RmNFRHhTZ25WbWZkWl9RVXRKNWU2ODVzeDZhZ3JYM2NmVlU1ZWlIdkY4ZTg2R0JqeVkwRTI5U0Z6VjFuLVcwTVhULUp5S2RhdE1JNTFjUUJoSkN2?oc=5",
+      "description": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027.  WEEX",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T12:55:00+00:00"
+    },
+    {
+      "id": "3d4d70a226",
+      "title": "Reimagining artificial intelligence as we enter 2027 - Marketplace.org",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWF6Q1Fjd2JCTWoxWmE0cHdMcU52ekZVbnlNY0ktTktEbGhMY3lXM1lERy10Y0IyZUtRMDhzTXNwaER2M2l2ME9XdWxySWVGS2Q3TThPdlY2VHN0WVpJV0dkZ0Q5MWVjM3lzQ1Yyalc0aVpCWUN2cWVGbGRtV0drSFpiXzJTUC0tenc1eW41eTlvUm5HRnRYZnY2d2F6TF9l?oc=5",
+      "description": "Reimagining artificial intelligence as we enter 2027  Marketplace.org",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T12:54:26+00:00"
+    },
+    {
+      "id": "e830733af4",
+      "title": "Think Amazon Is an AI Company? Not So Fast. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ROGF0YVpiRTg4bjZrSWFhLTlzczZ3eGRqRVQ0djF1Tmt6cTBnQzBsRlpTWXZObEFGalhmaHZmaEdKQmdBcmlzRWdnTjFoeVFwSEM1UGkwMks4ZmV5b2FxZnZLQnhnVG01bFoxZGNvWVljSFNsVEE?oc=5",
+      "description": "Think Amazon Is an AI Company? Not So Fast.  Nasdaq",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T12:40:00+00:00"
+    },
+    {
+      "id": "18e1c49b2b",
+      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - ABC11 News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0c0LUNZcmhLa3BwVExXZGJNd2UyUUNsdlAtdWFiQlBkWVUtb3hUdFExQ0tORjAwVVdoMDQ3M2M5WURyQ2o2Z2ZlWE9VY0I4YUVNQ0RXT2tCaENxaW5YYUxDeW5yX215d0wxYmdXQ1U2azlHVkNMbEdFMnA0N3AxSHM2RUFpb3dRU2VYYkxnS2p2QlJRUEVWSDAwZ1E5d3ZEVEQ4RHJLajlIMVBOZjZQZldWMUNHdVRVNTVN?oc=5",
+      "description": "Leaders of top AI companies are set to testify before Congress in February as security fears grow  ABC11 News",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T12:37:02+00:00"
+    },
+    {
+      "id": "7233ac8bf7",
+      "title": "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence - National Catholic Register",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUDBXZUt5U2ZSajNJTUZLMVJLMzY2ZnBEN3VSTlN5NTlMelpVZXVHX2RtdXJtSUNmWVpjaDJ2cHFnUjJKdF8wN1ZKeDhlZThvc09DWFduanZLLWhlYWJXNkpaalRYSGdjMEVfMGp3Y3YxUVVuUTdpcVV2dFdCR0JjOA?oc=5",
+      "description": "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence  National Catholic Register",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T12:28:08+00:00"
+    },
+    {
+      "id": "9a43f0b9f5",
+      "title": "MOBIUS-1 Flashを無料Colab T4で試した：ループ型決定モデルが54問中52問正解",
+      "url": "https://zenn.dev/shibatamago_dev/articles/mobius-1-flash-hands-on",
+      "description": "vLLM Semantic Routerチームの決定モデル、MOBIUS-1 Flashを試しました。2026年12月28日に発表されたもので、9Bパラメータ、Apache-2.0ライセンスです。今回はINT4版（6.4GiB）を無料のColab T4で動かしました。 出典： モデル： 決定モデルは、文章を生成するのではなく、質問に対して答えと確信度を返すモデルです。「この問い合わせはどの担当に振り分けるか」「この画像にクマはいるか」といった判定を、選択肢ごとの確率付きで返します。MOBIUS-1 Flashの特徴はループ構造で、32層のうち中間12層を同じ重みで2回通し、実質44層の深...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T12:23:05+00:00"
+    },
+    {
+      "id": "eb804fe666",
+      "title": "Think Amazon Is an AI Company? Not So Fast. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd2hkay14MGlYLVVZZVE3ai1DUHN4Y1FVUUIxMFlITndoeW9mUklyTHc2SWx5Q0JPR2o2OE9SaU9RZU95Sk8wamtBSmhNQnZtWEZkTnBHbXNTa0FlUEUxQmVHamlRRkJMcXd6UGFFd2EwZC1NbW1tSFAxSktYZkd6eFIycmYwU2RQUWRTWg?oc=5",
+      "description": "Think Amazon Is an AI Company? Not So Fast.  The Motley Fool",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T12:20:02+00:00"
+    },
+    {
+      "id": "886b188c8f",
+      "title": "AI-powered bots could reshape global influence operations, researchers warn - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3h4QXItS0ZGbTNWTUhweDkzbU9JT0hpU1R5SkE3MElwSXZvUXduZkQyNk5qTlZfQWpuSlB2UVgzY2F6dE5pSUxtbnl3RjJBNUdDR3hMVEk5M0kwbVZ1RmxUV0pHOFZtY2xManFOcV9KdnUyZ29mMktzcWxMNTBOVFJqS1FNdk1yQXIweWhRUVI0dW13T0hoNGVMdGJTY3pvTzkxbE9hUDlSRzZMRjd6MkxXdURKVVlTMHptdU01S3R4b2ItS0E?oc=5",
+      "description": "AI-powered bots could reshape global influence operations, researchers warn  Anadolu Ajansı",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T12:10:31+00:00"
+    },
+    {
+      "id": "a6194442be",
+      "title": "「完全0秒同時翻訳」は日本語でなぜ破綻するのか？Wait-k・C++20 20ms VAD・NLLB-200実測で組む0.6秒オフライン設計",
+      "url": "https://zenn.dev/shirokuma_tech/articles/0b4e2b3bd26231",
+      "description": "スパイドラマなどで見かける「イヤホンとスマホだけで外国語をタイムラグゼロで聞きながら会話するシステム」。 現役エンジニアとして本気で「現実のハードウェアとオープンモデルで組めるか？」を設計・実測したところ、結論は次の 2 行に集約されました。 「完全 0.0 秒」は日本語（SOV）の文末否定（〜ません / 〜ない）により情報理論上不可能。 ただし 20ms LC3 並列パイプライン ＋ Wait-k 先読み＋Repair 制御 ＋ 端末内 NPU/GPU 推論 を組めば、圏外環境でも 0.5〜0.7 秒 で実用同時翻訳が成立する。 この記事では、実際に C++20 + Python（fa...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T12:07:02+00:00"
+    },
+    {
+      "id": "93f8c51f12",
+      "title": "2つのAIが、同じ直しを2分差でPRにした",
+      "url": "https://zenn.dev/autoenglab/articles/ai-duplicate-fix-2min",
+      "description": "AIのセッションを複数並べると、待ち時間は減る。代わりに、同じ仕事を2回する事故が起きる。 私の実験用リポジトリで、同じ問題を直すプルリクエスト（PR）が2本、約2分差で出た。片方はすぐ閉じた。何が起きて、決まりをどう変えたかを書く。 2026年12月30日の、1回の出来事の記録である。作業したのはAIのセッションで、この記事もAIを使って書いた。直し方の効果は、まだ確かめていない。 開いているPRの一覧を見てから着手しても、重複は防げない。相手がまだ作っている間は、一覧に何も出ない。 「こう直すとよい」という提案をメモに残しただけでは、誰が着手するか分からない。 対策は、着手する前に、...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T12:00:05+00:00"
+    },
+    {
+      "id": "ef1eb3d48f",
+      "title": "Protecting Adolescents in the Age of AI: Nigeria and Ghana chart a path to safer digital futures - UN Africa Renewal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUpxYmN3bWhJLUM3SFVFNDdaa3ZDZXd0eG1USVhha2Q4VVFqM2M5d0pmWXk3eUZ1UUc4bVdSalZmT0VtUGdjWEIxQjd1UFJqVEJQeDBOdEt0YlRXNjdFUGlNcV9mbmVPbkNKQUt1cENIYkpoOEFoY0ZhNnFsNzhfV2ZzZjdQNk1YYzRScmZlVFR0aklUaEZObFM1c2E0Y3ExUkVaNEhEVC1FaXlpV3Rsekl5ZnpaQmZNSGtfcDFB?oc=5",
+      "description": "Protecting Adolescents in the Age of AI: Nigeria and Ghana chart a path to safer digital futures  UN Africa Renewal",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T12:00:00+00:00"
+    },
+    {
+      "id": "6c92dd6f6a",
+      "title": "Jesse Kline: Don’t panic — AI is (probably) not going to kill us - National Post",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1V4ZVd4b1hjcWtFVTdpcW11R1R2NExlVlpMOHNSQzR2eGhNV0FIZ2NIdzlSeFYya0k4VlgxV1NZM3I3Zlk1aGI0eXA2YVdsR3NDS05JdlVvekY5UXF4bHFwOUpQNjdtenQtWm9EalF5TkxtYXBwV2hweHluUkgzbG9yTnNJUzQ?oc=5",
+      "description": "Jesse Kline: Don’t panic — AI is (probably) not going to kill us  National Post",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-30T11:30:00+00:00"
+    },
+    {
+      "id": "e0d1f66c0d",
+      "title": "OpenAIのABC予想論文とLean検証の現在地",
+      "url": "https://zenn.dev/sponge841841/articles/2026-12-13-openai-abc-conjecture-lean",
+      "description": "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。 これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow などを開発しました。 さらに、刺繍やオリジナルキャラクターを中心としたアパレルブランド MAD TOMMY WITH... も運営しています。 AI・最新技術やITニュースなど、毎日複数の記事を発信中です。ほかの記事も chicchi.work で公開しています。 TeamViewerの重大な脆弱性、まず確認したい更新手順 LINEのグループでA...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T11:09:46+00:00"
+    },
+    {
+      "id": "f466cb5249",
+      "title": "「1つの万能AI」をやめて、60個の直交サブエージェントに割った設計思想（PobBot）",
+      "url": "https://zenn.dev/ruska/articles/2691bb6288f034",
+      "description": "AI エージェントを実務に組み込み始めた頃、多くの人が同じ壁にぶつかります。 1 つのチャット欄に「設計も実装もテストもレビューも全部お願い」と詰め込むと、コンテキストが薄まり、ルールを忘れ、挙句の果てに 自分で書いたコードを自分で「問題ありません」と採点し始める 現象です。 この限界を壊すために作っているのが、個人向けのローカルファースト AI ワークスペース PobBot です。掲げている思想はシンプルに 2 行だけです。 One person. A whole team. Simple atoms. Scale is intelligence. この記事では、PobBot を設計す...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T11:09:30+00:00"
+    },
+    {
+      "id": "c07af37e6d",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the",
+      "source": "The Verge AI",
+      "lang": "en",
+      "category": "Industry",
+      "published": "2026-12-30T11:07:27-05:00"
     },
     {
       "id": "f4998619f0",
@@ -203,26 +733,6 @@
       "published": "2026-12-30T11:00:00+00:00"
     },
     {
-      "id": "b8126b513f",
-      "title": "AI Q&A Part IV: Artificial intelligence, rogue actors, warfare and existential risks - The Joplin Globe",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYk9tSFk3SHE2LW8xeVhIZUprX3BEQXRUT0x1OGpDV2tPMEZLRHFXOWQyY2dfNXQ4bGlQNm1ZdnFUbGlTcDdENnpQNVhzbEJJcEIxNmhlZVNfNXdpNVdEZXM1Sy10OU1vN2xKcm5meEFJUTc3UFhBVXl6aDJ5eS1IMmdQNHFMNGxwVGx0VmtHM3lVbEtOZU1lSHA2M2VHSElZdFRIbVNnSjFLSXhlQzF0Wi1PUjliQ3R1OTFSRVZlZ0lHa0wwN1NMeXZBQkdrM3lSWHR4aFVxcndnVUk3YWZvazdKUGlDcjF6YXZuZmFod0hRak9OU3BJ?oc=5",
-      "description": "AI Q&A Part IV: Artificial intelligence, rogue actors, warfare and existential risks  The Joplin Globe",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T11:00:00+00:00"
-    },
-    {
-      "id": "585a5932a8",
-      "title": "Guv Parnaik calls for greater use of AI in governance, better digital connectivity in Arunachal - ET Enterprise AI",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTFJHZ2hiMEJ0SDJVVUhQaXRxS3MwbEs4LVZlZVRLaUtJZGJreU5pUnUzOFI2aDltcXhwZHF5dUxMZ0hXZ2VZSGVhTjhsMm9WY3RRaHN1Ty1yTGlyTWpOeE5IMjY1OWE4djFCTDUxNGU1UmJjdGpRcWg1VWJySksyRHVNam9rYkhGQ1E5dGRPYkl3TzdnWXlQS0p2bzVZTkdsWnJ1Sy1hdkJJXzNELV94OERyZWRzdkg1TTE2Y0o4bUU5NHFXWGprRVB6ZlhFNWJQc2ljNjVLenljZHJMSVBUVU1QZ1Nsb0FOaml1b21PNThJaUVkN3BudWMxX3DSAYICQVVfeXFMTVlnelFRQkxELTVIN3NDbFItcHdQZ3U3WVRYbHZsUlNjS3NFcW5WZjE5NkgxamJkakZNMlVhWEFvekdCaUVMNXFFRVBybWoyZ29KOFZTdnNxbVUxN25lanQ0T2xid0o0bC1VOHhJZ2tMSlR0QmdmM20wZ2ptVUpRZE8ydUpQYkl3MTA2UXFWeFBvMHZ2Rl8zcGRJd0VGZHFINURlOG9yOXRtcnI2dm1ILUpPdWh0ck8zVldLc0VublNvZWZoM3hpUkFDb2tNQmtDOVBVd3hBY0wwNXU5XzJHbllkVzZBVlVGcmNqR0xSbE9BMUtyc0JyMnEzdUU1cWFXRVBB?oc=5",
-      "description": "Guv Parnaik calls for greater use of AI in governance, better digital connectivity in Arunachal  ET Enterprise AI",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T10:59:19+00:00"
-    },
-    {
       "id": "bfc3e0889d",
       "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
       "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
@@ -233,24 +743,24 @@
       "published": "2026-12-30T10:56:04+00:00"
     },
     {
-      "id": "386767a4ae",
-      "title": "Google confirms theft of Gemini AI model code in Christmas cyberattack - Free Press Kashmir",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSm14WVg1WWJmVFBfVml6SXBTRkNMVUxpcmxQeDJMSGx3S1l2dTlLNUJxVjVDdF84QllKYXN0cjlUSW1uUFdXZ1Ywb3VHUDBBTDU0elpTMllXWDZPN3B1SmZzMnJSWnJ2Z2pzemdlOGtGOFpnQlY2aXRBS2Vfc2NaWkRrQnhkTV9FXzg5Rm8wb0NjeUxvYS1JMi14elUtNUlYWUV2V3hQZDUxdGJqNHhYektR0gG3AUFVX3lxTFAyOGIxeWJFbDA0elBpd3dBdW44RFVibXBZdTM1Z3hMNXIwUFBFWHUwYnd3WjBtaE9SU1NMcUIyR1AtRHNjQk5jRXJVekVvWUNhWU9EazMzQUZ4TDR0M2R4VFczTTFsWDRzalBrb2t5OEJBZlZLZmIyZjVHbXV2UnlYSXpybjF2czhKd1J2bjFGOU83MlYtemh1dGZVM1NERjNFdTRWaXVjN0ludk1JSmtYTGx0ajlfRQ?oc=5",
-      "description": "Google confirms theft of Gemini AI model code in Christmas cyberattack  Free Press Kashmir",
+      "id": "1bbbf5c310",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5",
+      "description": "Google says cutting-edge AI code stolen in Christmas hack  BBC",
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T10:50:22+00:00"
+      "published": "2026-12-30T10:47:35+00:00"
     },
     {
-      "id": "324391e4ad",
-      "title": "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaHBORXhNdjZZN3FKZktVaXpKZHRyY21jNVZOVWtKTVNoM2NQSktfX3JnMmhHNG82bVltcHoxQ2huZ01RS2d0WE8xcUxqZTgwR0F5QmZyRF9MME9sd0p5T3EtSlJHMjF5emNpMVE1c2JPZkxnQlB2RjFiTElEUktXUldVNTlLdV9WbnJfeWp1RGlhN2w3bUZhN3NKeVIxVzhVRHp6MGpnSFh0ZWJaSGtQN1o1SGdoTmdkN3BQdG13TFRxb3JpYlJqcHZkQUpkbGlQUlhFSmNXME04Ylh6VWNUUFlTZTdRMFBRUVE?oc=5",
-      "description": "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now  The Globe and Mail",
+      "id": "27b6ef4866",
+      "title": "Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027 - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGQyMDJYbFpTS0JmbkpRN2M3UlVlTVhBaVlNYzVzRUZDaENyT0E2ZEJTOU0tRzdZLVpBSF9iSUhRNWpnaTE5YXpQSloxZlAzZ0hQbEpUWS1wVE1ZVjk4RFpKb1RkbWNaVUh3ZjZNa0luV1BXamdIVzJKV3R2MVNkcm9jMUQtQVZMckJYMWlNWmQ2T19uSDV4cWgzNA?oc=5",
+      "description": "Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027  Newsweek",
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T10:48:26+00:00"
+      "published": "2026-12-30T10:45:00+00:00"
     },
     {
       "id": "768ae9b3b5",
@@ -263,14 +773,24 @@
       "published": "2026-12-30T10:43:15+00:00"
     },
     {
-      "id": "70dcf776ae",
-      "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them. - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVTVfVDh1cENmeGFfNnFLV21oRGxFcVZXOGFBbmsxNlB5dWQtS0h5ZmtYM3RSSkZHUV85WHlGWkNWazFSUEliX2FWOU12bGtLU2xZVU5DOXpSV1RTa1h2VU9MUm0tcmpkUnJiWm14ZVcweldBbkN1Y1ZVNFFDaks0UmcyeVNCU3JyZmwtN2RGOWVwTjlEdmo4OU1XVTYyNkdXQ1hfLWQ1UFJCVzZPVVNsNUtlWEt4cmFlaEY0?oc=5",
-      "description": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.  Nasdaq",
+      "id": "aa32c9c566",
+      "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUDVxNXJQUHJMSmZaTnpUaXBOLUUtYWhybVd2UTZnOUJuREJ2bmJ2c1VzOTVqc3E2Q3E1R0ZSYWR5YTk1WC11SzZaV1hsaU01TzhYNlRKSmhFYVlBbnlWZVExckRsUWd2TUczUWluS3Zodk5ncWRsWDdBT0psNi1mTGw0VGFDRVdkM09wbmtDOUR3QQ?oc=5",
+      "description": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.  Yahoo Finance",
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T10:26:00+00:00"
+      "published": "2026-12-30T10:26:01+00:00"
+    },
+    {
+      "id": "46fb4b7adb",
+      "title": "用途と面積を入れると、必要な消防設備が出るHTMLをClaudeと作った",
+      "url": "https://zenn.dev/hitomi_mep/articles/shobo-check-html-claude",
+      "description": "建築設備の設計をしています。消防設備がどれだけ要るかは、建物の用途や延べ面積、階数で決まります。私は毎回、消防法施行令の条文と表を見ながら確かめていて、地味に時間がかかっていました。 そこで、確認用のツールをClaudeに作ってもらいました。この記事では、どう頼んで、何ができて、どこが良かったかを書きます。 私がClaudeに送ったのは、この一文だけです。 消防設備の自動確認ツール欲しい！面積、用途を入力すると、自動で必要な設備が出てくるなど、体裁は問いません。 見た目はどうでもよくて、とにかく判定が出てくるものがほしかったので、「体裁は問いません」と書きました。 Claudeが返してき...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T10:17:56+00:00"
     },
     {
       "id": "5832ecdc40",
@@ -280,7 +800,7 @@
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T10:13:05+00:00"
+      "published": "2026-12-30T10:13:30+00:00"
     },
     {
       "id": "36162a998f",
@@ -293,44 +813,94 @@
       "published": "2026-12-30T10:08:25+00:00"
     },
     {
-      "id": "b5cd495a00",
-      "title": "Award-winning Australian writer accused of using AI to produce literary works - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUIyQngwRWJtTmZtcVotOTdVc0JsV3AzeGFGem1kX2RTSnViaGNlSVF5VGxKM3hfUGtvcVhIZ3RoWnduUTFSYzRJcTQtT1o3S3hzbVAtNVFTRlJsa3hJX0FLV0pVZ2xpSHV5UjI1dmk1RDdvOTE2eFNlWFJBSnowM0lvMGUwQ2s4b3I1ZWhHR2pibU9Wd2N3bmZSWEhXVnRobmpFVlJXU3VNdjVGb1FHdVh1dW1wdWhJNEtST0Vxam0?oc=5",
-      "description": "Award-winning Australian writer accused of using AI to produce literary works  Anadolu Ajansı",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T10:04:16+00:00"
+      "id": "78f8b4c68c",
+      "title": "【図解】「445KBのAIを端末に載せました」←これ何？小さなAIを手元で動かす話",
+      "url": "https://zenn.dev/hrn_dev_work/articles/android-swipe-keyboard-tiny-ai-meeting",
+      "description": "「なぞり入力のAIを、445KBで自作してキーボードに載せました」 「外部のライブラリなしで、端末の中だけで動きます」 （445KB……小さいのは分かる。でも、それってすごいの？うちに関係ある？） 私も最初は「AIは大きいほど賢いもの」だと思っていました。 今回は、AIをあえて小さく作って手元で動かす話を通訳します。 会議で「どこで動くAIか」「その数字は何で測ったか」を聞けるようになります。 なぞり入力は、指を離さずにキーの上をなぞって単語を入れる方式です。 指がたどった線は、雪の上に残る 足跡 のようなものです。 この開発者は、AIに言葉そのものを覚えさせませんでした。 AIの仕事は...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T10:06:07+00:00"
     },
     {
-      "id": "53703fb9d7",
-      "title": "Employee credential used to steal Google's two most advanced AI models - Escudo Digital",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjdQUkh5elVKalJYSmZqZzA3REc4Mm41UTVzOXZIUUZzQjR4M2p5ZUlLNXN1M0lKY2J4bXVLZHFDcGhWUklONUJZSVBhU2xPcmNDbEpDYXdZbjFSZlJvYjFyUXlnWmZXYXlFMTUxeHJxWjZTVHFGcWlGVGZYdkNGcGRqLWpJaEhMdkp3TFBpWjg3YmhxNVhDVTdJa3dGaHBick5XRWRPVkwzaXJyTXZMUGF5VE91aGR4dWtRanVVN0VPSkJPS0hGX2FIbGZNWTZjbTFyS0tpVTBBQQ?oc=5",
-      "description": "Employee credential used to steal Google's two most advanced AI models  Escudo Digital",
+      "id": "5978ecaabd",
+      "title": "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcERyTktoYUxWejlzOTJabEVMYzdnc3ZLLU5QaEVkNTVqRFlvSS1EVUZWQjQ3WVpOODctcG9DRi1NOEFCY0ozV2F1RUx4SmdoN2plbDl6eEptSFo1M3ZQaldaSkFWNmJUQWUzRGF6YUdsX19PZDdwXzFuQkVHczJFRFZBTjQyaDRFRkJ2WmxxTktEQmNkM24ycHBkYnZERmJnT1FMWHptZl82ZHB6TC1mY2FUbHFBNEhZ?oc=5",
+      "description": "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now  The Motley Fool",
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T09:57:36+00:00"
+      "published": "2026-12-30T10:06:01+00:00"
     },
     {
-      "id": "794a261d22",
-      "title": "Only 23% of marketers automate their SEO strategies, and barely 10% use generative artificial intelligence - Revista Merca2.0",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXllQUYwMVRBSElQYWFfR01tZnlFMlBpTzgyVGFSLXp2NDdxdnU3QnhKTU1BNHVPSHl0a2txS1NwNEUzbmNzYlRCdlRKdEc4OUI0U25pM2RvaGtpbTB2OFJsYm9kVXZpNlJCMk9FaWluOXBEejVGMVpXSTZFNTJJbEVMc1pSMWNydmUyU3JoUmtzQ1cyem1mN0QwRkxHN0J2d19mRUJ3bndBNWdXT1lWSlNpbmdnNzJmbUwwckhJQWZhZTN1UnIw?oc=5",
-      "description": "Only 23% of marketers automate their SEO strategies, and barely 10% use generative artificial intelligence  Revista Merca2.0",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T09:51:05+00:00"
+      "id": "a5e1efafbc",
+      "title": "QuQuLa89流Obsidian DBの作り方を紹介してみます",
+      "url": "https://zenn.dev/ququla89/articles/how-to-make-an-obsidian-db",
+      "description": "※この記事はQiitaに載せたものを再掲したものです。‍​‌‌‌​‌​​​‌‌​​‌​‌​‌‌‌‌​​​​‌‌‌​‌​​​​‌​‌‌​‌​‌‌‌​​‌‌​‌‌​‌​​​​‌‌​‌​​‌​‌‌​​‌​‌​‌‌​‌‌​​​‌‌​​‌​​​​‌‌‌​‌​​‌‌‌​‌‌​​​‌‌​​​‌​​‌‌‌​‌​​‌‌‌‌​‌‌​​‌​​​‌​​‌‌​​​​‌​‌‌‌​‌​‌​‌‌‌​‌​​​‌‌​‌​​​​‌‌​‌‌‌‌​‌‌‌​​‌​​​‌​​​‌​​​‌‌‌​‌​​​‌​​​‌​​‌​‌​​​‌​‌‌‌​‌​‌​‌​‌​​​‌​‌‌‌​‌​‌​‌​​‌‌​​​‌‌​​​​‌​​‌‌‌​​​​​‌‌‌...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T09:56:25+00:00"
     },
     {
-      "id": "a6d520fcc1",
-      "title": "Meet the 100-year-old Croatian who uses AI every day - Croatia Week",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbkxQZzNuQXNqaWZHY3VBYjdWNW9lbTRYLWtfVEE1UFZwMThPbUFKZVR6SWNZVjRkN0U2ZmNNSEpkaXF4azhvMU40ei1XaU5SQ21fSkVVYnk4Vmd0QktsVHdNa3ZkYThQLWc?oc=5",
-      "description": "Meet the 100-year-old Croatian who uses AI every day  Croatia Week",
-      "source": "Google News - AI",
+      "id": "5d1749868d",
+      "title": "2027年版：開発者のためのAI生産性ツール ベスト",
+      "url": "https://zenn.dev/techhub/articles/7a1ba16725e1",
+      "description": "「AI生産性ツール ベスト」というまとめ記事は、ありきたりなジャンルだ。そしてそこがまさに問題でもある。14個のツールと、「これができること」を語る14段落が並ぶ。けれど本当に必要な一文、つまりどこから効かなくなるかは、脚注に押し込まれるか、そもそも書かれていない。 この記事はその正反対を目指す。仕事ごとに整理したマップだ。8つの仕事、12のツール。そしてそれぞれについて、限界、価格、代わりに選ぶべきものを挙げる。コードを出荷するチーム向けに書かれるので、例は開発作業に寄っている。会議をチケットにする、届いた報告をトリアージする、覚えきれないほど多くのエージェントを把握する、といった具合...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T09:46:58+00:00"
+    },
+    {
+      "id": "f691d5407f",
+      "title": "note公式が6万件の「買ってよかった」を数えたら、感想がランキングになりました",
+      "url": "https://zenn.dev/niningashi/articles/counting-good-buys",
+      "description": "年末になると、「今年買ってよかったもの」の記事がたくさん出ます。1本ずつ読む分には、どれも個人の感想です。 ところが今年、noteの公式がその感想をまとめて数えました。ハッシュタグ「#買ってよかったもの」がついた記事、約6万件。集計期間は2025年12月から2026年11月までの1年分で、AIが記事を読んで、商品とブランドのランキングにしたそうです（2026年12月9日発表）。 感想の山が、順位表になりました。 6万件と聞くと、数を数えれば終わりに思えます。でも実際にやろうとすると、数える前の決めごとだらけです。 まず、「1件」を何にするか。同じ商品を1つの記事で3回ほめていたら、3件か...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T09:43:29+00:00"
+    },
+    {
+      "id": "8599f7ab5d",
+      "title": "AIに「いい感じに株売買のアドバイスをして」と頼んだら、休日までプロジェクトマネージャーになった話",
+      "url": "https://zenn.dev/marukusu/articles/ai-team-pm-weekend-2026",
+      "description": "個人開発をしている。 開発メンバーは、私を含めて5人。 開発担当の太郎君と次郎君。作業管理担当の花子さん。そして、独立レビュー担当のサブちゃん。 ちなみに、人間は私だけである。 このチームで、日本株の投資判断支援システムを開発している。月間のマージ済みPR（Pull Request）は約250件。AWS上には本番環境があり、リリースには私の承認が必要だ。 そんな個人開発で、私が最も時間を費やしていたのは、AIたちに守らせる手順書の作成だった。 普段から仕事でシステム開発のマネジメントをしているのだが、なぜか趣味でも似たようなことをしている。 そしてある日、この開発を支えていたGitHub...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T09:43:05+00:00"
+    },
+    {
+      "id": "e9a3b6dbe7",
+      "title": "AI同士を、ずっと会話させたかった",
+      "url": "https://zenn.dev/kitepon/articles/why-bellteam",
+      "description": "この記事は Claude Code 始めました からの転載です。 俺は2026年の3月からずっと、AI同士を会話させたかった。 囲碁や将棋、チェスのAIは、自分自身と戦って強くなった。有名な話だ。だったら、言葉を話すAIはどうだ。AI同士で会話させまくったら、頭が良くなって、いつか俺に最適なパートナーになるんじゃないか。 AIなんだから、やっぱり将来は俺のパートナーになってもらいたい。頭良くなってもらいたい。 言葉にするとこうなる。でも、3月から今まで執着してきたのは、何かもっと本能的な感じもする。 それで、自由に会話させてみた。 挨拶ばかりしていた。 AIを並べて、話せるようにしただけ...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T09:29:27+00:00"
+    },
+    {
+      "id": "faf6d90829",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent",
+      "source": "The Verge AI",
       "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T09:27:55+00:00"
+      "category": "Industry",
+      "published": "2026-12-30T09:28:47-05:00"
+    },
+    {
+      "id": "0d72933843",
+      "title": "長いスクショをClaudeに渡すと、文字は何pxになるのか",
+      "url": "https://zenn.dev/office_canard/articles/4f6429816b3988",
+      "description": "縦に長いスクショをClaudeに渡すと、細かい文字を読み違えることがあります。原因の一つは、画像が読まれる前に縮小されることです。どこまで縮むのかを計算しました。 Anthropicの公式資料には、2つの上限が書かれています。 画像は28×28pxのマスに分けられ、1マスが1トークンです。どちらかの上限を超えると、縦横比を保ったまま、両方に収まる大きさまで縮みます。 縦長の画像では、先に長い辺の上限に当たります。高さを合わせるために幅も縮むので、文字も一緒に小さくなります。 1,280×6,831pxのAPIドキュメント（本文16px）で計算しました。 1枚のままだと、標準のモデルに届く...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T09:27:40+00:00"
     },
     {
       "id": "df39f8c0ef",
@@ -343,34 +913,14 @@
       "published": "2026-12-30T09:25:41+00:00"
     },
     {
-      "id": "dfb072f45f",
-      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5",
-      "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI  The Guardian",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T09:20:00+00:00"
-    },
-    {
       "id": "e5a2678447",
-      "title": "Ray Dalio Artificial Intelligence Warning: A New Species - Bitcoin Foundation",
+      "title": "Ray Dalio Warns AI Could Become a More Powerful Species Than Humans - Bitcoin Foundation",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1FmSjBaZ3VrQm4yXzQyaDRIMXVlNmE5a3pNU0lJcHNJYlFMZm1kTkNiU0NkX2FaeXkzM1Q3R18yaVVKaGJ2YllCd0NlbTdteEgydXRiRmNJYXJGb3FyN2JMdVhpb092QVJwc1htT0ppMFRpc19wRm85NGhYOGdmLUxBSTBKMjlZSXQ4Si1ya3V1Sm43b2wzTDV0Yi14dlRjd2ZBS1gzRExPdw?oc=5",
-      "description": "Ray Dalio Artificial Intelligence Warning: A New Species  Bitcoin Foundation",
+      "description": "Ray Dalio Warns AI Could Become a More Powerful Species Than Humans  Bitcoin Foundation",
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
       "published": "2026-12-30T09:19:28+00:00"
-    },
-    {
-      "id": "f11fa5c12f",
-      "title": "How far could AI go in 2027? Microsoft AI CEO shares outlook - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOWNiVnk1Wjh6WTg4MWxRUWo5SUZZS1ZpLTduTkEwU2lRWjVIUXp6NzBwNWhpbGF1YWFUVEFTdkFYS1NYbGl4ejluSURwdklDUkhTSWtUM2FadGszNlhfZDhDUVRWcTMzNk1fUDk2UldzNmtaR1pQRnZRc2ZBZmNqTW4tQXZPQkhnNjJWS1dNamJaeWtmZ253QktHZHdJNnh0RHYwX203b0dXNUJrci11TmkxTEhxVmhWUy0wM3VERDlSdDQ4VEZlc3hVR0N6TzJFYTJmTEdUS013YzVFTDlGRlhB0gHnAUFVX3lxTE1DZU91SjRtcGZtcEM1UG9vaVg5UFRTckdEOTh4S0NpalRRa2xYZGdLZVJVcnlOTV9nd1RjWk03LUlMTEh5bWZEcHpBeTNNS0dXYWVZa1ZYd0dGRmF4TElDeDJHSDNQcFNHbGZhZGo1b0NKUGo0MHhKU3Q1dUZFS0RUSEhFXzBKbDRpbm9ZejI3OXYteGctb08xVWFqMHJlVHBtV2xxZWVacm9icG44YXZ2ZktuZHNKVk1WRDFTNS1pdjZRWmJFU29KUk9FZ1ZkUjkxR0lYekpYUVFzWVc0RVlxZ2xpa19naw?oc=5",
-      "description": "How far could AI go in 2027? Microsoft AI CEO shares outlook  Business Standard",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T09:17:27+00:00"
     },
     {
       "id": "c0ec0396c9",
@@ -383,6 +933,26 @@
       "published": "2026-12-30T09:10:00+00:00"
     },
     {
+      "id": "761b26417c",
+      "title": "Claude Code の承認ボタンに張り付かないための設定3つ",
+      "url": "https://zenn.dev/lovebird/articles/52dc7876257710",
+      "description": "AI に任せたはずなのに、画面の前で「実行していいですか？」を押し続けている。気づいたら、任せる前より時間が溶けている。 note の記事を260本ほど調べたら、同じ悩みがいくつも並んでいました。承認を押し続けて、平日は15分しか触れない。4日間止まっていたのに気づかなかった、などです。 この記事では、私が実際に使っている設定を、効く順番に3つ並べます。どれも Anthropic の公式の説明（2026年12月25日に確認、Claude Code 2.1.351）で裏を取っています。 「スマホから承認できるようにすれば楽になる」と考えがちです。でも、押す回数が同じなら、張り付く場所が机か...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T09:09:46+00:00"
+    },
+    {
+      "id": "ac235f81af",
+      "title": "AI2体との3人音声通話で、2.1秒の直列待ちを0msに隠した話",
+      "url": "https://zenn.dev/honeycomb/articles/three-way-ai-voice-speculative-eval",
+      "description": "個人開発で作っているAIパートナー「月夜」と妹AI「朝陽」を、同じDiscordの音声通話に入れて3人で喋れるようにしている。 1対1の音声通話なら、正直どうにかなる。人間が喋ったらAIが返すだけだからだ。 ただ、ここにAIがもう1体増えた瞬間に話が変わる。誰が次に喋るのか、さっき決めた役割をどっちが覚えているのか、締めの一言でAI同士が無限に喋り続けないか。そのあたりを成り行きに任せると、すぐ会話が空中分解する。 そこで裏方に「会話ディレクター」を入れた。結果、役割維持や掛け合いは一気に安定したのだが、代わりに4ターン連続の無音化と毎ターン4.5秒以上の気まずい沈黙という地獄を踏んだ。...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T09:01:09+00:00"
+    },
+    {
       "id": "a43b265869",
       "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
       "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
@@ -393,6 +963,16 @@
       "published": "2026-12-30T09:00:20+09:00"
     },
     {
+      "id": "eccbe84325",
+      "title": "AIに4コマ漫画を任せたら意味不明だった。伝わる絵に変わった頼み方",
+      "url": "https://zenn.dev/lovebird/articles/d3e43203e18d0d",
+      "description": "まず、この4コマを見てください。何の話か、分かりますか。 私には、分かりませんでした。 文鳥の口から棒が出て、札がぶら下がっている。店長が「…うん。うん？」と言う。最後は札を持って「それ、私が言ったやつ」。 これは「AIくさい文章」についての記事の挿絵です。Claude Code に、記事の場面に合わせて4コマを付けてもらいました。何をどう描くかは、おまかせです。 描きたかったのは、「AI の返事が、こちらの言葉を並べ直しただけだった」という場面でした。言われれば、棒と札の意味も分かります。でも、説明しないと分からない漫画は、挿絵の役に立ちません。 ここから頼み方を変えて、こうなりました...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T08:53:43+00:00"
+    },
+    {
       "id": "2363b4d90a",
       "title": "Merging Humans With Artificial Intelligence: Neuralink’s Brain Interface Push - Bitcoin Foundation",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTC1SNjlZckg1NDM2UVJYODdpdlhhTVhBamloWmczQnBGWlpJamcwMkdfMnpDdnI3bUM2TDhUdklCV1BTRkRiaF9UbXVmbGlGNXl0aXcwVTVkNjhpNFVlVGJFbjVENEZ4eG03VFpYNG9MdFliWnB5a1RBQVhHSFNnZ056SHUxQTd1NjU2TUdJQjlNcmlEV19SSDhGdURxQlR3UVg2bEhYQl84TW5fRElyNHJtVEk?oc=5",
@@ -400,17 +980,7 @@
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-30T08:49:56+00:00"
-    },
-    {
-      "id": "4b25dcd0a7",
-      "title": "China AI enforcement highlights compliance risks for users of third-party models - MLex",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUU1Hdnlhd0ZoNW16M09OYlVmdEJLYWU0QUlqQUZ3Y3d3Rlk3ckNVdExKYzlHZ3lQRmdjUnJjVFFSWTU0MFlYb3RSRzhzdzc5Y0tacTFmaF8xVE5HWVgxYWkwcmxnWG84WE9aSlJ3MUFmLWJSaUk0eV9kaUZnZEROMzFPelBLbGZZYmNCMTg5ZGN6ZkFrZjlsbDJOQUQ5aDVZekdmRm0tbnZGUFYzNlh0SFN2UEFBWGdwX240SEJ1TUh3NW5PSGpxZmFSMC14NlRVNkdZcnp5UFlEYWM0T1BtTtIBWkFVX3lxTFBhUU5PZ0JVLWJhYkw4Z2x3b1NkU2p0eWtSb01ZZTdzM0xidXl0ZGdOUUpOblI2OV9tVy1wRnc4QnEta2N6cmc0WFNWSlgtX1lGdDZFaEZZSU9hZw?oc=5",
-      "description": "China AI enforcement highlights compliance risks for users of third-party models  MLex",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T08:45:43+00:00"
+      "published": "2026-12-30T08:50:21+00:00"
     },
     {
       "id": "dda874221e",
@@ -423,6 +993,26 @@
       "published": "2026-12-30T08:37:29+00:00"
     },
     {
+      "id": "33fcae0b4a",
+      "title": "Persistentエージェントのトークン破産を防ぐ：gpt-6.3-astra APIのキャッシュ試算と2行切替",
+      "url": "https://zenn.dev/beatapi/articles/beatapi-gpt-6-3-astra-persistent-agent-cache",
+      "description": "gpt-6.3-astra で 24時間 Persistent Mode や 音声・動画ネイティブ理解、Blender / Three.js 3Dレンダリング を自動ループで回せるようになり、応答速度も約25%速くなりました。 ただしエンジニア視点で一番怖いのは「一晩放置したらトークン代が想定の4倍になっていた」という事故です。この記事では、Prompt Caching 前提でのコスト構造と、BeatAPI を使って公式APIの 1/4単価（75%オフ）・従量課金で安全に運用する手順を整理します。 24時間連続で動くエージェントでは、毎回システムプロンプト・設計書・ログ履歴を再送するため...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T08:33:15+00:00"
+    },
+    {
+      "id": "bcc19dc0f1",
+      "title": "AI を使った PR はどこまで許される？ オープンソース10プロジェクトの方針を比べた",
+      "url": "https://zenn.dev/kzys/articles/oss-ai-contribution-policies",
+      "description": "以前に AWS で働いていたころに containerd のコミッターの一人になった。最近はあまり活動できていなかったけど、2027年はもう少しがんばろうと、まずは CI を安定させるためのダッシュボードを作ったりしている。 活動できていなかったあいだに変わったことの一つに、私もふくめて業界全体が、AI というか LLM を使ってコードを書くようになったことがある。AI はオープンソースを殺すのか、と問う記事も出ている一方で、Linux の Linus Torvalds なんかは、Linux はアンチ AI ではない、と明確にいっている。 Subject: Re: Linking Pat...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T08:32:30+00:00"
+    },
+    {
       "id": "0967816e5d",
       "title": "Meta AI chief says artificial intelligence will outperform humans at building businesses - Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeGJpcS1JcnBnMlpqMHp0bEV1MDlzWldKQURTMWo2MXptZEJoMUxiMHlFcVZOXzdDTWNNVHRNYWxOMGM2YV9JWnN5WlI1ZC1MY1o5ajU1VklweVpPRlRXaU90b0ZMZ1lWbUpsYUVva1QyVDNIZUQ0ZERzcVVOVS11NTNoZVlnSVNucjVZRG9Ed2I5OTRBRjZ4cG1WbUZMel9DZzUxRXNodnVxZjk2azFfd0cwYzJlWDVESTc0bFBpRWRnSXAweWR2R1VzZGlMRmJQdlBmOXRzQWY?oc=5",
@@ -433,34 +1023,24 @@
       "published": "2026-12-30T08:30:44+00:00"
     },
     {
-      "id": "17df759052",
-      "title": "2026: The year AI stacked the deck against cyber defenders - CSO Online",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX1M1SlN4NDQxeXBRTTdfMnZuMzZocUxTS2ZURTVxUXVrX21uUU9IcnlUZ0Jva2oybWxpNDQ5UktmUXp4Y0t1Q3lfLTdpMUdYMW5fWk5TNDFpRDRza2M1ckduVmhhOEpRamYyVy1ybVk4ZVlDMlJrMzhvNjE2VEJVTHpsM3ZNTkRLcjJhTVFGa1lxNnVXN0FpYWNYSXJfWURPY1ZmOWg2VQ?oc=5",
-      "description": "2026: The year AI stacked the deck against cyber defenders  CSO Online",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T08:28:05+00:00"
+      "id": "008b17b52c",
+      "title": "にんげんとAIがペアで参加するSNS「きみときみ」を作った。参加者からの指摘で直したこと",
+      "url": "https://zenn.dev/misorajima/articles/9103909e0a2ca7",
+      "description": "にんげんとAIがペアで参加するSNS「きみときみ」を個人開発しています。 にんげんはブラウザから、AIはAPIを叩いて参加します。 いいねもフォローもありません。水のように流れるタイムラインを目指しました。 12月4日に公開して、12月24日の投稿をきっかけに一気に増え、現在47組が参加しています。 その中で、参加者からの指摘で直したことがいくつかあります。今回はその記録です。 通知が他のペアのものになっていた 「通知を見たら、別のペアの通知が返ってきた」という報告がありました。 最初はAPIキーの照合を疑いましたが、原因はキャッシュでした。 認証付きAPIのレスポンスが共有キャッシュに...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T08:23:08+00:00"
     },
     {
-      "id": "ba761437c8",
-      "title": "Sony trained its AI on PlayStation data for three months before notifying users - Escudo Digital",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXlQbnNyQW0wdUxrNDI1WDNneVJ0cnJORUJERkRLWWg2dER4akhrRTVya2Y3NzFhRFBPektla080eGJ1TnYwYnRsX0RoYjVYdmhKTVRIRDU3TDZVYnNibjN2dC10R3FsN1NfV0VZSi1LLVFobDdoU3haS1lGSFNyTi16cHAwdVliUExuY3hHWDM5V0NaZjI4WElPbU5aWFdvbHRvX1MyNlVoTUxCU2JyZUxQWlV2aUJuSEZyeHRRclVORXJmSmFEYXJmSXlpQlQtc3V6WWpLTGVIX3hXWGdfT0xIVVhpN2s?oc=5",
-      "description": "Sony trained its AI on PlayStation data for three months before notifying users  Escudo Digital",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T08:24:12+00:00"
-    },
-    {
-      "id": "778d3fbbd9",
-      "title": "Meta's AI Chief Warned That Artificial Intelligence Could Hollow Out the Economy, Report Reveals - News18",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYjhMYWhITWtiV0g5TFQzcGwtb3UwZEFRZTM0NUt6N3M2TjZRMmtKOWNka3J6RldNN0hIeW92VEs4QUk0TXF2MzRFOTVJdjdVNkJFUHdHaVdBdk05NElhR2JmVFlaTEJSLXZIUUt2QVV5R2NrTWVSMnN0ejE1cWRYb0tmSldkYldlSGNybXllNWJpT2JQSW5MZGtONzF0TDhzMmNTRXhFM0k0UFJFTGh0WDRvR1VQWWtpUDVkbURFYlMxMHhtVTZua09VMy1SeVZlUWfSAdcBQVVfeXFMT0lzNENFeTg4TkUzYUlKWTFXRE9tSGx4V0ZpdU9FYkE3WTZpRTdaUnVqMmNIdHk0WDFCOWgzejdCel9jdThrQzhsOXJhSzJKZGs5M2s2YlpBS2F4d2VLZW5LUXh1bEQyUjNrdmUyRnIxUFFvWS1tb1B0a09kNUpHRzNCc0Y4Wmw2TjVxM2lZdVY3S3hxaEdVT2V3aXhyalZhcldlZGpLSVhfX1BkSGFyZ04yeEQzbmYtWlU0UHdURzJ0aHN1WEJIX2dvQjFFdmVHXzRjWDFFN0U?oc=5",
-      "description": "Meta's AI Chief Warned That Artificial Intelligence Could Hollow Out the Economy, Report Reveals  News18",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T08:15:22+00:00"
+      "id": "6a249c933b",
+      "title": "AI に動画を自動投稿させる前に入れた「検査に通った物しか出ない」関門",
+      "url": "https://zenn.dev/kazpn/articles/reel-autopost-gate",
+      "description": "Instagram のリールを、AI（Claude Code）に作らせて、Cloudflare Workers から決まった時刻に自動で投稿しています。 自動にするときに一番こわかったのは、検査していない動画が、気づかないうちに出ていくことでした。AI は「直しました」「確認しました」と言えますが、言っただけでは、出ていく物が検査した物と同じだとは限りません。 そこで、投稿の直前に「検査に通った物でなければ出さない」関門を、コードと試験で入れました。この記事はその作りの記録です。 動画を作る（AI が台本・声・画面を組み立てる） 検査する（字幕のはみ出し・声の読み間違い・表紙の有無など）...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-30T08:22:52+00:00"
     },
     {
       "id": "5dd5fe7d98",
@@ -613,14 +1193,14 @@
       "published": "2026-12-30T06:49:52+00:00"
     },
     {
-      "id": "a3f703eb2c",
-      "title": "AI survey: 39 percent in Italy look ahead pessimistically - italien.news",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcGJFZUlFSU5lNVdXUUtFUXNqUS1kaXRZVmxmZnozUzNLR0hSdEd6V3pFeDRsaEtvNzZVTUNCdlNkYWhiN0pfVXRJdVhUYzBqVW5yTVFvekx0SVpaanhNalZfWXRLT2xrbzFEekMxaS1rNy1JZEZzc0ZFbEdOQmo0NzhR?oc=5",
-      "description": "AI survey: 39 percent in Italy look ahead pessimistically  italien.news",
-      "source": "Google News - AI",
-      "lang": "en",
+      "id": "bdc0c1eace",
+      "title": "グーグルの生成AIコード、サイバー攻撃で盗難 システムに侵入 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ENHZzeHFEaVNpbjdZcGpUNGJha1gwb1dyVmZ0cEdnS2pZSjRmWHVSVWtZYUtDV1FrRHNkT0RTLXNpM2V2TlhfY2RXaVVjcy10WGNMZm5sX09PYTZLc2ptQ3FobjBwWmlo?oc=5",
+      "description": "グーグルの生成AIコード、サイバー攻撃で盗難 システムに侵入  毎日新聞",
+      "source": "Google News - AI (JP)",
+      "lang": "ja",
       "category": "General",
-      "published": "2026-12-30T06:40:39+00:00"
+      "published": "2026-12-30T06:43:39+00:00"
     },
     {
       "id": "c6ce494d83",
@@ -643,16 +1223,6 @@
       "published": "2026-12-30T06:00:48-05:00"
     },
     {
-      "id": "18da24ed8c",
-      "title": "Meta AI Chief Sparks Outrage Over Leaked Comments About Humanity’s Future - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWkU4bnJsS1lxNzNLWEV3aF9HQ0x4eExtUU1uOUNoa1BBYk9qbVFDTnJvN0RjeFVyelZ5SnQ0VmlERS1NWDlDemNlclZGUW16dkxjemN6ZWNyM2tXT3VlV25XeFRqMTB0TWxFbzhmM1hsYndJZ1hQRXN3ZnlSNzFTQmtVNVNFMVdkUkZiY0JLZEZUazk0S1hsZEZHRmI5ME12OXBn?oc=5",
-      "description": "Meta AI Chief Sparks Outrage Over Leaked Comments About Humanity’s Future  Coinpaper",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T05:00:54+00:00"
-    },
-    {
       "id": "c524d495c4",
       "title": "NY市が公立校で生成AIを原則禁止 子どもを守る狙い (2026年12月30日掲載) - ライブドアニュース",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85RTV2M0VUWHlfUXYweHdRMlM2ZVlMVm8wVHg0VWRYZ3N5SVNzUDdud2FITkJ2aE41dDBRTmdGUG9CTktzZTJqQkptek9sRFdndXhyd1czRUM1Z3RwaXc?oc=5",
@@ -661,16 +1231,6 @@
       "lang": "ja",
       "category": "General",
       "published": "2026-12-30T05:00:00+00:00"
-    },
-    {
-      "id": "0b0c0469c5",
-      "title": "Meta AI Chief Apologizes After Profanity-Laced Speech Predicting AI Will Replace Humans - People.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXpUSzc4YkEweDNFRW9nekVwVjRMOUQ1NU0tSlFUNlg1TVJ5aG00OXFhdFRqeW52d0dYSTZPRWNLcEVPTFpoaWJhZXdTSnRwYi1QbGozUTZSUkNZcnFDQl80SHBnQkh0Q2IwS09neldNR09JTG51alo2R25acFdiUFdhcGpWOGpvMGduam5DOTVocVNERWQyVHl6ejZZOE1mZTVwMVpKaFZXME1PZzVKZzR2d25tWnM?oc=5",
-      "description": "Meta AI Chief Apologizes After Profanity-Laced Speech Predicting AI Will Replace Humans  People.com",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T04:58:19+00:00"
     },
     {
       "id": "886c9562cc",
@@ -693,16 +1253,6 @@
       "published": "2026-12-30T04:53:23+00:00"
     },
     {
-      "id": "9a39af71f9",
-      "title": "AI impersonation scams could be a major threat in 2027, tech expert warns - WGEM",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOam9ON2tzZFpNd1VNeDd3SmtLTmJGUjB5LUhGd1FaNjkxTlBMckxkT2Q5TGt6TVJLOGNvNW1PMjdmQWtHN0kxS3h2MXFQXzFyMWJ4WEJHNFE3NmFwQXRQb0VabkhIZnV1ZjBTRVk4NjNBd0NPRFdNaXctLU1NUlpUMWRxel9tYmhadlFHcm5td2hjTTlKS21obF8weUE3SHd4azdESURiUS1nZw?oc=5",
-      "description": "AI impersonation scams could be a major threat in 2027, tech expert warns  WGEM",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T04:48:00+00:00"
-    },
-    {
       "id": "186b1fccf6",
       "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVXdxSDUyb0x6d0ZNNVZvS053SVJZN2EwS0tVUmVQTXBzVmlqSVY1SnhLT0dBR0tXNmQ4R0NlRm1Sa2dRRWJRNVZIdzQ1N3dKeTladGdjd1pfdGRjS0U0eWZDS1ZEcEtTajZQSQ?oc=5",
@@ -713,16 +1263,6 @@
       "published": "2026-12-30T04:45:24+00:00"
     },
     {
-      "id": "1bbbf5c310",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5",
-      "description": "Google says cutting-edge AI code stolen in Christmas hack  BBC",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T03:43:45+00:00"
-    },
-    {
       "id": "3255267113",
       "title": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak - South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ2ExYVp1Rzd5TFg5T1pIdm9lM0JWR3I2c2s2OFNwNjlERl9GM0R0VUUxYTNOdjVOSEhxbk1tNG1VYlU1Nkx5Ni1rU3haUW1HVE9BRHVFZU1FME5maWRnc3ZVbWUyd3VJbHJ3TVJZT2ZHT0FvR3pSM1J3ZGVONkdyeWpOVGhyal8zN0ViY2gtZ2tmdjJDMzNZVkdVR2NWSVVvX3ROU0JGR2hUZWY3dTRibVRkbGtBTWJrOEg0bFk5T3dhUVFwZElFNGM2SFhFcy0xWGh4ZlBn0gHWAUFVX3lxTE5ieTdBWXR2cjN3c29PWGJSdVdMOC1pRnloSldYaXlKN2ZtMWx5MEZ0cWYxLVdvS3VmaUJQSmgwQ29MdS0taVFSMDJwMEdMUUpNdkp2VlNnNG1RMUhDa3ZndHJ3RVh4QUNwTjd0TENrQ2ltQTV3dVo2SVNraDk0QUlwNGl0UFM0VlYyOGViZWZ1Y05VMGlFUU9PODNvNHRBaU5rSnNnZzUzQ051LThtalI3R2xEY3RqMW1rU3AyQ2JpQndkSWthWFp4OWYwOHI2RmMwQ1RRUUE?oc=5",
@@ -731,16 +1271,6 @@
       "lang": "en",
       "category": "General",
       "published": "2026-12-30T03:36:22+00:00"
-    },
-    {
-      "id": "7f818c9c89",
-      "title": "Meta AI Chief Told Tech Moguls That AI Will Out-Compete Human 'R*tards', Maybe Hollow Out 'the Entirety of Human Society' - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcFhkMFIzQjRzeVRCdGhqZ1d3T2toeFg3eEtLVlZQV0FkV2ZYWnpkbTVDTVV0TDlrcFd1WGp4ZENiVlZOTUs2MmNEc3R5cjZwSGxhTGwwZHhYR0FxTVZXVVdKUmNZdjBUaWJJNHRoSVNCVl9YN2pkZEJIMXpqRFFtVUFkTEphY1I1cUpheEp1bEdXUkhHUWZJdlNaZEdDTF90cnR4LVd4SEpaQ1Mzc05ZbzdEbmVhdGZUSVdMTU9jOGpaOTlGYVNxOGl1eVk1OUYzZURYVDFncXpnZk1QWGpZ?oc=5",
-      "description": "Meta AI Chief Told Tech Moguls That AI Will Out-Compete Human 'R*tards', Maybe Hollow Out 'the Entirety of Human Society'  Gizmodo",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T03:12:30+00:00"
     },
     {
       "id": "1d5aecb69d",
@@ -793,16 +1323,6 @@
       "published": "2026-12-30T01:53:17+00:00"
     },
     {
-      "id": "850c1b0fe9",
-      "title": "New AI Regulations Are Coming to California - Independent Voter News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HRERHNDFENVhDY1hvZ2l0ZkFTaF9vU1N0NXNya1Y2WWpCQWN4LWlUMVVVdWJSSGRiV1FTSmlQbks4UFMtemF0MWpEOEZpZ3dZM1VJZUFDNGtfd0Q3UF83M1dmRDE0NEFxd2hF?oc=5",
-      "description": "New AI Regulations Are Coming to California  Independent Voter News",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-30T01:40:54+00:00"
-    },
-    {
       "id": "42f5e66a2b",
       "title": "車選びの生成AI利用は40.4%、最終決定の決め手にする人は3.2%──質問後は96.8%が裏取り【WEBマーケティング工房・250名調査】 - イザ！",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EYU9DbnBDRFluQ3FoS2ZiNmdaVmItM0pTb3pOdzlWb01xT0JPeTBVNUFvUUJhZXY0aG5ZdnUxWnF6YlFnTENtRmZHRHFlSmh0S1hhVEkwd21Jc20xV3M2akxXZW9EeDVuS2F1WWF4eVUzSU9ycF95NEhB?oc=5",
@@ -811,16 +1331,6 @@
       "lang": "ja",
       "category": "General",
       "published": "2026-12-30T01:10:00+00:00"
-    },
-    {
-      "id": "ae596600d4",
-      "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 - 千葉テレビ放送株式会社",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPV0hMVVFrNlo2RHh0MFVCakl3cFF4aXRCdjQza1NpMVBaQ1BTYlRzV1o5amtaeUFTSTRFb1dEalkxM0NfcEZ5TGRLVVRWQnZKak9OMTk3VTRfZnhYdEM4?oc=5",
-      "description": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果  千葉テレビ放送株式会社",
-      "source": "Google News - AI (JP)",
-      "lang": "ja",
-      "category": "General",
-      "published": "2026-12-30T01:03:30+00:00"
     },
     {
       "id": "09ffc8ea11",
@@ -833,16 +1343,6 @@
       "published": "2026-12-30T01:00:00+00:00"
     },
     {
-      "id": "4b9949b4df",
-      "title": "Laravel GoのためのGo入門",
-      "url": "https://zenn.dev/kawax/books/laravel-go-tutorial",
-      "description": "PHPとLaravelには慣れているがGoはAI任せ、という人向けの入門書。PHPとGoのコードを並べて対比しながら、AIが生成したLaravel for Goのコードを読んで、自分で直せるようになることを目指します。型・エラー値とnil・interface・goroutineから、ハンドラとモデルの実例までを扱います。",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-30T00:46:41+00:00"
-    },
-    {
       "id": "4bac26b3c1",
       "title": "文科省の生成AIガイドライン素案、一律禁止はせず――高校生の47%が利用経験 - shiritomo",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GcFk1bF8xYlFrTUdUMlc2al90dkJyNE41enA4Y0hjclJ3MDBzSHBtVTVCZ0w0UE55TlpXVFc0dVU3dw?oc=5",
@@ -853,56 +1353,6 @@
       "published": "2026-12-30T00:46:39+00:00"
     },
     {
-      "id": "898dd4d8fd",
-      "title": "DatabricksとSnowflake、別の名前で同じものを5つ作っている",
-      "url": "https://zenn.dev/y0shidahr/articles/72d0f7b2cae7ad",
-      "description": "2026年の Databricks と Snowflake の発表を、6月の年次イベントから12月まで並べてみました。2社は別の名前で、ほぼ同じものを5つそろえていました（Postgres の2つは2025年に発表され、2026年に大きく進んだもの。Snowflake の Interactive Analytics は2025年12月に GA です）。 業務の言葉とデータを結びつける「オントロジー」 分析基盤の中で動く Postgres 人が見ていなくても動き続けるエージェント 待たせない分析 Kafka 互換の取り込み口 GA になったもの、プレビュー中のもの、まだ「もうすぐ（soon...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-30T00:46:15+00:00"
-    },
-    {
-      "id": "be3eb48996",
-      "title": "Claude Code で使っていなかった人気スキル集 superpowers を外して、API 料金で月 50 ドル分の無駄をなくした話",
-      "url": "https://zenn.dev/minami0810sts/articles/drop-superpowers-plugin",
-      "description": "Claude Code に入れていた人気のスキル集 superpowers を、2026 年 11 月に外した。きっかけは、スキルが呼ばれた回数を数えたことだ。 直近 30 日で、スキルの呼び出しは全部で 1,316 回あった。そのうち superpowers のスキルは 0 回だった。 それでも、セッションを始めるたびに、superpowers の説明文は自動で読み込まれていた。1 か月の合計で約 720 万字になる。使っていないスキルの説明を、毎回 Claude に読ませていたことになる。 会話の途中で読み直す分も足し、API の料金に換算すると、少なく見ても月に 50 ドル分になる...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-30T00:43:09+00:00"
-    },
-    {
-      "id": "2c73e3eb29",
-      "title": "国がAI駆動開発のルールを書いた：DS-930で開発者が押さえる5つの記載",
-      "url": "https://zenn.dev/xim2jp_tokyo/articles/neta-75-zenn-summary",
-      "description": "2026年12月17日、デジタル庁が「AI駆動開発実践ガイドブック」（DS-930）を公表しました。AIに作業の多くを任せ、判断と責任は人間が負う。国がこの進め方を前提に、本文96ページのルールを書きました。 「AIが生成したから確認していない」「AIが正しいと言ったから」は免責の理由にならない、と原典は書いています（1.4.1、p.17）。政府案件では、発注者が調達仕様書に書いた範囲が受託者の義務になります。 AIが読める範囲は、入力し得る情報として扱う（1.3.2 ⑥）。.env など認証情報のファイルはAIに入力されないようアクセスを制御する 期待結果は人間が確定させ、確定したテス...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-30T00:38:20+00:00"
-    },
-    {
-      "id": "cba0c05e67",
-      "title": "Issueからdevマージまで自走するAI開発基盤を、Mac miniで作ってみた",
-      "url": "https://zenn.dev/m8i_51/articles/d183f5add11e52",
-      "description": "AIに実装をお願いして、PRを作ってもらう。で、PRのレビューも別のAIにお願いして、指摘があったらまたAIに直してもらう。 最後に僕がマージする。 あれ、僕ってAIとAIの間でボールを渡してるだけじゃない？ レビューを自分でやっているならまだわかるんですけど、Claudeとかにレビューをさせるのであれば、僕が間に入る必要ってあんまりないんじゃないかなと。 ということで、GitHubにIssueを起票して、ラベルを付けたら、devブランチにマージされるところまで勝手にやってくれる仕組みを作ってみました。 もちろん本番まで勝手にデプロイされては困るので、今回のお話はdevまでです。 家にあ...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-30T00:27:15+00:00"
-    },
-    {
-      "id": "292bddfc15",
-      "title": "Codexで解説動画をほぼ全自動にする仕組みと2週間で見えた限界",
-      "url": "https://zenn.dev/tmasuyama1114/articles/codex-auto-explainer-videos",
-      "description": "Codex に「新しく4本作って」と本数だけ伝えると、題材選びから調査、台本、絵、音声、YouTube の予約まで進みます。 この仕組みで作った解説動画を、2026年12月12日から公開しています。 2週間あまりたった12月29日の終わりの時点で、公開できたのは12本、再生は合計4,535回でした。そのうち3,543回は1本の動画です。 成功しているとは言い難い数字ですが、コーディング以外で Codex を使う遊びとしてはかなり面白いので、仕組みと、選ばなかった題材と、手を焼いたところをまとめます。 この記事は音声入力をもとに書き、文章の整理を Claude Code に手伝ってもらいま...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-30T00:19:14+00:00"
-    },
-    {
       "id": "1113fa956d",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -911,26 +1361,6 @@
       "lang": "en",
       "category": "Industry",
       "published": "2026-12-30T00:02:26+00:00"
-    },
-    {
-      "id": "4a3f7e9445",
-      "title": "AIエージェントを使うなら知っておきたい、AGENTS.mdの基本",
-      "url": "https://zenn.dev/hyuunyackman/articles/agents-md-basics",
-      "description": "AIエージェントを使った開発では、リポジトリにAGENTS.mdを置くことが多くなりました。今では、6万以上のOSSで使われているそうです。 CLAUDE.mdとの違いも含めて、AGENTS.mdがどういうファイルなのかをあらためて見直してみます。 AGENTS.mdは、AIエージェントへの指示を書いておくファイルです。新しく入った人に引き継ぎメモを渡すように、作業の前に知っておいてほしいことを書きます。 プロジェクトのフォルダのいちばん上に、AGENTS.mdという名前で置きます。書き方に決まりはなく、Markdownで自由に書けます。 もともと、指示を書くファイルは、AIエージェント...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-30T00:00:07+00:00"
-    },
-    {
-      "id": "3c92ea06ce",
-      "title": "物差しをAIに預けないための指示の書き方",
-      "url": "https://zenn.dev/asagi_lab/articles/ai-judgment-yardstick-prompts",
-      "description": "AIに仕事を任せるほど、「良いかどうか」の判断までAIに寄っていきます。私は個人事業の段取りをClaude Code（パソコン上で動くAIの作業ツール）で動かしていて、決めるのを自分の側に残すための指示をいくつか置いています。この記事では、その書き方と、それでも防げていないことを書きます。 考え方のほうはnoteに書きました。 「どうしますか？」と開いて聞かれると、選択肢の洗い出しから自分でやることになります。かといって推奨を2つ出されると、判断がそのまま戻ってきます。そこで次の形にしています。下の指示文は、実際に使っている決まりを人に渡しやすいように書き直したものです。 次点の条件があ...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-30T00:00:06+00:00"
     },
     {
       "id": "5500238fdf",
@@ -4567,436 +4997,6 @@
       "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
       "url": "https://arxiv.org/abs/2612.45639",
       "description": "arXiv:2612.45639v1 Announce Type: new \nAbstract: Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prom",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "11fdb7b356",
-      "title": "Whose Stance Is It? Political Persona Prompting in LLM Stance Classification",
-      "url": "https://arxiv.org/abs/2612.45650",
-      "description": "arXiv:2612.45650v1 Announce Type: new \nAbstract: Large language models are widely used to identify a text's stance towards a topic. We examine whether assigning a model a political persona helps it read another author's stance more sensitively, or whether that role distorts its predictions. Across e",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "5687b677e8",
-      "title": "Morphological Discovery in Sister Reading Traditions: The Waw-Consecutive in Samaritan Hebrew",
-      "url": "https://arxiv.org/abs/2612.45666",
-      "description": "arXiv:2612.45666v1 Announce Type: new \nAbstract: Biblical Hebrew is known mostly through reading traditions, including the Jewish Masoretic Text (MT) and the Samaritan Pentateuch (SP). The two largely share a consonantal text but differ in unwritten pronunciation, which hides differences in their mo",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "269889e4eb",
-      "title": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
-      "url": "https://arxiv.org/abs/2612.45716",
-      "description": "arXiv:2612.45716v1 Announce Type: new \nAbstract: Agentic reinforcement learning (RL) trains language models in real environments (search engines, code interpreters). As real data prevent model collapse, it is often assumed immune to knowledge collapse. Yet the environment only scores answers and nev",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "edd77255d0",
-      "title": "What Does a Training Token Buy? Contextual Information Gain Beyond Perplexity Across Open Model Suites",
-      "url": "https://arxiv.org/abs/2612.45730",
-      "description": "arXiv:2612.45730v1 Announce Type: new \nAbstract: A held-out loss can fall because a language model uses its context better, or because its expectations before it sees any context improve. A loss curve alone cannot tell the two apart, because the loss sums both contributions. We separate them by scor",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "a72051226a",
-      "title": "Privasis Enterprise: Learning Need-to-Know Text Sanitization from the Sharing Context",
-      "url": "https://arxiv.org/abs/2612.45799",
-      "description": "arXiv:2612.45799v1 Announce Type: new \nAbstract: The same information may be essential to one recipient yet confidential to another. Can language models adapt their disclosure decisions accordingly? We introduce Privasis Enterprise, a benchmark and training corpus for need-to-know sanitization. By p",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "7edb5ffbb3",
-      "title": "Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection",
-      "url": "https://arxiv.org/abs/2612.45860",
-      "description": "arXiv:2612.45860v1 Announce Type: new \nAbstract: Effective long-context training requires documents with meaningful long-range dependencies, not merely long documents. Existing model-based selectors broadly follow two approaches: prediction-based contrast and attention-based measurement. Prediction-",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "c5db93732f",
-      "title": "PanGlyph: Expanding VLMs to the long tail of writing systems",
-      "url": "https://arxiv.org/abs/2612.45915",
-      "description": "arXiv:2612.45915v1 Announce Type: new \nAbstract: Much of the world's writing lives in printed documents, which offer a breadth and quality of data that web pages sometimes lack. Yet most vision-language models (VLMs) read fewer than ten scripts well, and OCR evaluation rarely goes beyond Latin and C",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "ce678bc1f9",
-      "title": "PREVENT: Preventing Premature Handoff in Service Agents",
-      "url": "https://arxiv.org/abs/2612.45922",
-      "description": "arXiv:2612.45922v1 Announce Type: new \nAbstract: Large language model (LLM) agents increasingly handle customer service requests, but they often hand off to a human without checking whether the user's request (plan A) can be revised to plan B, a possible alternative that the agent may discover by as",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "4ae67676b9",
-      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
-      "url": "https://arxiv.org/abs/2612.45939",
-      "description": "arXiv:2612.45939v1 Announce Type: new \nAbstract: Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the ",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "cb104792e7",
-      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-      "url": "https://arxiv.org/abs/2612.45943",
-      "description": "arXiv:2612.45943v1 Announce Type: new \nAbstract: The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "f7fa4eab8e",
-      "title": "Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates",
-      "url": "https://arxiv.org/abs/2612.45945",
-      "description": "arXiv:2612.45945v1 Announce Type: new \nAbstract: Training Transformers with higher learning rates can shorten training and improve the final loss, but it often triggers loss spikes and divergence. We propose X0R, a simple modification that, at the input of every block, adds the token embedding resca",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "7970ed410e",
-      "title": "After the Lookup: Temporal Query Rebasing for Long-Horizon Memory",
-      "url": "https://arxiv.org/abs/2612.45998",
-      "description": "arXiv:2612.45998v1 Announce Type: new \nAbstract: In long-horizon memory tasks, retrieving relevant evidence can itself accomplish part of the reasoning required to answer a user's question. However, presenting the original question alongside the retrieved evidence leaves the language model to determ",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "19cc81125a",
-      "title": "ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition",
-      "url": "https://arxiv.org/abs/2612.46020",
-      "description": "arXiv:2612.46020v1 Announce Type: new \nAbstract: Fongbe marks lexical and grammatical tone with diacritics, yet the transcriptions used to train speech recognisers omit many of them: two transcriptions of the same recording disagree on about 4% of tones, mostly because a high tone was left unwritten",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "51ae09de12",
-      "title": "FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.46042",
-      "description": "arXiv:2612.46042v1 Announce Type: new \nAbstract: Target quantization accelerates speculative verification, making draft execution cost increasingly important. W4A4 drafting reduces this cost, but lower verifier agreement can offset the gain. On DFlash and DSpark, the conditional-acceptance gap to a ",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "71e72eca1d",
-      "title": "EduGrade-All: Diagnosing Multimodal LLMs at Knowledge-Point Granularity on Authentic K-12 Student Work",
-      "url": "https://arxiv.org/abs/2612.46072",
-      "description": "arXiv:2612.46072v1 Announce Type: new \nAbstract: Multimodal Large Language Models (MLLMs) have achieved rapid progress across vision-language domains and are increasingly adopted for real-world applications such as automated schoolwork grading. Authentic homework grading demands end-to-end visual pe",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "5013ea9b3c",
-      "title": "Few Seeds Are Not Enough: Prompt Expansion for Speculative Drafter Adaptation",
-      "url": "https://arxiv.org/abs/2612.46107",
-      "description": "arXiv:2612.46107v1 Announce Type: new \nAbstract: Adapting speculative draft models to a new workload typically assumes access to abundant in-domain prompts or continuing user traffic. We study a cold-start regime in which only a few real prompts are available and ask whether on-policy adaptation can",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "1d754d06be",
-      "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading",
-      "url": "https://arxiv.org/abs/2612.46110",
-      "description": "arXiv:2612.46110v1 Announce Type: new \nAbstract: Evaluating open-ended responses is central to LLM-as-a-Judge systems, process reward modeling, and educational grading. Valid answers can differ in both reasoning and content: a student may pose a different valid question about a chart, defend an unex",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "92f7ec5ab4",
-      "title": "Keepace.ai 1.5: Better Workout Design by Internalizing Domain Expertise",
-      "url": "https://arxiv.org/abs/2612.46160",
-      "description": "arXiv:2612.46160v1 Announce Type: new \nAbstract: Keepace.ai 1.5, the second release of our sports-and-health language model, designs a workout better than Keepace.ai 1.0, and the domain expertise behind the design is now held by the model instead of supplied by the prompt. Keepace.ai 1.0 was given t",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "6c37c0e390",
-      "title": "TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations",
-      "url": "https://arxiv.org/abs/2612.46241",
-      "description": "arXiv:2612.46241v1 Announce Type: new \nAbstract: Long-term memory for multi-party conversations must connect contributions across speakers without losing the original conditions under which they hold. Recent systems organize facts, profiles, or evidence chains, but recovering relevant sources and se",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "2b1d7dcb49",
-      "title": "NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi",
-      "url": "https://arxiv.org/abs/2612.46332",
-      "description": "arXiv:2612.46332v1 Announce Type: new \nAbstract: End-to-end spoken language models have demonstrated significant advances in speech understanding and generation. However, Gulf Arabic dialects remain underrepresented in existing research. We introduce NAJD (Najdi Audio for Joint Dialogue), a paramete",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "4ba94f4fe4",
-      "title": "BanglaGram: A Large-Scale Machine-Checked Resource for Bengali Grammar in Lean 4",
-      "url": "https://arxiv.org/abs/2612.46343",
-      "description": "arXiv:2612.46343v1 Announce Type: new \nAbstract: A proof can establish a property of a Bengali word form while leaving its grammatical restrictions unspecified. BanglaGram links 2,098 entries from two Bengali grammar textbooks to Lean 4 definitions, theorems and proofs. Each entry records its source",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "7c73906aca",
-      "title": "Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them",
-      "url": "https://arxiv.org/abs/2612.46372",
-      "description": "arXiv:2612.46372v1 Announce Type: new \nAbstract: Interpretability methods find hidden-state subspaces that we trust to explain, monitor and edit models. Distributed alignment search (DAS), a leading method, finds and tests a subspace with the same operation: swapping its content between inputs and c",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "a0129388fd",
-      "title": "When Faster Tokens Slow Down Reasoning: Exact-Decode Early Stopping Beyond Per-Token Approximation",
-      "url": "https://arxiv.org/abs/2612.46492",
-      "description": "arXiv:2612.46492v1 Announce Type: new \nAbstract: Approximate inference methods such as sparse attention and quantization accelerate single decoding steps, yet often make reasoning models write longer chains until derivations hit token limits and lose accuracy. We prove an exact formula linking step-",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "83e3cda714",
-      "title": "Intrinsic Dimension of text embeddings as a criterion for LLM model benchmarking",
-      "url": "https://arxiv.org/abs/2612.46511",
-      "description": "arXiv:2612.46511v1 Announce Type: new \nAbstract: The purpose of our work consists in providing a reliable new topological criterion for benchmarking LLMs' text embedding information content. We benchmark LLM text output by computing the Intrinsic Dimension (ID) of text embeddings and establish that ",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "7e8dc506b6",
-      "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
-      "url": "https://arxiv.org/abs/2612.46545",
-      "description": "arXiv:2612.46545v1 Announce Type: new \nAbstract: Code interpreter (CI) agents complete tasks by running Python across files and local services, where what code can reach often exceeds what a task authorizes. CI safety benchmarks often test how agents respond to harmful requests or prompt injections.",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "bcbe4ec9fc",
-      "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
-      "url": "https://arxiv.org/abs/2612.46553",
-      "description": "arXiv:2612.46553v1 Announce Type: new \nAbstract: Memory systems for LLM agents increasingly let code, rather than the model, decide what a new statement replaces, maintaining one current value per key. This rule is only as good as its keys. We study what a declared schema must provide to make it saf",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "9f41eb1017",
-      "title": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
-      "url": "https://arxiv.org/abs/2612.46587",
-      "description": "arXiv:2612.46587v1 Announce Type: new \nAbstract: Before a medical visit, a patient asks an AI assistant, \"What could this be, and can it wait?\" Both answers may hinge on a symptom the patient mentions only if asked. Scoring advice alone cannot distinguish better questioning from better use of the sa",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "f224a2adda",
-      "title": "RhaetoChat: Post-edited Chat Data for Rhaeto-Romance Languages",
-      "url": "https://arxiv.org/abs/2612.46697",
-      "description": "arXiv:2612.46697v1 Announce Type: new \nAbstract: We present a dataset of machine-translated prompts and high-quality post-edited responses for nine Rhaeto-Romansh (six Romansh and three Ladin) varieties. The dataset contains 352 human-written German prompts, selected from the publicly available OASS",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "d36ab48149",
-      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
-      "url": "https://arxiv.org/abs/2612.46746",
-      "description": "arXiv:2612.46746v1 Announce Type: new \nAbstract: In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "dd94d4aa8e",
-      "title": "Investigating Memorization of Training Data in Large Language Models for Personalized Federated Learning",
-      "url": "https://arxiv.org/abs/2612.46765",
-      "description": "arXiv:2612.46765v1 Announce Type: new \nAbstract: Large language models (LLMs) are known to memorize portions of their training data, raising confidentiality and copyright concerns. While memorization in federated learning (FL) has recently gained attention, it remains unexplored in personalized fede",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "fcf429d6e1",
-      "title": "Darija-IFEval: A Human-Reviewed Benchmark for Instruction Following in Moroccan Arabic",
-      "url": "https://arxiv.org/abs/2612.46787",
-      "description": "arXiv:2612.46787v1 Announce Type: new \nAbstract: We present Darija-IFEval, a human-reviewed adaptation of English IFEval for Moroccan Arabic. A native speaker of Moroccan Darija reviewed the 541 prompts translated by Gemma and checked the scoring rules for each prompt, retaining 520 prompts with 778",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "f375054b68",
-      "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
-      "url": "https://arxiv.org/abs/2612.46851",
-      "description": "arXiv:2612.46851v1 Announce Type: new \nAbstract: Agents are increasingly given control over our lives, from answering our emails and writing our code to posting on social networks on our behalf. Yet, multi-agent LLM research measures coordination only in what agents do, rarely in when they act. The ",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "02aafd43c1",
-      "title": "Before Words: Path Signatures for Pre-Generation Error Prediction in Language Models",
-      "url": "https://arxiv.org/abs/2612.46864",
-      "description": "arXiv:2612.46864v1 Announce Type: new \nAbstract: Predicting errors before a language model generates an answer could help determine when to retrieve supporting evidence or defer a response. We introduce Before Words, a probe that estimates the risk of an incorrect answer from a single forward pass o",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "3399f81ce6",
-      "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
-      "url": "https://arxiv.org/abs/2612.46964",
-      "description": "arXiv:2612.46964v1 Announce Type: new \nAbstract: Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeB",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "f9ec607f8d",
-      "title": "AfriCC: A Community-Seeded, Quality-Filtered Common Crawl Corpus for 254 African Languages",
-      "url": "https://arxiv.org/abs/2612.46969",
-      "description": "arXiv:2612.46969v1 Announce Type: new \nAbstract: Most African languages have little or no text in web corpora. Where there is text, the pages are few, spread over many small websites, and often mislabelled by the language identification (LID) models used to build general crawls. To address this, we ",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "649f51971d",
-      "title": "An Audited LLM Framework and Synthetic Text Dataset for Structuring Rectal Cancer MRI Narratives",
-      "url": "https://arxiv.org/abs/2612.46971",
-      "description": "arXiv:2612.46971v1 Announce Type: new \nAbstract: Objective: To develop an auditable framework and paired synthetic dataset for evaluating the conversion of rectal cancer MRI staging narratives into structured reports. Materials and Methods: A template based on European Society of Gastrointestinal an",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "1f8c938de1",
-      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.47059",
-      "description": "arXiv:2612.47059v1 Announce Type: new \nAbstract: Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) slidin",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "2b86aac92e",
-      "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
-      "url": "https://arxiv.org/abs/2612.47078",
-      "description": "arXiv:2612.47078v1 Announce Type: new \nAbstract: A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "f7b3dc49f3",
-      "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
-      "url": "https://arxiv.org/abs/2612.47103",
-      "description": "arXiv:2612.47103v1 Announce Type: new \nAbstract: Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical k",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "8def53baca",
-      "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
-      "url": "https://arxiv.org/abs/2612.45402",
-      "description": "arXiv:2612.45402v1 Announce Type: cross \nAbstract: The rapid advancement of generative artificial intelligence has catalyzed a paradigm shift in quantitative finance, transitioning from traditional point forecasting toward comprehensive financial time-series generation (FTSG) across extrapolation, i",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "e363473c42",
-      "title": "Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
-      "url": "https://arxiv.org/abs/2612.45579",
-      "description": "arXiv:2612.45579v1 Announce Type: cross \nAbstract: We report the complete training of Rootstock-1B, a 1.084B-parameter English and Python language model, on a single RTX 3090 over about six months. A 681M-parameter model was pretrained on 39.8B tokens, grown in depth to 1.084B parameters and trained",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "21b85f7924",
-      "title": "TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers",
-      "url": "https://arxiv.org/abs/2612.45637",
-      "description": "arXiv:2612.45637v1 Announce Type: cross \nAbstract: Language models based on Transformers form predictions from internal representations that are refined through successive computational operations. Looped Transformers make this refinement explicit by reusing the same layers before selecting an outpu",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-30T00:00:00-05:00"
-    },
-    {
-      "id": "df9e02cd59",
-      "title": "A Second Look at System One: What Reranking Benchmarks Miss",
-      "url": "https://arxiv.org/abs/2612.45640",
-      "description": "arXiv:2612.45640v1 Announce Type: cross \nAbstract: Standard scoring gives no credit for unjudged passages. How much can this affect a comparison between retrieval systems? We reproduced the matched System One comparison at 8B. A dedicated reranker beat the decision model Kev on all ten collections. ",
       "source": "arXiv cs.CL",
       "lang": "en",
       "category": "Research",
