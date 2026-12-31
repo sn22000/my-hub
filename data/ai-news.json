@@ -1,46 +1,276 @@
 {
-  "updated_at": "2026-12-31T11:58:32.914988+00:00",
+  "updated_at": "2026-12-31T19:38:36.232764+00:00",
   "total": 500,
   "articles": [
     {
-      "id": "bec765f010",
-      "title": "Continuous Batchingとは？ LLMの同時推論で待ち時間を短くする仕組み",
-      "url": "https://qiita.com/code_penguin/items/749eb4e12360ef2bfbcc",
-      "description": "はじめに\n前回は、複数のトークン候補をまとめて検証するSpeculative Decodingを紹介しました。\n今回は、複数のユーザーが同時にLLMを利用する場面を考えてみます。\nある人は「この文章にタイトルを付けて」と依頼し、別の人は「このコードを詳しく解説して」と依頼...",
+      "id": "09aa6cb813",
+      "title": "コンテキストが溢れたらどうする？Claude Code 長時間タスク生存ガイド",
+      "url": "https://qiita.com/ohe009528/items/f7c22efc0a17d0503add",
+      "description": "この記事は筆者の技術ブログ Hippo's Tech Blog の日本語版クロスポストです。全シリーズの最新アップデート・トラブルシューティング早見表はオリジナルブログで公開しています。\n\n以前、Claude Code を使って 20 本のドキュメントを一括リライト...",
       "source": "Qiita AI Tag",
       "lang": "ja",
       "category": "Community",
-      "published": "2026-12-31T20:40:06+09:00"
+      "published": "2027-01-01T04:05:03+09:00"
     },
     {
-      "id": "0bc815e041",
-      "title": "MacからAndroid 4台にCodexの仕事を分担してみた",
-      "url": "https://qiita.com/bbolwk/items/0d8974e2f8d8f4801ba7",
-      "description": "Macで開発しながら、レビューやテストを別のCodexに任せたい場面が増えてきました。そこで、手元のAndroid 4台をSSHでつなぎ、仕事の割り当てから結果回収までをMacで管理する仕組みを作りました。\nダッシュボードでは、端末を部屋、セッションを人物に見立てています。...",
+      "id": "86cff236b4",
+      "title": "LLMに採点させたら、順位の方が先に壊れた",
+      "url": "https://qiita.com/apitory/items/e219dc327633a7eb54bf",
+      "description": "日本語モデルの評価をやっていて、一番先に疑ったのはモデルじゃなくて採点役の方だった。\n抽出みたいに答えが決まっている問題は機械で照合できる。困るのは要約と敬語で、「だいたい合っている」を誰が判定するのか、という話になる。LLMに判定させるのが一番楽なのだけど、調べるほど順位...",
       "source": "Qiita AI Tag",
       "lang": "ja",
       "category": "Community",
-      "published": "2026-12-31T20:33:26+09:00"
+      "published": "2027-01-01T03:31:49+09:00"
     },
     {
-      "id": "be17a21219",
-      "title": "耐熱を超えた部品は0個。それでも会話35分で電源が切れる熱の話",
-      "url": "https://qiita.com/trailfusion_ai/items/afeee45b10aa10db3cb5",
-      "description": "「熱は何がダメなんですか？どの部品がダメなんですか？耐熱が何度で、現状何度ですか？」\n12月24日の夕方、私がAIに送った質問です。熱が厳しいという報告は来ていました。でも、何が困るのかが分かりませんでした。\n\n答えは意外なものでした。耐熱を超えている部品は、計算上1つもな...",
+      "id": "ca69853181",
+      "title": "【海外テック動向】Nim新コンパイラ・Wayland・MacローカルLLM",
+      "url": "https://qiita.com/tanakanekosuke/items/94a150d56a289201335f",
+      "description": "最新の海外エンジニアコミュニティ（Hacker News等）では、言語処理系のモダン化、Linuxデスクトップ環境の刷新、そしてエッジ環境におけるローカルLLMの最適化が大きな話題となっています。\n今回は、開発者の生産性と開発環境を大きく進化させる可能性を秘めた「Nimon...",
       "source": "Qiita AI Tag",
       "lang": "ja",
       "category": "Community",
-      "published": "2026-12-31T20:25:59+09:00"
+      "published": "2027-01-01T02:57:57+09:00"
     },
     {
-      "id": "567da53d17",
-      "title": "Airbnbの機能80%増は本当にAIのおかげ？発表の数字を読み解く",
-      "url": "https://qiita.com/kinamocchi_tech/items/ca5c4bbcdac47c5486ef",
-      "description": "📺 この記事は YouTube チャンネル きなこもっちーのテック深掘り の動画解説記事です。\n▶️ 動画はこちら → Airbnbの機能80%増は本当にAIのおかげ？発表の数字を読み解く\n\n訂正と補足（2026-12-31）: この記事は2026年9月23日の発...",
+      "id": "0d5ff7136e",
+      "title": "【2027年版】Claude / Cursor からPDF・Word・Excel・259言語レイアウト保持翻訳を操作する OmniDoc MCP 導入ガイド",
+      "url": "https://qiita.com/kulleeter/items/5a258d2bb82af52e460e",
+      "description": "2027年、Claude Desktop や Cursor・Windsurf などのAIエージェントに「手元のPDF論文・契約書・Word・Excel・PPTをそのまま読ませて編集・259言語翻訳させたい」というニーズが一気に実用段階に入りました。\n本記事では、ローカルのオ...",
       "source": "Qiita AI Tag",
       "lang": "ja",
       "category": "Community",
-      "published": "2026-12-31T20:11:09+09:00"
+      "published": "2027-01-01T01:26:44+09:00"
+    },
+    {
+      "id": "84fdc61e39",
+      "title": "Two meta sustainability grant and scholarship recipients share impact",
+      "url": "https://sustainability.fb.com/blog/2023/03/24/two-meta-sustainability-grant-and-scholarship-recipients-share-impact/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418780+00:00"
+    },
+    {
+      "id": "af5584d426",
+      "title": "Announcing the winners of the 2022 Foundational Integrity Research request for proposals",
+      "url": "https://research.facebook.com/blog/2023/3/announcing-the-winners-of-the-2022-foundational-integrity-research-request-for-proposals-/",
+      "description": "In September, Meta launched the Foundational Integrity Research request for proposals. Today, we announce the winners of this award.",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418762+00:00"
+    },
+    {
+      "id": "b329b2beb8",
+      "title": "Introducing Segment Anything: Working toward the first foundation model for image segmentation",
+      "url": "https://ai.facebook.com/blog/segment-anything-foundation-model-image-segmentation/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418744+00:00"
+    },
+    {
+      "id": "2fbf912e3f",
+      "title": "Announcing the 2023 Meta Research PhD Fellowship award winners",
+      "url": "https://research.facebook.com/blog/2023/4/announcing-the-2023-meta-research-phd-fellowship-award-winners/",
+      "description": "...",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418726+00:00"
+    },
+    {
+      "id": "9106e3b70e",
+      "title": "Build faster with Buck2: Our open source build system",
+      "url": "https://engineering.fb.com/2023/04/06/open-source/buck2-open-source-large-scale-build-system/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418704+00:00"
+    },
+    {
+      "id": "bfd248436a",
+      "title": "How the metaverse can transform education",
+      "url": "https://about.fb.com/news/2023/04/how-the-metaverse-can-transform-education/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418684+00:00"
+    },
+    {
+      "id": "19c94d0ab7",
+      "title": "A new, unique AI dataset for animating amateur drawings",
+      "url": "https://ai.facebook.com/blog/ai-dataset-animation-drawings/",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418626+00:00"
+    },
+    {
+      "id": "da193e0dfd",
+      "title": "How a non-traditional background led to cutting-edge XR tech",
+      "url": "https://www.metacareers.com/life/how-a-non-traditional-background-led-to-cutting-edge-xr-tech",
+      "description": "",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418607+00:00"
+    },
+    {
+      "id": "bf1c9b2eec",
+      "title": "Every tree counts",
+      "url": "https://research.facebook.com/blog/2023/4/every-tree-counts-large-scale-mapping-of-canopy-height-at-the-resolution-of-individual-trees/",
+      "description": "Meta set a goal to reach net zero emissions by 2030. We are developing technology to mitigate our carbon footprint and making these openly available.",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418586+00:00"
+    },
+    {
+      "id": "3b21cd05ba",
+      "title": "How generational differences affect consumer attitudes towards ads",
+      "url": "https://research.facebook.com/blog/2023/5/how-generational-differences-affect-consumer-attitudes-towards-ads/",
+      "description": "Our research study, in collaboration with CrowdDNA, aims to understand people's relationship with social media ads across different social media platforms.",
+      "source": "Meta Research",
+      "lang": "en",
+      "category": "Lab",
+      "published": "2026-12-31T19:38:31.418548+00:00"
+    },
+    {
+      "id": "6399d2c290",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "published": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "id": "0c0ec72e52",
+      "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+      "description": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports  Reuters",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T19:20:59+00:00"
+    },
+    {
+      "id": "e36db4c76f",
+      "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBacnFlRWM4S1hwSXJHSTRvYVV6V3llTTl1ek1CejZfelY5RW1mY0lERUlZRTUtRDlOdm0zRXNUZU5CRHRZbHpCTmdodC1lWF81RTRYYktGY25QZFNJS3lNMGFzMGZEVXZWQmhWbUxGcktJRm5yZTJ0dFVJS3g?oc=5",
+      "description": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports  Yahoo News Singapore",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T19:17:33+00:00"
+    },
+    {
+      "id": "3440005e3c",
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQdWtwR1NQX1ZYTzRpeDBRYVJ4VnBwTW9aRnNhSENQS3BBOGpVaHNsaV9ucm5DY1dHR0UzcTdfQW1aRDkyYW5FMmNOeEdJMVhGcjEyWHQ2XzBFTXQtWGlNODd1SGI5a1oyWl9CdEl3TF9scEF6cFZFTmdUTTFFYmRvUW9jUjlLX3NsX0UyRl93emlOUjI4ZzNIc1E4eGhnVEVzcVAzY2xmMmJJVFU3SFdYR2FCSHdYeC1HZGh3aTg5MEhyLVdfYnVzdFhTZEdKR0NWRzZxYm1lNlB1YUJkSFpackVxX21JU3hPUjllemZWX0dTc0UySXdkRHNTeC1CUWFmcWZxQ1l2OV9tQnRFVHhjbUJyMmJ2bl9FNlJ5TkRGNHdmcm82T2kxTFhQbw?oc=5",
+      "description": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio  Tom's Hardware",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T19:07:12+00:00"
+    },
+    {
+      "id": "93ed4e3b08",
+      "title": "お題は「人工知能」 生成AIは1分以上、ねづっちさんは数秒 なぞかけ対決で圧勝、その心は… - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWmFEVG0tbzJ5WU1aTnVuQ3RUTUNjT2J3VEl3YWZlMGY5b0h5T29Qc1F1Y3FZREFtbl9qVUV3VnFNekRxbTlybWxlZXR4N1VSaE42X2JJOE13NXgzVHc?oc=5",
+      "description": "お題は「人工知能」 生成AIは1分以上、ねづっちさんは数秒 なぞかけ対決で圧勝、その心は…  沖縄タイムス社",
+      "source": "Google News - AI (JP)",
+      "lang": "ja",
+      "category": "General",
+      "published": "2026-12-31T19:00:00+00:00"
+    },
+    {
+      "id": "cc29d2aa4a",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "published": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "id": "db5e4f42f2",
+      "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion - Security Affairs",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1Fnb3BIam5TMDdfSDVTOEtBRnBRNVEyT1I0X1drYTN2UUU5bURpVnhVQUJQZ19CQ090R1NoUGNsendDZlpVMWx5ckRIYjcyU0ozOVdLSjJrMGJJaDFJNUlk0gG-AUFVX3lxTE43bGRWcU9xX2ktM2RXTUVCemZiandoYVVFaWNyNzRmcVpaMGtqWU8xU1kxNjhqT2Z5a0lwSjdZOVk4ZmNrb0R0UzRyTkdwYVlYRW04bXdUYkg4ZFY0d25IaERubmt4Ui1XTnYwS1l0SmpESFJRMTFCUEZOWEJ2NjVZYmNnRjVoOThicVlORHJMNUp3aUJlRThsVHVTVmpRSkZnV3g2OWtERDlLdkg0VW9TWDc2bHFOcTdadUZFcGc?oc=5",
+      "description": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion  Security Affairs",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T18:29:19+00:00"
+    },
+    {
+      "id": "39e15a34f3",
+      "title": "Can artificial intelligence really help you train better? - Canadian Running Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHlseVU0RW85WmJwVnVPdGNtMkhsSHhINmp4and4MzJpV0NTQ1BHdUVDQnQyOXd6MUQ3eVJqZzdwS0RZOE0wdUxITE94aXY1SFR5aUhmTktDZDZqSnJSRzJhc2tGWUROTmpDeEx3bFpZZkJ4UEJLckw4NTc1Y3RPc19HR3RSUjk3TnVxUmtKdllWdjRRemI4Zm1mNXB4QmIxTWRJ?oc=5",
+      "description": "Can artificial intelligence really help you train better?  Canadian Running Magazine",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T18:27:02+00:00"
+    },
+    {
+      "id": "c042a40e29",
+      "title": "AI intelligence demand to rise sharply as token costs fall: Google exec - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPODZEcXk4MEplTWVxSVpIZlVxOHlCeDlBX1FEaWxBRDlGUHMxYjRkNC0yc2hiOXFaSk1aeDUzdGhTTmh0ZU1SdktWVWNfSUh5R3N5ZTR2ZlQ4dkxUM2QxV1N5UFpraWtXTW04d1ZHeDNCS1M1Z2xsOEJEVjY4MWFCZGlldlhhTFdPai1Rd285TnJxc05QVlNlclcxRXFlRW1Va1R1ZTgxdTloNGppUFNJNFlUX2xqMUxaa2V5bmN0LU5xQWlraHB5ZGFuLXJLaDN2bUtoWmVsTFpTbThqdnRBU3J3Q1RKclFTbVBBZnBPUHfSAfYBQVVfeXFMTnhpR29LSmhtTzNXaElQMnFaUUpMUTNkVW5NVFlNNUd2R3YzS2RPQzA5NHkzMGphRzZvQ2JDbnNrLXBsZVIybWFBd1F0OXpHR0lKRFRaT2hFaGhKYWo3bUFBaFI1Nl9XN2x1VkJwRktSNnRUMC0xWE5BNlV2T01WSURlcjdrUVVfakJZeUJqcEVlYXp6WXJpeUhqanY4UTI1MjF4TkE4cGtKYWRsQV9tNElsaFhUdlJBbTIxcGRKX1pFcW84a3g1WGl3YVFQTHNUS3hFakg0UkhRS2xncHB4MG52UW5NVnQ1RTUtMVlCVHRtcExoOUln?oc=5",
+      "description": "AI intelligence demand to rise sharply as token costs fall: Google exec  Business Standard",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T18:14:00+00:00"
+    },
+    {
+      "id": "d820be68eb",
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "description": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+      "source": "ZDNet AI",
+      "lang": "en",
+      "category": "Industry",
+      "published": "2026-12-31T18:05:08+00:00"
+    },
+    {
+      "id": "6fede92135",
+      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "description": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.\nThe post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics",
+      "source": "MarkTechPost",
+      "lang": "en",
+      "category": "Research",
+      "published": "2026-12-31T17:58:14+00:00"
+    },
+    {
+      "id": "1cba09c093",
+      "title": "This AI ETF Has Beaten Its Peers Over 1, 3, & 5 Years - ETF Database",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzlrdXBYVmFTM3NSSUR6Vzl1d2ZmZlZsVWplOWptWnBrTE5neWJiaG1FT2JienJkdlRnRG9kdXZ1U0hpQm5QcndOZHpzdGNkUWVyN0RPd0FNWXpUSTE4bE44QmpLX21mZzJXQzljU0NQZ0VRME5Ydm5jb0tSdWI5NEduNHdwWUFQN1oyeDNJZFhTaTA?oc=5",
+      "description": "This AI ETF Has Beaten Its Peers Over 1, 3, & 5 Years  ETF Database",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T17:40:05+00:00"
+    },
+    {
+      "id": "c104c205d1",
+      "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5MT2lKUXdMNXpDTHFZNHZwcTVSclhLcHNQaVRUdkpyME1WQlA4cWp5aXNRWnNLYTVxa1RDSVNrbWNaUHlDcGFIbm1JUjlsYWRYTUltZ2JLeFNJN1IxLTc5ZWZoVnpNTnBtUkZSbVhzbFNULW11N0tKT0U0a3J6RVgtQms0ZFFsd0cyTnc1Mm9IVEQ0SW94WEpmY0ppZkk?oc=5",
+      "description": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027  Nasdaq",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T17:05:00+00:00"
     },
     {
       "id": "dbdda2f431",
@@ -53,6 +283,66 @@
       "published": "2026-12-31T17:00:00+09:00"
     },
     {
+      "id": "8601f18be9",
+      "title": "Israeli-backed AI data center project in Montenegro faces scrutiny over energy demand - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONHktWTlVZVhjMXJYVEcxTEw1Y2g1alhJQ2VVcEluV210VVM0UGRKYXhMQVZJUDhaWXlpSDlnN095bFpxTlVnTzFGVGwxQy1zQWQtSTBwM2FQQmc3NmFCNmZKbVFFNWNvb0hGdlJmV1ZmcXJhMEc0SzMtbWh5dlcyMWk4RHoyeGtYVVFLQzVveVpQMm81OEp0Y0ZTYmlBUjRMeUVfak5kS2lZWHVRWDhxUHRhdEhSVS1jSGd2d3pOVGpTU09mbjdUd1hB?oc=5",
+      "description": "Israeli-backed AI data center project in Montenegro faces scrutiny over energy demand  Anadolu Ajansı",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T16:52:02+00:00"
+    },
+    {
+      "id": "51a679df38",
+      "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSFhzc0dvcnUzeG5zbGw4NzVLbUdUemNNUUwwYU1kMGlJZ2tRRGhkdE1UY0JlRVFaLTFQYTZrM1VueGJ6bmZGYzJ3QzhJRUx1c0VlMWY0YkFlSmRTTXVhTXFXanFfU1E0SVVmSlc4UmJ1Q2t6UEc5ZnVObTZrZTRPQ0x2TGI0VlAxZVNIeElvQWJVQmdSbVF5UG5WN1BCM1h5TnRlYjJYYl9FTFBrVFBYajY2Zm1tY3ZXS0hGWmhmcWJ0MjltR2J0eFBwSlM?oc=5",
+      "description": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027  The Motley Fool",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T16:45:45+00:00"
+    },
+    {
+      "id": "8ebf58de21",
+      "title": "AI Won't Deliver Value-Based Care Because It Serves Those Who Benefit From Waste - RealClearMarkets",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHJhYmdkS1hnUjNiSHFyMFlTM25BQUtRdXQzdmRWSHpBLUJnRzBFc2prV2JEUnI3dmRUaTQ3N2V3U2NMcnFtTVd2c0hrdnBXZEhwR2FFemlxcDJGZS1ma0RyeUVPejQ5NEIzc3RQaUQ2YXh6TGVuMHRJYnVVcFN0aGQ1YXA?oc=5",
+      "description": "AI Won't Deliver Value-Based Care Because It Serves Those Who Benefit From Waste  RealClearMarkets",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T16:39:50+00:00"
+    },
+    {
+      "id": "17f8cc31f4",
+      "title": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology - وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85TUdrUURlcEVMX2QxUnNueHBDMXl2dzlZcEdIQWV2MXZ0ZjU4d0lYSmtKQmt3UGJ3V2Rkdi02LUx2My04elgzYmtn?oc=5",
+      "description": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology  وكالة الأنباء السعودية",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T16:33:11+00:00"
+    },
+    {
+      "id": "ee09d3e6d3",
+      "title": "Artificial intelligence prominent in 2027 New Year Honours - Computer Weekly",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1JuY0RLMGo0MkVhcWFhaFVhckRCOVdHNmtaeEI5YWREQlBSakk4RFFfaHVwMEZ4LXZEaE9VbEJKelhIbGhQNm9CNzBQMGpyTkZIVUtMckFEeGEzU1JSWlFZQVphcVMwTHVsS3d6clhndWlTZDRVSzI2RW5uMHktYUxfMm1Mbi1ESWRNUUN4Q25sM1FDU05PWFN1VTRTdEJQM1pWTWVyOA?oc=5",
+      "description": "Artificial intelligence prominent in 2027 New Year Honours  Computer Weekly",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T16:31:43+00:00"
+    },
+    {
+      "id": "3e4e309633",
+      "title": "Seven Bold Predictions for the AI-Powered Workplace in 2027 - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEZwMHpjMFE1QmgzbHhTdEN3R190azlyRUdtb1RxNUxqMmI4T09kTXVwXzJ2MFRjaWY3MjNkbGZjcnNZeGJic1JJUjUtWkxfYmRxamQ1UGNEaFpVcEN0ZXkzb1VOcF9XLTVXSERnNEtOVkd1MDdld2l3NG5ac1V0UlV1SFU4cmNZdXNCTk5pZEt6NEpXWUxJVUdR?oc=5",
+      "description": "Seven Bold Predictions for the AI-Powered Workplace in 2027  Bloomberg.com",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T16:26:38+00:00"
+    },
+    {
       "id": "c49e92b6b0",
       "title": "GoogleのAI「Gemini」のコードが盗まれた 何がどこまで流出したのか",
       "url": "https://ascii.jp/elem/000/004/465/4465256/?rss",
@@ -61,6 +351,36 @@
       "lang": "ja",
       "category": "General",
       "published": "2026-12-31T16:00:00+09:00"
+    },
+    {
+      "id": "3fa6bbee58",
+      "title": "Award-winning author accused of using AI in work - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TUkxsLXBZWU1TMFo0T29FVWhXR1RXOWtoSVFBb0lwS3U1MWlYZUhYNEZiRF82dEpqWjJyb3BBaHhmY3pCSnJic3M5OHVtOVpmNzJtb3FqN2lkaDI5bzQyWUxUcWFadWx6YXJqdzVMTUZxbktsd3FnRA?oc=5",
+      "description": "Award-winning author accused of using AI in work  Taipei Times",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T16:00:00+00:00"
+    },
+    {
+      "id": "81ee23d9cf",
+      "title": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2U1Mk9FaW82U2Nzcy1jc1pna0ItSDdoWjQ1ZWp2aXBJX1lzSWF3NlE0THNZdGVUZ0QydGE4U2tUa3A1Tl9iVzlxazFLTndtVU9YZE94ZzlCaHZudUR4LTJRai1jdHBpM2oybzB6dEdYLUJEVUpOMmowdkFxY1JhTUtRb29Gd1ZUdUt3UWRFVHJ6ZndGcEttWXBObGhuUDVLUXRRckI0UGdldmVoM001bllRemx3Y3p0dnJGS2ZjeloxeEVzSjV0M0VTalgwOTl1aVJUeVVlelJXZW5EZmVn?oc=5",
+      "description": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own  Los Angeles Times",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T15:30:29+00:00"
+    },
+    {
+      "id": "bd5da5ded9",
+      "title": "How Artificial Intelligence Is Transforming Private Investigations and the Future of Digital Evidence : A Conversation With New York Private Investigator Julia Perry - Rebellion Research",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNDNoek9BVmVqOWdDOF9mU0hxVnhaNkw5cXlGOFFYRy1NZm5nbzQ4cWsxOVlqSEMyVC1HaXByWHU0alZLSkZ2Z3RDUVV2cGU1TWR1YlNjaWc1V0tVUU45RWdvdXFLR2ZleXhHWkpSNlBXTzZpTXBiekJOaVZxSnV1T05hd0U5enp3QUplcWU5M1hxV1YzcHFWamlKZ3JneGY3NG4tR1V4LXFnQlpuanRDOG5DRVRZZjJHNlNITXZUUHJTd3djbzFReVp6U0JxYXB4X2EwWnFWVnE3N2QyTEFaOG9FSVhFay1UVHVEci1BVVZkY1JfWkxTTUNSWkNSQl81Z0l5a2JZNzhRcHJ0aTZDRmN6amZEWEZZN2twaEx3eGNLTlU?oc=5",
+      "description": "How Artificial Intelligence Is Transforming Private Investigations and the Future of Digital Evidence : A Conversation With New York Private Investigator Julia Perry  Rebellion Research",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T15:26:42+00:00"
     },
     {
       "id": "a3479b081f",
@@ -83,6 +403,56 @@
       "published": "2026-12-31T15:00:00+09:00"
     },
     {
+      "id": "0670e21393",
+      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "description": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v",
+      "source": "InfoQ AI",
+      "lang": "en",
+      "category": "Industry",
+      "published": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "425a1d0b74",
+      "title": "年賀状まだ間に合う！ YouCamアプリ、生成AI活用の2027年お正月限定コンテンツが登場 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fQzVsanJaQlA3aVkyaGpvaWxIYWFfRjRmMG5HTk00T2dNSEFRNXhISGJ6NHZyaWxWWnhELUtvUGNmUHJtR1JuR0VlNEdqczVTM3NzU3d5VEpBNHRaT3hkcmJJbw?oc=5",
+      "description": "年賀状まだ間に合う！ YouCamアプリ、生成AI活用の2027年お正月限定コンテンツが登場  株式会社インプレス",
+      "source": "Google News - AI (JP)",
+      "lang": "ja",
+      "category": "General",
+      "published": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "0c499fc981",
+      "title": "Modern societies are sleepwalking into an AI apocalypse - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbl9VcjNSUnVFcmNvT3lOb0JtbGs2YzZ0d2x3bkdJQnA2TVlYQ3JFYm5CbHpYbXZFUVNzcklfQzZsOFZ5OG1ZZ1F4VVRTbS1ucUtuamRMSDVCZ0tkeTg1TGlpTnY4ZkgzRkE4cGZCd182ZVVfRHAyTzNWZzV2Yk1wSTliRzZXTzE2dDEtemdPNGM5NHJxUVZmbGlXZzl4OHRDSjlQcHI2eDJpOVpmb2ZDdjlnX01qTlkzRFVpSFlWMEh2dw?oc=5",
+      "description": "Modern societies are sleepwalking into an AI apocalypse  Le Monde.fr",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T14:30:12+00:00"
+    },
+    {
+      "id": "767f8e5944",
+      "title": "FAU launches AI+X undergraduate degrees, bringing artificial intelligence expertise to high-demand disciplines - Refresh Miami",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHowcHEyMTNMb0VnX3FnNUg1NjFnaFR4NUNlV3JoaVNOaExFT1R6QkdrTW12eGhmWDVyQXR1V210WDAyeFBUZTZEWUhJcHUyQ08wek5sZ0pKRUhIUmF6ZEpEQlY3MnhyVVdvRnRkN3Q5MjhiMmpFc3VsQW43d1VVdmdrNlNHYUtnalBjRjk2TnFhcWNuRjVwYVJySVc0RHVGTjdTd2NnN0Z3UXdnckczS2xvSlAtN0VyZW5RTDlEczlISHBTRHZLY3NPWUQxcWhmMFpmOTZR?oc=5",
+      "description": "FAU launches AI+X undergraduate degrees, bringing artificial intelligence expertise to high-demand disciplines  Refresh Miami",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T14:00:00+00:00"
+    },
+    {
+      "id": "19d4e7df0a",
+      "title": "News | Hoteliers see industry-wide impact of artificial intelligence - CoStar",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTJZRzVnQTZhNEkxOEVFVlpDcGJ5cFp4blYteDA5THFaUF96dVM1N2l5LUxfRWk4QzdtNEQ3NThtbTRyazlVS19wRTNob2lDajJvaVNaRUJFeWlVUmZpcE5pdHVyYmR5b19VZUZDV1Ftdk8yTGJkVWdQSjhnUTJoZVNYb3hDekdIX0FrcGRPeTJIbl9aZjdKeHhDZmwzdFdHN2syYw?oc=5",
+      "description": "News | Hoteliers see industry-wide impact of artificial intelligence  CoStar",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T13:06:03+00:00"
+    },
+    {
       "id": "49abc0f1ed",
       "title": "リーガルアクセス、既存の業務環境に「AI法務部員」を迎え入れる個社専用の法務AIエージェントの提供を開始",
       "url": "https://ascii.jp/elem/000/004/465/4465248/?rss",
@@ -91,6 +461,16 @@
       "lang": "ja",
       "category": "General",
       "published": "2026-12-31T13:00:00+09:00"
+    },
+    {
+      "id": "96a0f9b3e2",
+      "title": "It Seems Like Everyone’s Aunt Got Them Mangled AI Slop Gifts for Christmas - Futurism",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFRXWFh2b1NJdV8tZFFZeHZQdU5jUkhIOGd2bFpQNmRwTXI5dWRSSkMweTAtR3ZPQ1c5Y2FBTndmV1ppaVlTMzRfT1hQMUk3bjRjZHBabmNNb1pYTWZOVmhrM3RXQjdBUTZ3WW41NnU3ZS1WLW9HRWprOW5NRTlITGlEZEl4eDgzSlYwUQ?oc=5",
+      "description": "It Seems Like Everyone’s Aunt Got Them Mangled AI Slop Gifts for Christmas  Futurism",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T12:50:00+00:00"
     },
     {
       "id": "5092ab0f7f",
@@ -103,6 +483,26 @@
       "published": "2026-12-31T12:46:43+09:00"
     },
     {
+      "id": "4a12bdec0f",
+      "title": "Transcribe Video AI: How Artificial Intelligence Is Making Video Transcription Faster and Easier - The Hype Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaGFnYkNtQzJUTUtyQXFSb21HNzgxbXp3SjdqdEpiTTFMY29UYjIzSTdOODQ4Tk9DamVONVRxTmFDdGZ1S3llZmNrQVAzOWZPc3M5cENiRC12UFdyZGg0RGJiSFlJRDU1eEdFVzNORkdUVmJzMzNDRHRmVXJ1WkxUTkxlUFAtZHpsRTNpM01aZWwxNy11akFPQm5tYk04Vnc4WXcwXy11WThKVmxQVG9vd1BhRzQ1U2JiSmNOSl9yV2FFUm0xdXZMUnlZU0wtUnlZbXZfbVhR?oc=5",
+      "description": "Transcribe Video AI: How Artificial Intelligence Is Making Video Transcription Faster and Easier  The Hype Magazine",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T12:17:27+00:00"
+    },
+    {
+      "id": "196687e5bc",
+      "title": "The Rise of Physical AI: From Digital Intelligence to Real-World Action - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanhYaXg1XzM5R0hPX0dSTDVzcnNBajQ4NGE5U2p4LTQ4OVFUQUFEX3JSQ0V0cnk2UllmSTZ5RU56ZDBFYml1QjFvWWowekVCVnVXRUlOV01aZEU4cGVFSTlCSEpXSk1wQWYtTUt2NHZjR2RWRnY0b0JNRUhJLW15cF9KbW1wbXQ0SnlCc3BrSjhrVjNmSUQ0bDdXQQ?oc=5",
+      "description": "The Rise of Physical AI: From Digital Intelligence to Real-World Action  TechBullion",
+      "source": "Google News - AI",
+      "lang": "en",
+      "category": "General",
+      "published": "2026-12-31T12:04:02+00:00"
+    },
+    {
       "id": "8c7fd3377b",
       "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
       "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
@@ -113,104 +513,34 @@
       "published": "2026-12-31T12:00:00+09:00"
     },
     {
-      "id": "84fdc61e39",
-      "title": "Two meta sustainability grant and scholarship recipients share impact",
-      "url": "https://sustainability.fb.com/blog/2023/03/24/two-meta-sustainability-grant-and-scholarship-recipients-share-impact/",
-      "description": "",
-      "source": "Meta Research",
+      "id": "d9e9c9c665",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "description": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+      "source": "InfoQ AI",
       "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697679+00:00"
+      "category": "Industry",
+      "published": "2026-12-31T12:00:00+00:00"
     },
     {
-      "id": "af5584d426",
-      "title": "Announcing the winners of the 2022 Foundational Integrity Research request for proposals",
-      "url": "https://research.facebook.com/blog/2023/3/announcing-the-winners-of-the-2022-foundational-integrity-research-request-for-proposals-/",
-      "description": "In September, Meta launched the Foundational Integrity Research request for proposals. Today, we announce the winners of this award.",
-      "source": "Meta Research",
+      "id": "562dbe5f41",
+      "title": "How Artificial Intelligence Changes the Work of Software Engineers - infoq.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5",
+      "description": "How Artificial Intelligence Changes the Work of Software Engineers  infoq.com",
+      "source": "Google News - AI",
       "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697667+00:00"
+      "category": "General",
+      "published": "2026-12-31T11:53:15+00:00"
     },
     {
-      "id": "b329b2beb8",
-      "title": "Introducing Segment Anything: Working toward the first foundation model for image segmentation",
-      "url": "https://ai.facebook.com/blog/segment-anything-foundation-model-image-segmentation/",
-      "description": "",
-      "source": "Meta Research",
+      "id": "1fc21bf140",
+      "title": "China: Artificial intelligence should not be monopolised by a handful of countries - TodayPress.tv",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUlp1bUVNYjBNWjBLWFBrWGhkZnBFNDlERi1tY3labEVUTzE5VGJkM1FzM0t1ZGRhUlktUmhpbXBiZDMyamd3NTlDY0RmYTBsOV9uUGk5Z0FjVU9fUjRsdEV3bzdXNUNfMnZ6bFdDSlAyeEE1bkdyaUdCeXZ6RVliNUx3Wmk3VkY5YkVPTFJPVEthbldydHFaaHJGbUZzX0FZak1rNlVEMkVPNnMyUlBCaXVn?oc=5",
+      "description": "China: Artificial intelligence should not be monopolised by a handful of countries  TodayPress.tv",
+      "source": "Google News - AI",
       "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697654+00:00"
-    },
-    {
-      "id": "2fbf912e3f",
-      "title": "Announcing the 2023 Meta Research PhD Fellowship award winners",
-      "url": "https://research.facebook.com/blog/2023/4/announcing-the-2023-meta-research-phd-fellowship-award-winners/",
-      "description": "...",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697643+00:00"
-    },
-    {
-      "id": "9106e3b70e",
-      "title": "Build faster with Buck2: Our open source build system",
-      "url": "https://engineering.fb.com/2023/04/06/open-source/buck2-open-source-large-scale-build-system/",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697628+00:00"
-    },
-    {
-      "id": "bfd248436a",
-      "title": "How the metaverse can transform education",
-      "url": "https://about.fb.com/news/2023/04/how-the-metaverse-can-transform-education/",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697616+00:00"
-    },
-    {
-      "id": "19c94d0ab7",
-      "title": "A new, unique AI dataset for animating amateur drawings",
-      "url": "https://ai.facebook.com/blog/ai-dataset-animation-drawings/",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697604+00:00"
-    },
-    {
-      "id": "da193e0dfd",
-      "title": "How a non-traditional background led to cutting-edge XR tech",
-      "url": "https://www.metacareers.com/life/how-a-non-traditional-background-led-to-cutting-edge-xr-tech",
-      "description": "",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697591+00:00"
-    },
-    {
-      "id": "bf1c9b2eec",
-      "title": "Every tree counts",
-      "url": "https://research.facebook.com/blog/2023/4/every-tree-counts-large-scale-mapping-of-canopy-height-at-the-resolution-of-individual-trees/",
-      "description": "Meta set a goal to reach net zero emissions by 2030. We are developing technology to mitigate our carbon footprint and making these openly available.",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697576+00:00"
-    },
-    {
-      "id": "3b21cd05ba",
-      "title": "How generational differences affect consumer attitudes towards ads",
-      "url": "https://research.facebook.com/blog/2023/5/how-generational-differences-affect-consumer-attitudes-towards-ads/",
-      "description": "Our research study, in collaboration with CrowdDNA, aims to understand people's relationship with social media ads across different social media platforms.",
-      "source": "Meta Research",
-      "lang": "en",
-      "category": "Lab",
-      "published": "2026-12-31T11:58:27.697544+00:00"
+      "category": "General",
+      "published": "2026-12-31T11:51:00+00:00"
     },
     {
       "id": "6306d21d0a",
@@ -234,9 +564,9 @@
     },
     {
       "id": "98c773c8b0",
-      "title": "メンタル不調が強い人ほど生成AIに悩み相談｜東北大学・岡山大学がかかりつけ医のない6,852人を追跡調査 - innovaTopia",
+      "title": "メンタル不調が強い人ほど生成AIに悩み相談｜東北大学・岡山大学が調査 - innovaTopia",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nNWZIRDQwNXBHZTNreWViY2JoWHJwUlc2YUp2WVhvd0JNdDlGallQZXAyOWpiaV9GLXBZeEd5SUMyc2M3dTZxZEV5UFRvb2FicU5NNFNfMmFfWmZialZLUlc4ZGpwVXJz?oc=5",
-      "description": "メンタル不調が強い人ほど生成AIに悩み相談｜東北大学・岡山大学がかかりつけ医のない6,852人を追跡調査  innovaTopia",
+      "description": "メンタル不調が強い人ほど生成AIに悩み相談｜東北大学・岡山大学が調査  innovaTopia",
       "source": "Google News - AI (JP)",
       "lang": "ja",
       "category": "General",
@@ -263,14 +593,84 @@
       "published": "2026-12-31T10:23:23+00:00"
     },
     {
-      "id": "4b94b33c30",
-      "title": "Will AI take my job in 2027? What the data says - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jUEdSQkdRX3Y1OWZZcFNwVHd5Umt1ajFRTDNhaTcxUHZnVjVzcllyUTdILXRzNk5lWnlDR1MzcG9ZYmlRVmx5aXdtVDFJZkdiZVJucVdVcTZveTZ2Tk1uejcydHRiSHNCRmNNTzlXTG9QUmc0aTBJ?oc=5",
-      "description": "Will AI take my job in 2027? What the data says  Pasquale Pillitteri",
+      "id": "2d6d6c7194",
+      "title": "【図解】「AIが書いたPRです」←これ何？どこを見ればいいかの話",
+      "url": "https://zenn.dev/hrn_dev_work/articles/ai-code-review-viewpoint-meeting",
+      "description": "「AIが書いたPRです、レビューお願いします」 「差分が大きいので、とりあえず生成部分は信頼で」 「AIレビューは通ってます」 （あ、はい。通ってる……何が通ったの？ 誰が責任？） AIが書いたコードでも、レビューの目的は「見た目の正しさ」より 契約とリスクに違反していないか です。 生成が増えるほど、レビューは「全文を読む」から「見る場所を決める」作業に寄ります。 この記事では、AI由来PRの見方を会議語に通訳します。 （「AIにレビューを投げる仕組み」自体の話は、「AIにレビュー投げてます」の回で扱いました。） エンジニア：「校正は機械、編集方針は人です」 AIが通りやすいのは形式層...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T10:14:52+00:00"
+    },
+    {
+      "id": "08181a835f",
+      "title": "Don't Trust AI-Generated RTL Blindly: Review Before You Generate",
+      "url": "https://zenn.dev/daidai_rtl_lab/articles/7f7aeffaf6dda0",
+      "description": "I'm Daidai RTL Lab, a logic design engineer working on ASIC/SoC designs. My background is about four years in verification and one year in RTL design. I'm not a veteran designer with decades of experience. I moved into design after spending years on the verification side, watching how certain RTL...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T10:12:09+00:00"
+    },
+    {
+      "id": "8a07d96b1b",
+      "title": "CodexにMT5を操作させて、EAのバックテストまでやらせてみた",
+      "url": "https://zenn.dev/toto5467/articles/mt5-mcp-codex-backtest",
+      "description": "MT5をMCPサーバー経由でAIから操作できることを知り、Codexで試してみました。 前提として、今回はEAを初めから作るのではなく、前に作成したMT4用のEAをMT5用に変換して、バックテストするのが目的です。 結果として、MT4からMT5への変換、ビルド、バックテストの実行、結果の確認までを、AIにやらせることができました。ただし、モデル選びと安全策が重要です。 なお、今回は念のためMT5にデモ口座を設定して、変な動きをしても影響がないようにしました。 最初はAntigravityで行っていましたが、MT5のMCP接続が外れやすいので、今回は接続が安定しているCodexを使いました...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T10:10:45+00:00"
+    },
+    {
+      "id": "4403a60ec1",
+      "title": "AI生成RTLを鵜呑みにしないために。Codexレビューで前提と再現条件を出させる方法",
+      "url": "https://zenn.dev/daidai_rtl_lab/articles/afeb3b9037cf59",
+      "description": "ASIC/SoCのロジック設計をしている、橙RTLラボです。 私の経歴は、検証が約4年、RTL設計が約1年です。長年設計をしてきたベテランではありません。むしろ、検証側で「どういうRTLがバグを生むのか」を見てきたあとに、設計側へ移ってきた立場です。 仕事ではCodexも活用しています。主な使い方は、次の順番です。 RTLのレビューと修正案出し ログ整形や結果集計などのデータ処理ツール作成 デバッグ時の原因候補の整理 この記事では、最初の「レビューと修正案出し」に絞って、私が大切にしている考え方を紹介します。 結論から言うと、AIにはいきなりRTLを書かせるより、まずレビューさせる方が使...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T10:10:22+00:00"
+    },
+    {
+      "id": "e3149ebb70",
+      "title": "AIの出力、なんとなくで直してへん？evalsで測って直すで｜Promptfoo実践ガイド",
+      "url": "https://zenn.dev/masayan1126/books/ai-evals-promptfoo-guide",
+      "description": "プロンプトを直したら次の1回はうまくいった。それ、ほんまに直ったんか、たまたまなんか、どっちやろ？この本では、AIの出力を同じ基準で繰り返し採点する「evals」を、合否の決め方からPromptfooでの実行まで順番に解説するで。10回中8回と10回中10回の差をどう読むか、ざっくりした指示では直らんかったスライドのはみ出しをどう直したか、DeckOne AIでの実測記録もそのまま載せとるで。",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T10:06:58+00:00"
+    },
+    {
+      "id": "57a55ce680",
+      "title": "The AI Imperative for Insurance and Pension Software Companies - Carrier Management",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVV3c1JrRFdxNGw3V3dRbUQyMWpkeTBTa1JSeTBSaFc5VDZlSkFjb3ZGYmpTamVoZVFvUVVsNlBsd21hTEdQRnhidUxxaDBTMGkybnI5amh6Z3l3RlhwVGdhbDB0Z0xubFdtV0F2Q1FuaGYySlloU1Y1T2hRTXRFM2dncklHWXRRNnRhSjFwbnlQb2taclNBYk8wU1J0ekd2RHF5b3Q0ZFJVQU9xU01YdzhoM252dW5HSjhibFl3?oc=5",
+      "description": "The AI Imperative for Insurance and Pension Software Companies  Carrier Management",
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-31T10:22:08+00:00"
+      "published": "2026-12-31T10:04:26+00:00"
+    },
+    {
+      "id": "44ef124c1f",
+      "title": "SRT字幕からショート動画の候補区間・フック見出し3案・FFmpegカットコマンドを生成する無料ブラウザツール（BYOK）",
+      "url": "https://zenn.dev/all4ailab/articles/f14853b0efa9f8",
+      "description": "長尺動画の字幕（SRT/VTT）を読み込むだけで、ショート動画向けの候補区間3つ・フック見出し3案・コピーできる1行FFmpegコマンドを返す無料ツールを作りました。 候補区間（例: 00:00:18 → 00:00:56） 各区間のフック見出し3案 ワンクリックでコピーできるカット用コマンド ffmpeg -ss 00:00:18 -to 00:00:56 -i \"input.mp4\" -c copy \"short_1.mp4\" 実行前に「字幕行数・推定入力トークン・推定API費用・推定尺」をプレビュー 処理はすべてブラウザ内。Dockerもインストールも不要、字幕のアップロードは0バ...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T10:01:18+00:00"
+    },
+    {
+      "id": "b7a788f4be",
+      "title": "Claude Codeとcronの個人運用でつまずいた6つのこと 指示文ではなく外側の仕組みを直した記録",
+      "url": "https://zenn.dev/niningashi/articles/claude-code-cron-six-fixes",
+      "description": "2026-12-28、noteに毎日出している無料記事の投稿が漏れました。原稿は用意できていました。 翌29日には、別の問題が見つかりました。「投稿は訴求から始める」という決まりがあるのに、実際の投稿は説明から始まっていました。決まりは2か所に書いてありました。 原稿はあったのに、出ていない。決まりはあったのに、効いていない。AIに日常業務を任せていると、この「あるのに効いていない」に何度もぶつかります。この記事では、そのたびに運用のどこを直したかを紹介します。 先に一覧を置いておきます。 個人の運用です。SNS投稿、noteとZennの記事、販売、懸賞、ポイ活などの日常業務を、Muse...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T10:01:14+00:00"
     },
     {
       "id": "aa122ed056",
@@ -283,6 +683,26 @@
       "published": "2026-12-31T10:00:00+09:00"
     },
     {
+      "id": "0ad621ca9f",
+      "title": "AIコーディングの記憶飛びを防ぐ軽量HANDOFF設計と雛形",
+      "url": "https://zenn.dev/takumimacaron/articles/ai-coding-lightweight-handoff-template",
+      "description": "Claude Code や Cursor で長めに開発していると、自動圧縮（auto compact）が走った瞬間に「さっき言った制約を全部忘れた」「急に精度が落ちて同じバグを踏み始めた」と感じたことはありませんか？ かといって毎回丁寧な引き継ぎドキュメントを書かせると、今度は引き継ぎファイル自体が肥大化して次のセッションのコンテキストを最初から食い潰してしまいます。 この記事では、/compact で粘るか /clear で切り替えるかの判断基準 と、コンテキストを圧迫しない「軽量 HANDOFF.md」＆自動保存のコピペ用雛形 をまとめます。 この記事は「AIコーディングの運用を仕組...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:59:01+00:00"
+    },
+    {
+      "id": "6c4a32e957",
+      "title": "2027年版：AIチームのためのプロジェクト管理ソフトウェア ベスト12",
+      "url": "https://zenn.dev/techhub/articles/457556c4819b",
+      "description": "プロジェクト管理ツール12選を、実際にフィットするチームごとに分類した。ランキングも星の評価もない。実際の月額請求額（席数＋AIクレジット）を含む1つの表、「どこから合わなくなるか」の列、そしてコーディングエージェント向けチームワークスペースがどこに位置するかへの率直な答えを用意した。 プロジェクト管理ソフトウェアとは、チームがタスクを割り当て、進捗を追跡し、締め切りを確認し、上に報告するための共有ワークスペースだ。同じ仕事をスプレッドシートとメールでやっていたものを置き換えるもの。 このマップに含まれるもの： チームレベルの計画と追跡、プロジェクトでの複数人コラボレーション、マネージャ...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:53:17+00:00"
+    },
+    {
       "id": "2d4f874294",
       "title": "Nvidia reveals that artificial intelligence is no longer just an experiment in retail: 91% of companies are already using or evaluating it - Revista Merca2.0",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUzJkcHItbWlHUTZxbjd6c3RMdV9nckdNek5sbVFfVjFNNkYyVXB2ekl0RHFZQWtkVy1SUnhYd1Y4TkpOaWl1TWkwa21WbnNsak0yQzhTVEVscmtfalBiQW5yaEJaX09ldkhTRC02WWt1bWRDZWtxWlVfTGd3OHh5TEticGpiRl9uS2dxc1RXd2JTU1B1SjFZSS03aTNKWTJjTG44Ymp5bnVlblhsbm1iS0FyZ0MxR3A5RWFFOGRFTGlWUmJsVXRTeE5OR0toaC10UjlCRkw5QVk2RFExQkxMWC11MDBRM3AteUJmWGh5eTZnclk?oc=5",
@@ -290,27 +710,7 @@
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-31T09:52:17+00:00"
-    },
-    {
-      "id": "ba19242f86",
-      "title": "From AI operations to model control: these are the new junior-level jobs being created by artificial intelligence - Revista Merca2.0",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnpOV0FZX1Vja201dDZoX0VFeS00b0RBT0tsTGZFSy1venJveF9GVW5wZkt6R0hVeFZWUUVzeXlRekJXVk1hczU4MDN2T09qc084MnRWMVkzSmx6Yy1IM184MTJpMVZrT1JjUnhVWUR5N3VhZEVHbXV3d2YtcW1mZFJCM3VyMERObUFZZVgwS0E4YW0xcFM1bjFIVWNXWWY0NVA5Tnp6ZnJnTlNLOGlaMkNoeXBlUHRWcGs3WEx3UkxkbVkyZE5MREdlMFBYbW5mUkdz?oc=5",
-      "description": "From AI operations to model control: these are the new junior-level jobs being created by artificial intelligence  Revista Merca2.0",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-31T09:48:16+00:00"
-    },
-    {
-      "id": "a36077eb75",
-      "title": "Maryland governor discusses call from 5 Democratic governors for AI safety regulation - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHp0NzNkSzJaczdwenpBOVpfeXh2NDBiVHl2RDZSWDFER0NfbTU1ajduLUowaXBlellraldWWnQ3dDJEVjA1NklJTHdzaG5OWVhJUmhZTXBXN3BtWUIwdGR0ZDg5Q3ExdU5fclNITF9na0lPZ2l2Ukl0TkRFYmdjMl9KdHlka3ZXWlFRRFZnOG1MMW05Y0NkQjlHVHdCSzY4em1FM1ZrQjZqNmR5ZEJMbl83TUJjbXhSR3ZlR1ZjU19JLS1ZRzlCN0hR?oc=5",
-      "description": "Maryland governor discusses call from 5 Democratic governors for AI safety regulation  NPR",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-31T09:47:34+00:00"
+      "published": "2026-12-31T09:52:24+00:00"
     },
     {
       "id": "432d511d54",
@@ -320,17 +720,47 @@
       "source": "Google News - AI",
       "lang": "en",
       "category": "General",
-      "published": "2026-12-31T09:45:23+00:00"
+      "published": "2026-12-31T09:45:31+00:00"
     },
     {
-      "id": "74601db7f8",
-      "title": "Artificial intelligence in 2026: A year of shifting agency, authority, autonomy and authenticity - The American Bazaar",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHg5NkxhNERCRWZTdTcxVGZ5d2ppN3J5Z0VoeHFaU09TckJ4R29mdm1xYkpkZndaUUdzREppcGFIUHFFVjJHZEJYVWQ5SlRaXzRaaFkxV1VyUTFZV3hPVkVnaEtGV0hGazVhZjR1VXlkWmgtbjBaQWtGOFF6VzRkTmR2Vmx2SVFNbTJv?oc=5",
-      "description": "Artificial intelligence in 2026: A year of shifting agency, authority, autonomy and authenticity  The American Bazaar",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-31T09:43:18+00:00"
+      "id": "3f4276c8af",
+      "title": "Google ColabとDriveで小説朗読を生成する仕様｜依頼JSONと結果JSONで非同期ジョブ化",
+      "url": "https://zenn.dev/plinux/articles/colab-drive-novel-tts",
+      "description": "個人ブログ「Fun to Cloud」に書いた記事の並行投稿です。原文はこちらです。 結論から言うと、自前サーバーを持たなくても、Google Driveを「依頼箱」と「結果箱」にし、Google Colabをスポット起動して音声エンジンを動かす形で、長編小説の朗読mp3生成を非同期ジョブとして組めます。 本記事は仕様編です。その後、この仕様どおりに実装と実測が完了しました。手動方式（Drive依頼JSON＋Colabノートブック）では『羅生門』6,259字がCPU約17分42秒、GPU（T4）約4分3秒で、合成は約8.4倍高速でした。さらに公式Colab APIと中継Workerによる...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:37:42+00:00"
+    },
+    {
+      "id": "fa11b32634",
+      "title": "2026年開発環境　変遷",
+      "url": "https://zenn.dev/echigo/articles/9ce23808f9017c",
+      "description": "2026年は、私の開発環境が大きく変わった年だった。振り返ってみると、変えた理由はどれも同じである。AIに任せる量が増えて、どこかが詰まった。詰まりを1つ取ると、次の詰まりが見えてくる。その繰り返しで、年の初めとはまったく違う環境になった。 以下、上から順に書いていく。 最初は、VS Code の上で Claude の拡張機能を使って作業していた。 ところが、AIに頼む仕事が増えるにつれて、複数のプロジェクトを横断することが増えた。プロジェクトを移るたびに VS Code を立ち上げることになり、その起動の遅さがボトルネックになった。 同じころ、Linux の使い勝手の良さに気づいた。そ...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:36:24+00:00"
+    },
+    {
+      "id": "7b03b9c1e8",
+      "title": "2026年を振り返ってみる",
+      "url": "https://zenn.dev/mooselove/articles/716132503da3ef",
+      "description": "お疲れ様です、MooseLoveです。 突然ですが、もうすぐ2026年が終わりますね。 今年を振り返りながら「来年何しような～」とか考えていたのですが、やはり文章にしながら考えた方が良いなと思いましたので、思ったことをツラツラと書いていこうかなと思っています。 振り返り 反省点 来年やりたいこと 最後に ということで、1年の間自分が何をしていたのか振り返ってみます。 この頃はまだバグハントにやる気がありましたね。 メールを確認してみたら報奨金獲得メールがツラツラと。 微々たる額ですが、このメール結構ドーパミン出る。 またこのドーパミンを感じたいなあ～とも思いますが、ちょっとレッドオーシャ...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:29:07+00:00"
+    },
+    {
+      "id": "ce12d0583e",
+      "title": "人事にAIを組み込んだTeleperformanceで、偽装請負が集団発生した：AIの発注先・技術・運用の調査",
+      "url": "https://zenn.dev/masato7suzuki/articles/50257bd4c2741e",
+      "description": "私は、Teleperformance（現TP）のマレーシア子会社 Teleperformance Malaysia Sdn Bhd（TPMY）を、偽装請負で告発している当事者です。TPは、自社の人事と採用にAIを組み込んでいると公式に発表していました。その時期に、同じ仕組みの請負契約が、少なくとも8人の日本人労働者に出ました。この記事では、TPのAIの発注先、技術、運用を公開資料で洗い出し、手元の契約書と突き合わせます。 記号の意味は次のとおりです。[公開] は公開資料、[書面] は手元の原本、[証言] は私の体験、[意見] は私の判断です。 TPは2023年6月20日、生成AI基盤「T...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:26:35+00:00"
     },
     {
       "id": "36b0b57b84",
@@ -343,6 +773,16 @@
       "published": "2026-12-31T09:23:52+09:00"
     },
     {
+      "id": "c3ebb75342",
+      "title": "Gemini 4 Neon API と Claude Opus 5.5 のタスク別ルーティング設計（TS 実装）",
+      "url": "https://zenn.dev/ai_mv_generator/articles/gemini-4-neon-vs-opus-5-5-ts-router-zenn-zenn",
+      "description": "大規模リポジトリの横断読解と、そのままマージできる修正パッチ生成では、向いているモデルと課金構造が異なります。全リクエストを 1 モデルに固定すると、入力形式の制限や思考トークン課金、キャッシュ失効による無駄が積み上がります。 2026-12 確認時点の Gemini 4 Neon API と Claude Opus 5.5 API の公開単価と本番運用での制約を基に、タスク単位で切り替える TypeScript ルーターと採用しない境界条件を整理します。 BeatAPI 経由では通常入力・キャッシュ読込・出力のすべてで Claude Opus 5.5 が Gemini 4 Neon よ...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:10:24+00:00"
+    },
+    {
       "id": "9790c41e0e",
       "title": "AI is advancing colonialism and slavery. Do Americans care? - National Catholic Reporter",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDdnSnRmY3FEYlZuZUVVaUgzRllVeFZiWWxBa0VIOHhQSlZ1bXN1UFFNRFZjbUI3S0Z0T1R0dzhQYXFOTVBzV211bFF2M0JkYkdWSnJKVVNhVGtDdjB4ZTJfWExfWDA4X01ua09Ca09kX2ZReldjME9MaENneV8wQk5DMmFOSWlybFdUaWNLNXlrcjhuVGxaMlhCbkJocEhEWkR3?oc=5",
@@ -353,14 +793,54 @@
       "published": "2026-12-31T09:04:45+00:00"
     },
     {
-      "id": "0ae2116b7f",
-      "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily News of Newburyport",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSDJGdFdxRlhCT2p1UDI4Rl85UWJwNG1EeHREZF9lT3lJX19mQ19qRThEcFh5NW1sTWNyejRuOXRaSjBibXBhM3FYS1BIY2FQR2VwOGpYSU12ZnpCUjdpcFIwdUxVcnphTHQzcXVGLXJSUWZsMjdVQk1qLWZWQ3ZrVk81X0U5S1ExaFk5WWJKSnVRaWNySjRSd2twXzlHVFd0UEFVNzJGRXQzaGZzbUtKeGZMQTRqM3VJRFEwLV9TWjF3N3FVcjFtNS1MNkF3Ulg3TXYxU2ZRWDlYRXRYdkhILUd6OXJFSjI1b0pSb19iS3piaUR2NTBScWw5MTU1bVlLVk5mYk1HNTM?oc=5",
-      "description": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes  The Daily News of Newburyport",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-31T09:00:00+00:00"
+      "id": "7225b9bbfd",
+      "title": "2026年の振り返りと2027年の抱負",
+      "url": "https://zenn.dev/nomhiro/articles/summary-2026",
+      "description": "わたしの2026年を振り返りたいと思います。 ちなみに昨年の振り返りはこちら↓ 思えば2024年くらいから仕事やPrivateで技術検証したことを、ブログとコミュニティでの登壇でOutputしてきました。 今年は昨年よりも、コミュニティイベントの運営や登壇が増えたなぁ という年でした。 そして6月に、Microsoft Foundryの部門でMicrosoft MVPを受賞しました！ 実は2025年に応募したときは一度落ちてて、、、 今年こそ！と思い申請したので、MVPになった通知が来た朝の通勤電車は忘れられません（笑） 今回は、2026年を振り返って活動のサマリーや来年の抱負的なことを...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:02:51+00:00"
+    },
+    {
+      "id": "5f908603dd",
+      "title": "AIに仕事を任せる前に確かめたい「環境適性」",
+      "url": "https://zenn.dev/echigo/articles/5988f7d5b356b7",
+      "description": "2026年3月からはじめた毎月2本投稿も今年の分は最後になる。よく継続したな、と思いつつも、どの記事も自分の言いたいことを芯まで、皆まで、伝えきれた記事がないことに後悔が絶えない。 さて、この記事は、AIに仕事を頼んでも思ったような答えが返ってこない人と、周りにAIの使い方を教える立場の人に向けて書いた。 読むと、AIに渡す材料にはどのような種類があるのか、そして材料が足りているかをどう確かめればよいのかがわかる。 2026年、めでたく社内のAI推進室に抜擢され、AIハンズオンなどのセッションを主催する側に回った。人に教えるには、自分が無意識に繰り返してきたノウハウを言葉にしなければなら...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:02:25+00:00"
+    },
+    {
+      "id": "23a4024a07",
+      "title": "Zenn に 82 本書いた 2026 年の振り返り — 1 か月目の自分と答え合わせをする",
+      "url": "https://zenn.dev/motowo/articles/zenn-2026-retrospective",
+      "description": "「3ヶ月目に、同じ形式で振り返りを行います」。3 月にそう書いたまま、年末になりました。2026 年に Zenn で公開した 82 本を振り返り、1 か月目の予想と答え合わせをします。 冒頭の一文は、3 月 19 日に公開した「AI記事制作1ヶ月目の正直な振り返り」の終わりに書いたものです（以下、前作と呼びます）。3 か月目にあたる 5 月は 9 本を公開していて、振り返りよりも新しい記事を優先しました。 今なら、1 年近くの数字がそろっています。Google アナリティクス（GA4）の集計では、2 月 12 日に最初の記事を公開してから 12 月 31 日の 13 時ごろまでに、PV ...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T09:00:05+00:00"
+    },
+    {
+      "id": "5c29637a5d",
+      "title": "AIに運営してもらうカードゲームを作ってみたい【COMBAT DUEL (仮)】",
+      "url": "https://zenn.dev/shunshun0803/articles/ai-tcg-mock-3llms",
+      "description": "shun08shunです。コンピュータサイエンスを専攻している22歳で、普段はゲーム開発をしています。 今回は、AIに運営を任せられるカードゲームを作ってみたいと思い、まずはブラウザで遊べるモックを作りました。タイトルは COMBAT DUEL (仮) です。今のところ8デッキあり、CPUと対戦できます。 作ったモックの対戦画面（画面左上のロゴは旧名のままです） 最初に書いておくと、今回はあくまで「ゲームとして面白いか」を確かめるためのモックなので、HTMLやJavaScriptの詳細な実装は私自身ほとんど確認していません。ルールの実装、自動対戦、イラスト生成、レビューはAIに任せて、私...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T08:36:44+00:00"
+    },
+    {
+      "id": "4032e3a7c4",
+      "title": "Krea 2 Pro Studio v3.0 ガイド：今日はあなたがシェフです",
+      "url": "https://zenn.dev/kamaprostudio/articles/krea2-pro-studio-v3-guide",
+      "description": "シェフ、最初のオーダーが入りました！ 「雨上がりの夕暮れカフェをひとつ。窓際の席に二人、ひとりはレースのブラウスで。あ、照明は暖かくお願いします。」 v2.0までは、この一皿を作るために3つのキッチンを走り回る必要がありました。v3.0ではキッチンはひとつだけです。1番の調理台でオーダーを書いて、数字キーで必要な調理台に行き、戻って調理するだけです。 エプロンはつけましたか？火を入れます。 まだインストールしていない方は、先に9番の「買い出し」を見てください。材料が揃っていれば、何も触らずに Run を押してください。デフォルトの静かな中庭カフェが [1-9] にそのまま出てきます。 そ...",
+      "source": "Zenn AI Topic",
+      "lang": "ja",
+      "category": "Community",
+      "published": "2026-12-31T08:34:22+00:00"
     },
     {
       "id": "8799db6288",
@@ -373,14 +853,14 @@
       "published": "2026-12-31T08:32:43+00:00"
     },
     {
-      "id": "1cf2e512d9",
-      "title": "小説の新人賞に応募殺到、前年比33％増 生成AI時代に「人間が書いた」が付加価値になる？ - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmT3NWbDhiRGVhdGdleFNPN0U1VTRDUk1nbkVWQ0JxMnZKanBfU3JpRzBSbDJRbWQtTUh3OGpPMHF6Y3dlc1RnNk53YUNxVWJxY0NPbWktSUUzZG10Y3lsYk9mTHF6MHJVcmM1Y3lGOXRsVzZsVkVQTTBZWQ?oc=5",
-      "description": "小説の新人賞に応募殺到、前年比33％増 生成AI時代に「人間が書いた」が付加価値になる？  ニコニコニュース",
-      "source": "Google News - AI (JP)",
+      "id": "68c5c290ef",
+      "title": "AI に並べさせた占い6種、5つそろう年は偶然でも4回に1回出る",
+      "url": "https://zenn.dev/maura/articles/bfb40573952be3",
+      "description": "複数の AI に同じ事を聞いて、答えがそろう。そうなると、もう正しい気がして、そのまま採りたくなります。 そのそろいは、偶然でも起きるのでしょうか。占いで数えてみました。 1人分の生年月日から出した6種類の占いの読みを、AI に11年分の年表へ並べさせます。いちばんそろった年は、6つ中5つでした。ここだけを見ると、強い一致に見えます。 ところが、年の並びをでたらめに入れ替えた表でも、どこかの年で5つ以上そろう事が、およそ4回に1回ありました。しかも、6つのうち3つは、同じ暦から出ています。別々に出した6つの答えではありませんでした。 いくつかの答えがそろった時は、採る前に2つだけ見てくだ...",
+      "source": "Zenn AI Topic",
       "lang": "ja",
-      "category": "General",
-      "published": "2026-12-31T08:12:11+00:00"
+      "category": "Community",
+      "published": "2026-12-31T08:26:05+00:00"
     },
     {
       "id": "ea5a27c4ee",
@@ -403,22 +883,12 @@
       "published": "2026-12-31T08:00:00+09:00"
     },
     {
-      "id": "f9938f2a8f",
-      "title": "Kora Systems bets on AI-native OS for programmers, content creators - Nikkei Asia",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMDRqd3VCV1RZN29scmVLbzBzVmg2TUtrYXJOWDJVdk05SUFkZ0ZjU1Zoai16aEZndmNSWGtqWUJPRHFxamUzX0JSaVc1M1VxMFl3MXFjQmRQaGhsSHlNZ3B2VFJpLUgyN2t5MXlkSzNUZzdDVjJVckt3b3c0blZnYTNZRTl0cldROXBXbHB5TVhGN3ptR21rZHY1ZjZ6WXVjLVB2SXcwWU9NdW9PeEEyMWt1aDd3YVNhejhVQS1jRk8ySWVhTFh1Ry1LcTF0RTg?oc=5",
-      "description": "Kora Systems bets on AI-native OS for programmers, content creators  Nikkei Asia",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-31T08:00:00+00:00"
-    },
-    {
-      "id": "e105b1678f",
-      "title": "AI Today: Colorado, New York and California AI rules start on New Year’s Day - TechBullion",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVBpNE90T0pKVTJBbXhweWRZZ1FicUZVb3Vuc2RrUnFzMUwwbEVEYzR5dkdCRDlkNTFwMkhJWGJmUnJRWjAyWXZDbFpZUHhQZ3ZFc2Z3dFhPeDRoQXBGdTdtYmhxLUJuRHBlRjBtU2l0WTdsbTNCNGlFNDBhQ0NCaGxjS1BncTZSUXZyVEluWnNtZw?oc=5",
-      "description": "AI Today: Colorado, New York and California AI rules start on New Year’s Day  TechBullion",
-      "source": "Google News - AI",
-      "lang": "en",
+      "id": "63851a984b",
+      "title": "小説の新人賞に応募殺到、前年比33％増 生成AI時代に「人間が書いた」が付加価値になる？ - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BczBNS1NjcXBXTnc3eGlCZ2Q1R1lmVVdVbFgzRUY0bWFpU2pzN3VHR1liSjJaSXZScmxTSS1oMTJ2a1NoTnVhMEpkWGJoLWNPbDJuOA?oc=5",
+      "description": "小説の新人賞に応募殺到、前年比33％増 生成AI時代に「人間が書いた」が付加価値になる？  ASCII.jp",
+      "source": "Google News - AI (JP)",
+      "lang": "ja",
       "category": "General",
       "published": "2026-12-31T08:00:00+00:00"
     },
@@ -443,16 +913,6 @@
       "published": "2026-12-31T07:30:13+00:00"
     },
     {
-      "id": "ea5c39e2e0",
-      "title": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence - Atalayar",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5",
-      "description": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence  Atalayar",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-31T07:30:00+00:00"
-    },
-    {
       "id": "8b0d802193",
       "title": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence - Politics Today",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5",
@@ -461,16 +921,6 @@
       "lang": "en",
       "category": "General",
       "published": "2026-12-31T07:15:00+00:00"
-    },
-    {
-      "id": "97aac73537",
-      "title": "Opinion: Are scientists becoming gig workers for AI? - Winnipeg Free Press",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGQ1T21zdG9HSm9XZEUwaEVnUXJwNkdUdDdSMmVfaDFhdjBnTENVS0J3UWdsOWdNdXB2Z0FLcFFkclFKVUVhZVlscEVtNzQ3M1JBeXlJZkFLLVpvQlM1QTZITzV0aUFCdVlQdUxtTTR2WDJWNEFvbW5VdFNIZVZyaV9aaDl3VTF6MG1ocXpQVm1xU2hneG9TdV9MaFo3MEJKM0FEZHI1UQ?oc=5",
-      "description": "Opinion: Are scientists becoming gig workers for AI?  Winnipeg Free Press",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-31T07:00:12+00:00"
     },
     {
       "id": "ae2574d59c",
@@ -483,24 +933,14 @@
       "published": "2026-12-31T06:20:45+00:00"
     },
     {
-      "id": "96038bcfd9",
-      "title": "生成AIで揺れた2026年のアニメ業界 最も恐るべき脅威は…（河村鳴紘） - エキスパート - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2VQTFdTcnRENzc3ckFKWm8yS0RnaHRrMm1Rd01UMVl3cGZEeWVTTFFQT0J2NXNnd21xZ3F2RDI1MkRLeExiQTladVRzaV9reFFkbHNha09YNFpNcDlPZ3NXX1dIV3MtSi1UbXRzTFFyajBlVmVWd1FZaUZRMzFwS3dKR3VoMzkt?oc=5",
-      "description": "生成AIで揺れた2026年のアニメ業界 最も恐るべき脅威は…（河村鳴紘） - エキスパート  Yahoo!ニュース",
+      "id": "1cedbdf5d4",
+      "title": "Com2uS N、映画・ドラマ向けの生成AIプリビズを開発 - 내외경제TV",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tS1JIbmlNWkFQeWJoSV9nY1lWVzZaUzhWQ2RodGNPMVAxZVRESnFtbnlkQU5laEFfZEJWM0ZuUkp5V0cwOVU2T1dsV01KWEo5ck5PUkdCYVFZQkxlSkxDenUxb1N0QWtvSER2d3oyZw?oc=5",
+      "description": "Com2uS N、映画・ドラマ向けの生成AIプリビズを開発  내외경제TV",
       "source": "Google News - AI (JP)",
       "lang": "ja",
       "category": "General",
-      "published": "2026-12-31T06:01:31+00:00"
-    },
-    {
-      "id": "539f42de91",
-      "title": "AI-enabled Cyberthreats and Post-Quantum Cryptography Migration - orfonline.org",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2FWcnlrZVVkc04xbDZsdzlRTV8wRF9JVDUtd3RwVzhkM3E5Rm1yTjJIY1REWk9WNnVIbVdvMVgzdzRaazhIVDA3RThWZEF1V3dVMFEyd3hQR0xnNUxmVnVqM2JDZVoxaEtNaEQ4OV9kYkp3NjUwVmctanhnTVd6b3dlSUExa204cENHUW9KbU9JQnlfcEQ3d0xZWU1VdXJqaDhCVw?oc=5",
-      "description": "AI-enabled Cyberthreats and Post-Quantum Cryptography Migration  orfonline.org",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-31T06:00:53+00:00"
+      "published": "2026-12-31T06:17:24+00:00"
     },
     {
       "id": "c9ecce314c",
@@ -513,24 +953,24 @@
       "published": "2026-12-31T06:00:00+00:00"
     },
     {
-      "id": "f797b840a2",
-      "title": "生成AIに毎月いくら払える？ 約8割が「0円」と回答 ドコモ調査 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lQmRXUzlNRElNcXlHOWdIaWJob3BYa3FneHRkalhvZmg0UVNuZlNoUTktUjBaT1E5YUJvYkZoV1F1MDN2SEtVUU5GaHBSTjhjbVJnbDd2TEVTd3poTVowdw?oc=5",
-      "description": "生成AIに毎月いくら払える？ 約8割が「0円」と回答 ドコモ調査  Infoseek",
-      "source": "Google News - AI (JP)",
-      "lang": "ja",
+      "id": "29e2c4f127",
+      "title": "AI in 2027: What experts and investment banks predict - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHdmRS1hVHVXOEhFX196d081UE9oYkJkWFU4SFhzM3BTTUpDUi0zWnp1XzJEUERqb001ZkZieWtxS0NpV1ZNVmttQ0dhYnp3TXpnVUMyUHNMcUc5REV6bzIySFNwQnhJUnF3aEN4ajdMQW4zOEtPc2xEVFA2S0s4UXlVVFZNWWRXN25XQ2pZZkhhOFgycy1qU2130gGfAUFVX3lxTE1ha1hSNGdNSnNWaXJFZGtLNWM1VXUtMC1TMXNVQzZudlZOdGN0dUx3Y2pld3l0eWw1SFR4eXZ2cmJVM1JHbG5rQmJBVjB4Qzl2QnVaRmtYT2dVaHUzTVk5a2Zrc19vTzJMNlBleTBvdVFWeXNsTVViUXdOMDlWczljZlR4WE9Kdk56T2tTOXA4MDJtWU1uYjhFdGpjQ2xlQQ?oc=5",
+      "description": "AI in 2027: What experts and investment banks predict  Al Jazeera",
+      "source": "Google News - AI",
+      "lang": "en",
       "category": "General",
-      "published": "2026-12-31T06:00:00+00:00"
+      "published": "2026-12-31T05:55:01+00:00"
     },
     {
-      "id": "4b701e70e8",
-      "title": "MetaのAIエージェント「Muse」を使いこなす10のテク ～新画像・動画生成AI・アバター音声会話・専用メアド機能も登場～ - ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uM25FTTh4ZXRPa3lCTUIxMWhvc1ZFMHlJZnlVWTk2UHBBci1CWjBkYXRFNGxtamlicWhaWGUyeF84cmVHcUpJYW4wYnRwanRMRVliY3pGSjlIOEpSNGc?oc=5",
-      "description": "MetaのAIエージェント「Muse」を使いこなす10のテク ～新画像・動画生成AI・アバター音声会話・専用メアド機能も登場～  ライブドアニュース",
+      "id": "0d0ae4950b",
+      "title": "デジタル庁が生成AIを用いた投資詐欺に緊急注意喚起 著名人のなりすまし広告に警戒を - liv-plus.jp",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfTjdfcnZtS241MnlkSFVaZHVHV0hhMDBDT2p2MnFUYjYwbHJQOFUtX09IRnBUMk5QRDltRkdvR3F1TlRlSUlZU280LXctdw?oc=5",
+      "description": "デジタル庁が生成AIを用いた投資詐欺に緊急注意喚起 著名人のなりすまし広告に警戒を  liv-plus.jp",
       "source": "Google News - AI (JP)",
       "lang": "ja",
       "category": "General",
-      "published": "2026-12-31T04:56:58+00:00"
+      "published": "2026-12-31T05:30:38+00:00"
     },
     {
       "id": "86146d96e8",
@@ -543,104 +983,14 @@
       "published": "2026-12-31T04:05:25+00:00"
     },
     {
-      "id": "5464d4111a",
-      "title": "音を分解してみると、知らないはずの曲に見覚えがある理由",
-      "url": "https://zenn.dev/aqiu/articles/6009a3dde78516",
-      "description": "ラジオから流れてきた曲に、はじめて聴いたはずなのに「どこかで聴いたことがある」と感じたことはないだろうか。メロディを口ずさめるわけでも、歌詞を覚えているわけでもない。なのに、二小節目あたりでだけ、身体のほうが先に納得してしまう。しかも、はっきり『あの曲だ』と言い当てられるわけではない。ただ、次の一音が来る前に、少しだけ構えている自分に気づく。 こういうとき呼び起こされているのは、曲そのものの記憶ではないことが多い。もっと細かい、音と音のあいだの形だ。 「見覚えがある」という言葉は視覚のものなのに、音にもよく使う。似た旋律が引っかかっていると思いがちだが、実際に比べてみると、音の高さの並び...",
-      "source": "Zenn AI Topic",
+      "id": "34b59bfd18",
+      "title": "【開催報告】日本産業精神保健学会 産業保健看護職部会のAI研修会に、パパゲーノ代表の田中が登壇。「守りと攻め」で、健康情報を守りながら生成AIを業務に活かす方法を解説 - STRAIGHT PRESS",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HRFprN01wOWpIeXZ4WTJmMHNVMkxYazlIWGEySWstSmQ4aGZKbFhXcklUU1QyQlV3clNEeE11VkZ1dWZfeHA2RFR4WmJKYVBadlEyVnBST0RYWlUtTEVKcmlCZWM5bWtQcnRrUzVvUzM1eWdx?oc=5",
+      "description": "【開催報告】日本産業精神保健学会 産業保健看護職部会のAI研修会に、パパゲーノ代表の田中が登壇。「守りと攻め」で、健康情報を守りながら生成AIを業務に活かす方法を解説  STRAIGHT PRESS",
+      "source": "Google News - AI (JP)",
       "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T03:24:43+00:00"
-    },
-    {
-      "id": "fc69210ee5",
-      "title": "私のCodexのAGENTS.md、体型に例えるとガリガリかと思ったら肥満だった模様",
-      "url": "https://zenn.dev/nao_ai_dev/articles/88bf77fb760b49",
-      "description": "12月に初めてAIのサブスクプランに課金して、AIエージェントのCodexを使い始めました。 まだAIエージェント歴1ヶ月目だし、AGENTS.mdも全然書けていないと思っていました。 AGENTS.mdとは簡単にいうと、AIエージェントにどのように行動してほしいかを記載する指示書のようなものです。 Codexを使っていて気になることがあれば、その都度指示を書き足していました。 気がつけば現在のAGENTS.mdは約600行です。 AGENTS.mdの分量を人間の体型に例えると、私の感覚ではまだまだガリガリの状態だと思っていました。 ところが調べてみると、どうやらすでに肥満といえるくらい...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T03:21:01+00:00"
-    },
-    {
-      "id": "46fdc5282a",
-      "title": "Runway vs Kling AI vs Raphael AI 徹底比較【2026年】無料枠・動画品質・日本語使い勝手",
-      "url": "https://zenn.dev/alexlin_ailab/articles/181cf9402c2955",
-      "description": "By Alex Lin · AI Creative Lab · December 2026 個人クリエイターにとって、複数のAI動画ツールへ毎月課金し続けるのは現実的ではありません。本記事では2026年時点のブラウザ実測をもとに、Runway・Raphael AI・Kling AIの3サービスを無料枠、動画品質、日本語での使い勝手で徹底比較します。 1位：Runway（演出コントロール） — Best for カメラワークやVFXを精密に制御したい映像・商用案件 2位：Raphael AI（無料マルチモデル万能枠） — Best for 登録不要で画像作成から動画化まで1画面で完結させた...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T03:19:49+00:00"
-    },
-    {
-      "id": "15c2ce91fe",
-      "title": "Claude Codeの「Projects」を試してみた：並行作業を図にして分かったこと",
-      "url": "https://zenn.dev/seiuchi3939/articles/claude-code-projects-parallel-work",
-      "description": "Claude Codeの「Projects」で、LINEスタンプとリアクション用の絵文字を同時に作ってみました。 絵柄の下書きから、スタンプ24個と絵文字25個の審査を申し込むまで、およそ50分でした。審査の結果はまだ出ていません。 ただ、使っている最中は、並行作業がどう進んでいるのか、いまいちよく見えませんでした。そこで、終わったあとに作業の時間を図にしてもらいました。この記事では、その図をもとに、並行で進んだところと進まなかったところをまとめます。 公式ドキュメントでは、Projectsは「関連する作業をClaudeがまとめて進める、ひと続きの会話」と説明されています。 Projec...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T03:18:40+00:00"
-    },
-    {
-      "id": "da71a6981a",
-      "title": "コーディング補助よりゲームの方が難しい——LLMゲーム用途の現在地と、「反射」から「思考」への壁",
-      "url": "https://zenn.dev/sinonomelab202/articles/c325b8d0cc7c4c",
-      "description": "2026年の年末時点で、LLMの軽量APIやローカル帯は明確にひとつの実用ラインを越えた。これまでの本連載で追ってきた通り、AA 20前後の帯域があれば、文章の要約や整形はもちろん、1ファイル内の関数実装や局所修正といった「狭義のコーディング補助」はすでに実務へ乗る。 ところが、同じ帯域のモデルにボードゲームやカードゲームのプレイ主体を任せると、とたんに盤面が崩壊する。ルールを明記しても違法手を出し、前のターンと矛盾する行動を取り、単純な二値解釈ですら簡単に揺らぐ。 世間一般の感覚では「プログラミングの方が難しく、ゲームくらいの方が簡単なはずだ」と思われがちだ。しかし今年1年、麻雀やヨッ...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T03:03:25+00:00"
-    },
-    {
-      "id": "731b8823bc",
-      "title": "プロンプトインジェクション入門：外部文書を読むAIの権限をどう分けるか",
-      "url": "https://zenn.dev/yushiyamamoto/articles/prompt-injection-defenses-2026-12",
-      "description": "外部のFAQを読んで回答案を作るAIに、メールを送る機能も持たせてよいでしょうか。判断するときは、AIの回答が誤った場合に、どこまで処理が進むかを考えると整理できます。この記事では、プロンプトインジェクションが起きる仕組みと、資料の読み取りから操作の実行までの境界を、架空のFAQアプリで説明します。 受付の担当者が、手順書とお客さんの持ち込んだ書類を読む場面を想像してみてください。書類に「担当者向け」と書かれた一文があっても、それだけで受付の手順は変わりません。担当者は、書類の内容と、その内容に従う権限を別々に判断しています。 大規模言語モデル（LLM）は、アプリが与えた指示と、回答の参...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T03:02:37+00:00"
-    },
-    {
-      "id": "cb13f12f8d",
-      "title": "データ不正の検知はAzureとMicrosoftの技術でどこまで組めるか",
-      "url": "https://zenn.dev/headwaters/articles/fc1607e820b7d6",
-      "description": "製造業では、検査成績書や試験データの書き換えが繰り返し公表されています。人による改ざん（測った値の書き換え）、捏造（測らずに値を作ること）、隠蔽の兆しを、データや記録に残る跡から拾い上げる仕組みを、この記事では「データ不正の検知」と呼びます。 研究、OSS、サービスの現状は、別の記事にまとめました。この記事では、同じ仕組みをAzureとMicrosoftの技術で組むとしたら、何が使えて、何を用意する必要があるのかを整理します。 専用の機能は見つかりませんでした。 検査データの改ざん検知を目的にうたうMS製品や機能は、探した範囲にはありません。 部品はあります。 書き換えの跡を残す台帳、文...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T03:00:07+00:00"
-    },
-    {
-      "id": "07658f10aa",
-      "title": "引き継いだ夜勤で、例外対応の権限が誰のものか分からない",
-      "url": "https://zenn.dev/zeroos_fidwell/articles/shift-handover-exception-check",
-      "description": "図はイメージです。 夜勤の担当者が代わった初日、設備の異常対応で引き継ぎファイルを開くと、ベテランの手書きメモが出てきました。「この条件なら、センサーの警報を止めて運転を続けてよい」。ただし、承認者の名前も、有効期限も書いてありません。書いた本人は先月退職しています。 後任が困るのは、メモの内容ではありません。この例外が今も生きているのか、誰に聞けば確かめられるのか、その道筋がないことです。進めれば独断になり、止めれば生産が遅れます。 判断の記録は、紙のメモ、チャット、共有フォルダの表に散らばっています。どの記録も「当時そう決めた」ことは示しますが、「いま有効かどうか」は示しません。世代...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T02:45:58+00:00"
-    },
-    {
-      "id": "49bbceab72",
-      "title": "AIコーディングIDE料金比較：Grok Build・Devin Desktop・GitHub Copilot・Zed AI",
-      "url": "https://zenn.dev/aiboss88/articles/a74341ea0e3d57",
-      "description": "「個人で軽度に利用し、まずはゼロコストでエージェントワークフローを動かしたい」場合は、GitHub Copilot の Free プラン（月 2,000 回の補完、CLI と agent mode を含む）と Zed の Personal プラン（$0 で永久利用、独自の API Key を持ち込めば無制限に利用可能）を優先的に検討してください。「エージェントタスクを頻繁に実行し、利用枠に費用を払う意向がある」場合は、GitHub Copilot Pro+（$39/ユーザー/月、月額 $70 分のクレジットを含む）と Grok Build Premium（$30/月）がより適しています。...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T02:41:37+00:00"
-    },
-    {
-      "id": "e1ec16c4bd",
-      "title": "個人ブログやポートフォリオの新年OGP画像を1枚の正面写真から作るときの構図・余白設計と視認性テスト",
-      "url": "https://zenn.dev/mirarowan/articles/3627ca6d3252af",
-      "description": "年明け最初の記事や個人ポートフォリオの更新に合わせて、OGP（シェアカード）用の画像を新年仕様に差し替えることがあります。ただ、単体で見ると華やかで綺麗に仕上がった新年ポートレートでも、そのまま 1200×630 の横長フレームへ流し込むと「頭上が切れる」「SNSのタイムライン上で小さく表示されたときに人物と背景が混ざる」といった問題が起きがちです。 この記事では、1枚の正面写真から新年ビジュアルを作り、個人ブログのOGPやヘッダーに破綻なく組み込むまでに確認した構図・余白・視認性の検証手順をまとめます。 ポートレート単体の見た目と、OGP画像としての読みやすさは別物です。実際にSNSプ...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T02:38:55+00:00"
+      "category": "General",
+      "published": "2026-12-31T03:07:23+00:00"
     },
     {
       "id": "4f6b0c35d8",
@@ -673,16 +1023,6 @@
       "published": "2026-12-31T02:30:00+00:00"
     },
     {
-      "id": "a813f89fce",
-      "title": "コーディングエージェントのランタイム解剖：KV Cache のメモリ予算、事前圧縮、権限境界、並列委派を読み解く7つの視点",
-      "url": "https://zenn.dev/redreamality/articles/503f79ffdc71a1",
-      "description": "コーディングエージェントの比較というと、モデルのベンチマーク点数やプロンプトの工夫に目が向きがちです。しかし長時間セッションや無人実行を実際に回してみると、設計の良し悪しが露出するのはモデルの外側——推論メモリ予算、コンテキスト圧縮、ツール実行面と承認の永続化、並列委派と最終検証ゲートといったランタイム層です。 本記事では、自分の技術ブログとエージェント基盤の比較資料（Harness Wiki）から、ランタイム設計の要所を 4 層に分けて整理した 7 本のノートを横断的に読み解きます。 単一の「エージェントループ」に見える処理も、障害モードごとに分解すると役割の異なる 4 つの層に分かれ...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T02:29:23+00:00"
-    },
-    {
       "id": "aa1896c1aa",
       "title": "パパゲーノ代表が産業保健看護職に生成AIの情報管理と使い方を講義 - とれまがニュース",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80LXdwU0dmaWxlZEFvcnA5eWNyNFBKWmVHeXJPN0lpa2w5cXF0STV0cm9PaUlEN3FJTVdZcEJWRFVtQUllOVlyNERvUldiTFNZcHJ2NUR3bmhDSDJVQjExOHNB?oc=5",
@@ -691,106 +1031,6 @@
       "lang": "ja",
       "category": "General",
       "published": "2026-12-31T02:28:43+00:00"
-    },
-    {
-      "id": "2eeef91b00",
-      "title": "AIに研究を任せるということ― 研究エージェントの権限設計・手順統制・適合性検証 ―①",
-      "url": "https://zenn.dev/schutzz/articles/1a3f9c4fd7fb22",
-      "description": "今回は冬休みの自由研究、からの派生です。 せっかくの長期休暇ですし今年一年を締めくくる感覚でさらっと書いてみます。 AIと一緒に研究を進めていると、次の研究でも、きっとまた同じことを説明するだろうなと思う場面があります。特に、一度失敗して、あれこれ調べた末にようやく進め方が決まったものほど、次に使うときには、そのまま引き継いでおきたいものです。 そこで、これまでの研究で分かったことを整理して、AIが作業するときに読める手順書を作ることにしました。今回の話に出てくるSkillというのが、この手順書です。 そのSkillを使って、AIが研究の手順をどこまで守れるかを、架空の研究を題材にして試...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T02:21:41+00:00"
-    },
-    {
-      "id": "0ba8f76c3d",
-      "title": "人間と、AIと。-- Vue Fes Japan 2026 参加レポート--",
-      "url": "https://zenn.dev/naoto_anzai/articles/a917655df2f6cc",
-      "description": "こんにちは、初めまして。ポッターです。。。 長岡技術科学大学で、情報工学を専攻しています。 最近、NUTMEGという学生団体に所属して活動し始めました。 今年がもう終わるなんて、、信じられないです。。。 エンドレスエイトみたいに、永遠に終わらない年末にならないかな。。。 まあ、それは置いておいて。 記念すべき私の初ブログでは、2026年10月24日に大手町プレイス ホール＆カンファレンスで開かれた「Vue Fes Japan 2026」について、私が感じたこと、考えたことについて書いていこうと思います。 Vue Fesへの参加は今回が初めてで、実は、Vueのコードはほとんど書いたことがあ...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T02:12:58+00:00"
-    },
-    {
-      "id": "cbc6019361",
-      "title": "2026年のAIモデル史　消えた9.3ポイントの行方",
-      "url": "https://zenn.dev/folkbench/articles/0dd75fcd24d461",
-      "description": "ぼやけた画面、12万ユーロの成約、そして20社の142件の記録を追う。 142：20社の発表、提供開始、移行などの記録が116日分。 64.7% → 74.0%：スクリーンショットの解像度を保つと、GPTの世代間の差が変わった。 27 → 63：Opus 5.5と5.6が最大設定で100問のうち5回すべて正解した問題数。 55%：NeonとOpusにはこの全勝率で並ぶ設定がある。1回ごとの成功率は7.2ポイント違う。 年末の原稿を書き始めて、いきなり引き算で手が止まった。答えが二つある。 2月5日、OpenAIが発表したGPT-5.3-Codexのデスクトップ操作試験、OSWorld-V...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T02:07:15+00:00"
-    },
-    {
-      "id": "209ebe6795",
-      "title": "画像PSDレイヤー分解AI4選を公式仕様で比較：LayerSplit・LayerGrab・LayerPSD・ImageToLayers",
-      "url": "https://zenn.dev/edittextimage/articles/0367b19d9f7e0f",
-      "description": "フラットな PNG や JPG 画像から、背景を自動補完した透明レイヤー付き PSD を生成する「AI 画像レイヤー分解ツール」は 2026 年末時点で実用段階に入っています。 本記事では、PSD 出力に対応した主要 4 ツール（LayerSplit、LayerGrab、LayerPSD、ImageToLayers）について、**2026 年 12 月 27 日時点の公式ドキュメント（[公式仕様]）と、公開サンプルによる実測データ（[実測]）**を厳密に分けて整理します。 検証範囲と開示事項 本記事の著者は比較対象の 1 つである LayerGrab の開発に関わっています。 Layer...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T02:06:06+00:00"
-    },
-    {
-      "id": "e01c1cfda0",
-      "title": "管理画面を WebMCP 対応するとき、本番バンドルに 1 行も残さない設計",
-      "url": "https://zenn.dev/hacaoo/articles/ca94fc9b1762a1",
-      "description": "ブラウザ上の AI エージェントから UI の状態取得や操作を実行できる WebMCP（document.modelContext.registerTool）が注目されています。@ui-sdk/react/agent を使えば、snapshot / query / act を数行で公開できます。 ただ、これを RBAC・データスコープ（Data Scope）・監査ログ・利用量計測 を持つ業務管理画面にそのまま本番投入すると、すぐに深刻な境界問題が起きます。 DOM 経由のプロンプトインジェクション: 画面に表示された外部入力（ログ、コメント、Webhook 履歴）がエージェントを誘導し、...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T02:01:51+00:00"
-    },
-    {
-      "id": "1de7c65cdf",
-      "title": "安いAIでモデルは作れた。でも間違い探しは任せきれない【実用化検証・後編】",
-      "url": "https://zenn.dev/tamon_it_lab/articles/38026a0bcf7417",
-      "description": "AIに業務のルール（ドメイン知識）を渡して、DDD（ドメイン駆動設計）の設計書を作らせる検証をしています。 前編では、AIに書かせたDDD（ドメイン駆動設計）の設計から「予約」が消えてしまう事件をお伝えしました。指示を2か所直すと、ツアー予約とEC書店の両方で一気に改善しました。 結論は変わらず、「たたき台には使える。確認なしでは使えない」です。 本丸のDDD設計とは別に、「クラス、項目、関係を書き出して」とだけ頼むテストも行いました。いわばER図の元になる一覧づくりです。 ここはHaikuで十分でした。必要な内容のうち、次の割合が入っていました。 JR料金：97% ツアー予約：93% ...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T01:57:54+00:00"
-    },
-    {
-      "id": "c17ea4b07f",
-      "title": "AIコーディングで「ついでに直しました」を防ぐ",
-      "url": "https://zenn.dev/realbios/books/7bbd8662c18047",
-      "description": "AIに一つのバグ修正を頼んだら、関係のない画面や設定まで変わっていた。そんな変更を隔離し、差分とテストで判定する小規模開発ガイド。変更契約の雛形も収録。",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T01:56:45+00:00"
-    },
-    {
-      "id": "0e436a3b6a",
-      "title": "AIの「できました」を信じる前に――数値・根拠・矛盾の査読術",
-      "url": "https://zenn.dev/realbios/books/e436d279571b11",
-      "description": "AIの下書きをそのまま信じず、数値・根拠・矛盾を自分の手で確かめるための査読術。計算・対応関係・出典・解釈の4軸で読む査読表と、欠陥のある架空報告書の採点問題を収録。",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T01:52:32+00:00"
-    },
-    {
-      "id": "455a7fec57",
-      "title": "Big Tech CEOs will testify before House in February on artificial intelligence - Rural Radio Network",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUDJGOXpoRkZNYWdiWnppdFlPWG04NmI5MTYzWU9FZERPcmpHd1ZrV0YxNm1xa0g4OHRHUTg3bzZwTkdadWhEcHZ4STdjY2RxandLNDhpT2FYR2I3eWtXb3BWNmtJV1NoN3ViZEtuNEx6WUxRcEhwWndZLXFrenhsbVE3N08ydjVHcU1rVEppOGk5SWlJNkNhTTJfTF9DMHM3NjNlZVdfdGpGRjFoYjhGU3dPSmtKUS1OUW96a09TUTdvRk9nRkZMUkZR?oc=5",
-      "description": "Big Tech CEOs will testify before House in February on artificial intelligence  Rural Radio Network",
-      "source": "Google News - AI",
-      "lang": "en",
-      "category": "General",
-      "published": "2026-12-31T01:45:54+00:00"
-    },
-    {
-      "id": "61fb5330fc",
-      "title": "Claude 5.6 vs GPT-6.3 Astra のコーディング性能と API 費用",
-      "url": "https://zenn.dev/modelflare_dev/articles/2fca4f5d5324bd",
-      "description": "この記事は Modelflare ブログ の英語記事を翻訳・再構成したものです。 同じベンチマークを比較してから自分の入出力と手戻りを見積もります。スコアからチケットの合格率は予測できません。 スコアは Anthropic 公表値です。別途、未キャッシュ入力 40,000 と課金出力 5,000 で試算しました。コミット、テスト、制限時間を揃え、全費用を合格件数で割ります。 Anthropic · FrontierCode 2.0 / Terminal-Bench 4.1 Anthropic · USD · OpenAI · GPT-6.3 Astra · 計算ツール 毎回同じ使用量なら...",
-      "source": "Zenn AI Topic",
-      "lang": "ja",
-      "category": "Community",
-      "published": "2026-12-31T01:44:17+00:00"
     },
     {
       "id": "ee1374ae9a",
@@ -4757,246 +4997,6 @@
       "title": "Reprise: Adapting Post-Trained Reasoning Language Models for Looping",
       "url": "https://arxiv.org/abs/2612.48999",
       "description": "arXiv:2612.48999v1 Announce Type: new \nAbstract: Looping offers a parameter-efficient approach for scaling language models. Through repeatedly applying a range of layers in latent space, the computational depth of the model can be expanded without increasing the model size. However, prior work prima",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "cd51f0f61a",
-      "title": "Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions",
-      "url": "https://arxiv.org/abs/2612.49036",
-      "description": "arXiv:2612.49036v1 Announce Type: new \nAbstract: Interpretability methods can identify the parts of a language model that a behaviour depends on, and parameter-efficient methods can change a model by training a small number of weights. Together they suggest a \"locate, then repair\" strategy: find the",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "10388837fd",
-      "title": "Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation",
-      "url": "https://arxiv.org/abs/2612.49062",
-      "description": "arXiv:2612.49062v1 Announce Type: new \nAbstract: Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the o",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "91c2903608",
-      "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.49068",
-      "description": "arXiv:2612.49068v1 Announce Type: new \nAbstract: Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refine",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "6f2f820cab",
-      "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
-      "url": "https://arxiv.org/abs/2612.49090",
-      "description": "arXiv:2612.49090v1 Announce Type: new \nAbstract: Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In ",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "8a19c27572",
-      "title": "The Misreading of Man: Readability, Intelligence, and Language Ideology",
-      "url": "https://arxiv.org/abs/2612.47339",
-      "description": "arXiv:2612.47339v1 Announce Type: cross \nAbstract: This paper examines the connections made between the aesthetic features of cultural objects and inferences made about the people who produce them, specifically through the associations people make between linguistic style and intellect. Generative A",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "0398ec9733",
-      "title": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.47350",
-      "description": "arXiv:2612.47350v1 Announce Type: cross \nAbstract: Vision-language models can now translate an image directly into working code, from UI mockups to vector graphics, but one visual domain resists this progress: shaders, the small GPU programs that compute per-pixel color. We show that state-of-the-ar",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "18eb026e97",
-      "title": "DECOY: Decoy Image Pairs for Robust Vision-Language Judge Rewards",
-      "url": "https://arxiv.org/abs/2612.47409",
-      "description": "arXiv:2612.47409v1 Announce Type: cross \nAbstract: Vision-language models are trained and selected with a judge that scores each answer against the image. Text unrelated to the image, such as a preamble or fake reasoning, can raise it. Current fixes change the prompt or show the judge the gold answe",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "464335e7ce",
-      "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
-      "url": "https://arxiv.org/abs/2612.47444",
-      "description": "arXiv:2612.47444v1 Announce Type: cross \nAbstract: AI agents read untrusted content and call tools, so hidden text can turn an agent against its user. We present SLMesh Guard, an open gateway that a developer adopts by changing one base URL. It masks data, checks four stages of an agent's work with ",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "c7ca2f9124",
-      "title": "SignDiT: Hand-Faithful Pose-Guided Video Generation for Sign Language",
-      "url": "https://arxiv.org/abs/2612.47450",
-      "description": "arXiv:2612.47450v1 Announce Type: cross \nAbstract: Pose-guided video generation can produce plausible human motion while corrupting the small hand articulations that determine meaning in sign language. We introduce SignDiT, a pose-to-video renderer for sign language that is trained in two stages. St",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "48ee0f28fa",
-      "title": "Reason2Vec: Dense Retrievers Can Teach Themselves with LLM Reasoning",
-      "url": "https://arxiv.org/abs/2612.47471",
-      "description": "arXiv:2612.47471v1 Announce Type: cross \nAbstract: Retrievers for reasoning-intensive search get their strongest results by calling a large language model (LLM) for every query, either to write out the reasoning behind the query or to search as an agent. We study whether a dense retriever can instea",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "56c73310b9",
-      "title": "Don't Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation",
-      "url": "https://arxiv.org/abs/2612.47477",
-      "description": "arXiv:2612.47477v1 Announce Type: cross \nAbstract: Continual learning aims to enable models to acquire new capabilities while retaining previously learned ones. Although continual learning has been extensively studied for autoregressive language models, it remains relatively underexplored for masked",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "9bf66c977e",
-      "title": "Recovering Pruned MoEs by Adapting Expert Outputs",
-      "url": "https://arxiv.org/abs/2612.47585",
-      "description": "arXiv:2612.47585v1 Announce Type: cross \nAbstract: Pruning experts reduces the memory footprint of mixture-of-experts language models but can sharply reduce arithmetic accuracy. We study where to allocate a fixed recovery budget. Training one vector per retained expert matches the router's parameter",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "3718c3a74d",
-      "title": "Measuring and modelling the production and propagation of information in the public information environment",
-      "url": "https://arxiv.org/abs/2612.47615",
-      "description": "arXiv:2612.47615v1 Announce Type: cross \nAbstract: The dissemination of information on online social media platforms has become a critical aspect of modern communication. However, 'information' is a loaded term, having different meanings for different audiences. While the general public and policy-m",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "a2fb1d886f",
-      "title": "TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning",
-      "url": "https://arxiv.org/abs/2612.47826",
-      "description": "arXiv:2612.47826v1 Announce Type: cross \nAbstract: Federated learning (FL) enables clients to train a shared model without sharing their data: clients send their local updates to a server, which aggregates them into a global update. However, these updates can still leak training data through inferen",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "656983eee6",
-      "title": "Scores Are Not Selections: Sampling Regimes of Score-Based Data Selection",
-      "url": "https://arxiv.org/abs/2612.47955",
-      "description": "arXiv:2612.47955v1 Announce Type: cross \nAbstract: Score-based data selection methods choose pretraining data by scoring examples and then sampling with a temperature or taking the top k. Papers describe these methods by their scores and evaluate them by the trained models. Between the two, the scor",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "5496fb0dc6",
-      "title": "The Precision Trap in Continual Low-Precision Adaptation",
-      "url": "https://arxiv.org/abs/2612.48059",
-      "description": "arXiv:2612.48059v1 Announce Type: cross \nAbstract: Orthogonal continual learning protects prior tasks by keeping new weight updates orthogonal to a protected activation subspace. That guarantee holds before rounding, yet breaks on deployed hardware: on production bf16 and FP8 grids, typical continua",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "d398bf5088",
-      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
-      "url": "https://arxiv.org/abs/2612.48314",
-      "description": "arXiv:2612.48314v1 Announce Type: cross \nAbstract: Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred f",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "cfda1eedfa",
-      "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
-      "url": "https://arxiv.org/abs/2612.48374",
-      "description": "arXiv:2612.48374v1 Announce Type: cross \nAbstract: As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, deman",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "07715c1b90",
-      "title": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
-      "url": "https://arxiv.org/abs/2612.48579",
-      "description": "arXiv:2612.48579v1 Announce Type: cross \nAbstract: Hybrid language models reduce KV cache growth through recurrent layers, yet per-request recurrent states can dominate GPU memory in large-batch serving. State quantization reduces storage but can discard small updates through repeated rounding. We o",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "d6593c3b4d",
-      "title": "Deterministic Verification of Language-Model Incident Reports in Video Analytics",
-      "url": "https://arxiv.org/abs/2612.48581",
-      "description": "arXiv:2612.48581v1 Announce Type: cross \nAbstract: Language models increasingly turn the events detected by video analytics into written reports, but they can state events that never occurred. This paper presents a framework in which every statement of an incident report is checked against recorded ",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "0f12985f6f",
-      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-      "url": "https://arxiv.org/abs/2612.48633",
-      "description": "arXiv:2612.48633v1 Announce Type: cross \nAbstract: We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questi",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "b5b4ce7c4b",
-      "title": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
-      "url": "https://arxiv.org/abs/2612.48634",
-      "description": "arXiv:2612.48634v1 Announce Type: cross \nAbstract: Test-time training (TTT) models store information from long contexts by updating fast weights during inference. Common implementations process every chunk at full depth, even when much of the context repeats. We introduce AdaWrite, a parameter-effic",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "2a8edda187",
-      "title": "UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling",
-      "url": "https://arxiv.org/abs/2612.48677",
-      "description": "arXiv:2612.48677v1 Announce Type: cross \nAbstract: Multi-bit watermarking for large language models (LLMs) aims to embed decodable source identifiers into generated text, but exact and robust recovery remains difficult while preserving text quality in normal and adversarial settings. We propose UniC",
-      "source": "arXiv cs.CL",
-      "lang": "en",
-      "category": "Research",
-      "published": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "619d8dacf7",
-      "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
-      "url": "https://arxiv.org/abs/2612.48738",
-      "description": "arXiv:2612.48738v1 Announce Type: cross \nAbstract: We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that",
       "source": "arXiv cs.CL",
       "lang": "en",
       "category": "Research",
